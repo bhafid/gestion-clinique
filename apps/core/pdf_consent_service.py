@@ -557,7 +557,7 @@ def _generate_with_reportlab(data: Dict[str, str]) -> bytes:
     consent_paragraph_2 = (
         f"Je soussigné(e) déclare avoir pris connaissance de ma maladie, du type d'intervention/examens, "
         f"des risques opératoires liés à l'anesthésie ainsi qu'à l'intervention que je dois subir et donne "
-        f"mon consentement pour les soins prescrits par mon médecin (<b>{data['provider_id']}</b>)."
+        f"mon consentement pour les soins prescrits par mon médecin traitant."
     )
 
     consent_box = Table(
@@ -584,7 +584,7 @@ def _generate_with_reportlab(data: Dict[str, str]) -> bytes:
     discharge_paragraph = (
         "Je reconnais avoir été informé(e) des risques potentiels liés aux traitements et procédures. "
         "De plus, je décharge l'établissement de toute responsabilité concernant la perte ou le vol "
-        "d'objets de valeur non déposés au coffre de l'hôpital lors de mon admission."
+        "d'objets de valeur non déposés au coffre de la clinique lors de mon admission."
     )
     discharge_box = Table(
         [[Paragraph(discharge_paragraph, style_body)]],
