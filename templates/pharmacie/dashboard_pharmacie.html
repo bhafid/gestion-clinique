@@ -176,13 +176,13 @@
             <div class="bg-white rounded-2xl border border-slate-200 p-4 shadow-xs cockpit-card flex items-center justify-between">
                 <div>
                     <span class="text-[11px] font-bold uppercase tracking-wider text-slate-400">Valeur Totale du Stock (PMP HT)</span>
-                    <div class="text-2xl font-extrabold text-slate-900 mt-1">{{ valeur_totale_stock_ht }} €</div>
+                    <div class="text-2xl font-extrabold text-slate-900 mt-1">{{ valeur_totale_stock_ht }} DA</div>
                     <p class="text-xs text-slate-500 mt-1">
                         Sur <strong class="text-slate-700">{{ nb_produits_total }}</strong> références pharmaceutiques actives
                     </p>
                 </div>
                 <div class="w-12 h-12 rounded-2xl bg-hospital-50 border border-hospital-100 text-hospital-600 flex items-center justify-center text-xl shrink-0">
-                    💶
+                    💰
                 </div>
             </div>
 
@@ -507,9 +507,9 @@
                                     {% endif %}
                                 </td>
                                 <td class="px-4 py-3.5 text-right">
-                                    <div class="font-bold text-slate-900">PMP : {{ prod.prix_moyen_pondere_ht }} € HT</div>
-                                    <div class="text-[11px] text-slate-500">Vente : {{ prod.prix_vente_ttc }} € TTC</div>
-                                    <div class="text-[10px] text-teal-700 font-semibold">Val. Stock : {{ prod.valeur_stock_ht }} €</div>
+                                    <div class="font-bold text-slate-900">PMP : {{ prod.prix_moyen_pondere_ht }} DA HT</div>
+                                    <div class="text-[11px] text-slate-500">Vente : {{ prod.prix_vente_ttc }} DA TTC</div>
+                                    <div class="text-[10px] text-teal-700 font-semibold">Val. Stock : {{ prod.valeur_stock_ht }} DA</div>
                                 </td>
                                 <td class="px-4 py-3.5 text-center">
                                     {% if prod.statut_urgence_ui == 'ROUGE' %}
@@ -677,7 +677,7 @@
                             </p>
                         </div>
                         <span class="px-3 py-1 rounded-full text-xs font-extrabold bg-hospital-50 text-hospital-700 border border-hospital-200">
-                            Estimation totale : {{ total_suggestions_ht }} € HT
+                            Estimation totale : {{ total_suggestions_ht }} DA HT
                         </span>
                     </div>
 
@@ -751,7 +751,7 @@
                                                 name="prix_{{ sug.produit.id }}"
                                                 value="{{ sug.prix_unitaire_ht }}"
                                                 class="w-24 rounded-lg border border-slate-300 px-2.5 py-1 text-right font-bold text-slate-900"
-                                            > €
+                                            > DA
                                         </td>
                                     </tr>
                                     {% endfor %}
@@ -798,8 +798,8 @@
                                 <span>Livraison prévue : <strong>{{ cmd.date_livraison_prevue|date:"d/m/Y"|default:"-" }}</strong></span>
                             </div>
                             <div class="text-xs font-extrabold text-slate-800 flex justify-between pt-1 border-t border-slate-200">
-                                <span>Total HT : {{ cmd.montant_total_ht }} €</span>
-                                <span class="text-teal-700">Total TTC : {{ cmd.montant_total_ttc }} €</span>
+                                <span>Total HT : {{ cmd.montant_total_ht }} DA</span>
+                                <span class="text-teal-700">Total TTC : {{ cmd.montant_total_ttc }} DA</span>
                             </div>
                             <div class="pt-1">
                                 <ul class="text-[11px] text-slate-600 space-y-1">
@@ -860,7 +860,7 @@
                                 </span>
                             </div>
                             <div class="text-xs text-slate-600">
-                                Livraison attendue le <strong>{{ cmd.date_livraison_prevue|date:"d/m/Y" }}</strong> &bull; Montant TTC : <strong>{{ cmd.montant_total_ttc }} €</strong>
+                                Livraison attendue le <strong>{{ cmd.date_livraison_prevue|date:"d/m/Y" }}</strong> &bull; Montant TTC : <strong>{{ cmd.montant_total_ttc }} DA</strong>
                             </div>
                         </div>
 
@@ -883,7 +883,7 @@
                                         <td class="px-3 py-3">
                                             <div class="font-extrabold text-slate-900">{{ lig.produit.nom_commercial }} {{ lig.produit.dosage }}</div>
                                             <div class="font-mono text-[11px] text-slate-500">CIP13 : {{ lig.produit.code_cip_ean13 }}</div>
-                                            <div class="text-[10px] text-teal-700 font-semibold">Prix achat HT : {{ lig.prix_unitaire_achat_negocie }} € (PMP actuel : {{ lig.produit.prix_moyen_pondere_ht }} €)</div>
+                                            <div class="text-[10px] text-teal-700 font-semibold">Prix achat HT : {{ lig.prix_unitaire_achat_negocie }} DA (PMP actuel : {{ lig.produit.prix_moyen_pondere_ht }} DA)</div>
                                         </td>
                                         <td class="px-3 py-3 text-center">
                                             <span class="font-bold text-slate-700">{{ lig.quantite_commandee }}</span> /
@@ -1339,7 +1339,7 @@
                         ? 'Lot prioritaire FEFO : ' + data.premier_lot_fefo.numero_lot + ' (Exp: ' + data.premier_lot_fefo.date_peremption + ', Dispo: ' + data.premier_lot_fefo.quantite_disponible + ')'
                         : 'Aucun lot actif disponible';
                     document.getElementById('scanResDetails').textContent =
-                        'Stock total : ' + data.stock_actuel + ' u. | PMP : ' + data.pmp_ht + ' € HT | ' + fefoInfo;
+                        'Stock total : ' + data.stock_actuel + ' u. | PMP : ' + data.pmp_ht + ' DA HT | ' + fefoInfo;
                     document.getElementById('scanBtnDispense').onclick = function() {
                         openFefoModal(String(data.id), data.nom_commercial, data.stock_actuel);
                     };

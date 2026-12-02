@@ -533,6 +533,15 @@ class Patient(AuditableModel):
         related_name="patients",
         verbose_name="Statut actuel du patient",
     )
+    attending_physician = models.ForeignKey(
+        CustomUser,
+        on_delete=models.SET_NULL,
+        null=True,
+        blank=True,
+        limit_choices_to={"role__in": [UserRole.MEDECIN, UserRole.CHIRURGIEN]},
+        related_name="assigned_patients",
+        verbose_name="Médecin traitant",
+    )
     status_updated_at = models.DateTimeField(
         null=True,
         blank=True,
@@ -631,6 +640,32 @@ class Patient(AuditableModel):
                 changed_by=changed_by,
                 comment=comment,
             )
+
+    @property
+    def active_hospitalization(self):
+        """
+        Retourne le séjour hospitalier actif (en cours, sans date de sortie réelle)
+        en exploitant le cache prefetch_related si disponible.
+        """
+        active = [
+            h
+            for h in self.hospitalizations.all()
+            if h.actual_discharge_date is None and h.status == HospitalizationStatus.EN_COURS
+        ]
+        if not active:
+            return None
+        active.sort(key=lambda h: h.admission_date, reverse=True)
+        return active[0]
+
+    @property
+    def current_room_number(self) -> str:
+        """Retourne le numéro de chambre actuel uniquement si le statut est 'SERVICE', sinon ''."""
+        if not self.current_status or self.current_status.code.upper() != "SERVICE":
+            return ""
+        hosp = self.active_hospitalization
+        if hosp and hosp.bed_id:
+            return hosp.bed.room_number
+        return ""
 
 
 class PatientStatusHistory(models.Model):

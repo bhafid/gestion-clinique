@@ -154,7 +154,7 @@ class PharmacieStockAchatsTests(TestCase):
         Vérifie le cycle d'achat complet : création de commande, réception avec lot/péremption
         obligatoires, et recalcul du Prix Moyen Pondéré (PMP).
         """
-        # Stock initial : 20 unités à PMP = 10.00 € (Valeur = 200 €)
+        # Stock initial : 20 unités à PMP = 10.00 DA (Valeur = 200 DA)
         LotStock.objects.create(
             produit=self.produit,
             numero_lot="LOT-INIT",
@@ -163,7 +163,7 @@ class PharmacieStockAchatsTests(TestCase):
             statut=StatutLotChoices.ACTIF,
         )
 
-        # Création d'une commande de 30 unités à 15.00 € HT
+        # Création d'une commande de 30 unités à 15.00 DA HT
         commande = creer_commande_achat_depuis_lignes(
             fournisseur_id=self.fournisseur.id,
             lignes_data=[
@@ -193,8 +193,8 @@ class PharmacieStockAchatsTests(TestCase):
                 utilisateur=self.user,
             )
 
-        # 2. Réception valide de 30 unités à 15.00 € HT
-        # Nouveau PMP attendu = ((20 * 10.00) + (30 * 15.00)) / (20 + 30) = 650 / 50 = 13.00 €
+        # 2. Réception valide de 30 unités à 15.00 DA HT
+        # Nouveau PMP attendu = ((20 * 10.00) + (30 * 15.00)) / (20 + 30) = 650 / 50 = 13.00 DA
         commande_recue = receptionner_livraison_commande(
             commande_id=commande.id,
             receptions=[

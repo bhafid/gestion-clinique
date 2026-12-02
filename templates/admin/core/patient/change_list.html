@@ -58,5 +58,71 @@
     </div>
 </div>
 {{ block.super }}
+
+<!-- Modale de modification de chambre (Statut == SERVICE uniquement) -->
+<div id="adminChangeRoomModal" style="display: none; position: fixed; inset: 0; z-index: 9999; background: rgba(15, 23, 42, 0.55); align-items: center; justify-content: center; padding: 16px;">
+    <div style="background: #ffffff; border-radius: 12px; border: 1px solid #cbd5e1; max-width: 440px; width: 100%; overflow: hidden; box-shadow: 0 20px 25px -5px rgba(0,0,0,0.2);">
+        <div style="padding: 14px 18px; background: #3730a3; color: #ffffff; display: flex; align-items: center; justify-content: space-between;">
+            <strong style="font-size: 14px;">🚪 Modifier le Numéro de Chambre (Statut Service)</strong>
+            <button type="button" onclick="closeAdminChangeRoomModal()" style="background: none; border: none; color: #c7d2fe; font-size: 16px; font-weight: 700; cursor: pointer;">✕</button>
+        </div>
+        <form id="adminChangeRoomForm" method="post" action="" style="padding: 18px; display: flex; flex-direction: column; gap: 14px;">
+            {% csrf_token %}
+            <input type="hidden" name="next" value="{{ request.get_full_path }}">
+            <div style="font-size: 13px; color: #334155;">
+                Patient : <strong id="adminRoomPatientName" style="color: #0f172a;">-</strong>
+            </div>
+            <div>
+                <label for="adminRoomBedSelect" style="display: block; font-size: 12px; font-weight: 700; color: #334155; margin-bottom: 6px;">
+                    Nouvelle Chambre / Lit disponible *
+                </label>
+                <select id="adminRoomBedSelect" name="bed_id" required style="width: 100%; padding: 8px 10px; border-radius: 8px; border: 1px solid #cbd5e1; font-size: 13px; font-weight: 600; color: #0f172a;">
+                    <option value="">-- Sélectionner une chambre --</option>
+                    {% for b in available_beds %}
+                    <option value="{{ b.id }}">Ch. {{ b.room_number }} — Lit {{ b.bed_number }} ({{ b.service.name }})</option>
+                    {% endfor %}
+                </select>
+            </div>
+            <div style="display: flex; justify-content: flex-end; gap: 8px; padding-top: 8px; border-top: 1px solid #e2e8f0;">
+                <button type="button" onclick="closeAdminChangeRoomModal()" style="padding: 7px 14px; border-radius: 8px; border: 1px solid #cbd5e1; background: #ffffff; color: #475569; font-size: 12px; font-weight: 700; cursor: pointer;">
+                    Annuler
+                </button>
+                <button type="submit" style="padding: 7px 14px; border-radius: 8px; border: none; background: #4f46e5; color: #ffffff; font-size: 12px; font-weight: 700; cursor: pointer;">
+                    Enregistrer la chambre
+                </button>
+            </div>
+        </form>
+    </div>
+</div>
+<script>
+function openAdminChangeRoomModal(patientId, patientName, currentBedId, currentBedLabel) {
+    var modal = document.getElementById('adminChangeRoomModal');
+    var form = document.getElementById('adminChangeRoomForm');
+    var nameEl = document.getElementById('adminRoomPatientName');
+    var sel = document.getElementById('adminRoomBedSelect');
+
+    form.action = '/core/patients/' + patientId + '/change-room/';
+    nameEl.textContent = patientName;
+
+    // Supprimer l'ancienne option dynamique si présente
+    var oldCurrent = sel.querySelector('option[data-current="1"]');
+    if (oldCurrent) oldCurrent.remove();
+
+    if (currentBedId && currentBedLabel) {
+        var opt = document.createElement('option');
+        opt.value = currentBedId;
+        opt.textContent = 'Actuelle : ' + currentBedLabel;
+        opt.setAttribute('data-current', '1');
+        sel.insertBefore(opt, sel.firstChild.nextSibling);
+        sel.value = currentBedId;
+    } else {
+        sel.value = '';
+    }
+    modal.style.display = 'flex';
+}
+function closeAdminChangeRoomModal() {
+    document.getElementById('adminChangeRoomModal').style.display = 'none';
+}
+</script>
 {% endblock %}
 

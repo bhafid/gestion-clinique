@@ -164,14 +164,14 @@ class ProduitPharmaceutique(AuditableModel):
         decimal_places=2,
         default=Decimal("0.00"),
         validators=[MinValueValidator(Decimal("0.00"))],
-        verbose_name="Prix d'achat catalogue HT (€ / DA)",
+        verbose_name="Prix d'achat catalogue HT (DA)",
     )
     prix_moyen_pondere_ht = models.DecimalField(
         max_digits=10,
         decimal_places=2,
         default=Decimal("0.00"),
         validators=[MinValueValidator(Decimal("0.00"))],
-        verbose_name="Prix Moyen Pondéré (PMP) HT",
+        verbose_name="Prix Moyen Pondéré (PMP) HT (DA)",
     )
     taux_tva = models.DecimalField(
         max_digits=5,
@@ -185,7 +185,7 @@ class ProduitPharmaceutique(AuditableModel):
         decimal_places=2,
         default=Decimal("0.00"),
         validators=[MinValueValidator(Decimal("0.00"))],
-        verbose_name="Prix de cession / vente TTC",
+        verbose_name="Prix de cession / vente TTC (DA)",
     )
 
     # Seuils de pilotage des stocks
@@ -455,13 +455,13 @@ class CommandeAchat(AuditableModel):
         max_digits=12,
         decimal_places=2,
         default=Decimal("0.00"),
-        verbose_name="Montant total HT",
+        verbose_name="Montant total HT (DA)",
     )
     montant_total_ttc = models.DecimalField(
         max_digits=12,
         decimal_places=2,
         default=Decimal("0.00"),
-        verbose_name="Montant total TTC",
+        verbose_name="Montant total TTC (DA)",
     )
     cree_par = models.ForeignKey(
         settings.AUTH_USER_MODEL,

@@ -763,6 +763,100 @@ class CoreModuleTestCase(TestCase):
         self.assertEqual(res_dash.status_code, 200)
         self.assertContains(res_dash, "Sauvegardes &amp; Restauration")
 
+    def test_patient_change_room_only_when_service_status(self) -> None:
+        """
+        Vérifie que le numéro de chambre n'est modifiable que lorsque le statut actuel est 'SERVICE'
+        et que le changement met l'ancien lit en NETTOYAGE et le nouveau en OCCUPÉ.
+        """
+        statuses = PatientStatusConfig.ensure_default_statuses()
+        bed_1 = Bed.objects.create(service=self.dept_chir, room_number="201", bed_number="1", status=BedStatus.DISPONIBLE)
+        bed_2 = Bed.objects.create(service=self.dept_chir, room_number="202", bed_number="1", status=BedStatus.DISPONIBLE)
+
+        now = timezone.now()
+        hosp = Hospitalization.objects.create(
+            patient=self.patient,
+            bed=bed_1,
+            practitioner=self.doctor_chir,
+            admission_date=now,
+            expected_discharge_date=now + timedelta(days=3),
+            admission_reason="Observation",
+            status=HospitalizationStatus.EN_COURS,
+        )
+
+        client = Client()
+        client.force_login(self.doctor_chir)
+        change_room_url = reverse("core:patient_change_room", kwargs={"pk": self.patient.pk})
+
+        # 1. Statut ADMISSION -> chambre vide et modification refusée
+        self.patient.current_status = statuses["ADMISSION"]
+        self.patient.save(update_fields=["current_status"])
+        self.assertEqual(self.patient.current_room_number, "")
+        res_denied = client.post(change_room_url, {"bed_id": bed_2.pk})
+        self.assertEqual(res_denied.status_code, 302)
+        hosp.refresh_from_db()
+        self.assertEqual(hosp.bed_id, bed_1.pk)
+
+        # 2. Statut SERVICE -> modification acceptée
+        self.patient.current_status = statuses["SERVICE"]
+        self.patient.save(update_fields=["current_status"])
+        res_ok = client.post(change_room_url, {"bed_id": bed_2.pk})
+        self.assertEqual(res_ok.status_code, 302)
+
+        hosp.refresh_from_db()
+        bed_1.refresh_from_db()
+        bed_2.refresh_from_db()
+        self.assertEqual(hosp.bed_id, bed_2.pk)
+        self.assertEqual(bed_1.status, BedStatus.NETTOYAGE)
+        self.assertEqual(bed_2.status, BedStatus.OCCUPE)
+        self.assertEqual(self.patient.current_room_number, "202")
+
+    def test_patient_list_exclude_sortie_filter(self) -> None:
+        """
+        Vérifie le filtre d'exclusion des patients en statut SORTIE sur /core/patients/
+        et sur /admin/core/patient/.
+        """
+        statuses = PatientStatusConfig.ensure_default_statuses()
+        self.patient.current_status = statuses["SERVICE"]
+        self.patient.save(update_fields=["current_status"])
+
+        patient_sorti = Patient.objects.create(
+            nir="285057511200999",
+            last_name="SORTI_TEST",
+            first_name="Karim",
+            birth_date=date(1985, 5, 10),
+            gender="M",
+            current_status=statuses["SORTIE"],
+        )
+
+        client = Client()
+        client.force_login(self.doctor_chir)
+
+        # 1. Sans exclusion : les deux patients apparaissent
+        res_all = client.get(reverse("core:patient_list"))
+        self.assertEqual(res_all.status_code, 200)
+        self.assertContains(res_all, self.patient.last_name.upper())
+        self.assertContains(res_all, patient_sorti.last_name.upper())
+
+        # 2. Avec exclude_sortie=1 : le patient SORTIE est exclu
+        res_excl = client.get(reverse("core:patient_list") + "?exclude_sortie=1")
+        self.assertEqual(res_excl.status_code, 200)
+        self.assertContains(res_excl, self.patient.last_name.upper())
+        self.assertNotContains(res_excl, patient_sorti.last_name.upper())
+
+        # 3. Dans l'Admin avec ?exclude_sortie=exclude
+        admin_user = CustomUser.objects.create_user(
+            username="admin_filter_test",
+            password="Password123!",
+            role=UserRole.ADMIN,
+            is_staff=True,
+            is_superuser=True,
+        )
+        client.force_login(admin_user)
+        res_admin_excl = client.get("/admin/core/patient/?exclude_sortie=exclude")
+        self.assertEqual(res_admin_excl.status_code, 200)
+        self.assertContains(res_admin_excl, self.patient.ipp)
+        self.assertNotContains(res_admin_excl, patient_sorti.ipp)
+
 
 
 

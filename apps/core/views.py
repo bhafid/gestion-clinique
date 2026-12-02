@@ -549,7 +549,12 @@ class PatientListView(LoginRequiredMixin, ListView):
         if selected_codes:
             qs = qs.filter(current_status__code__in=selected_codes)
 
-        # 2. Recherche globale par texte (Nom, Prénom, Nom de naissance, IPP, NIR)
+        # 1b. Filtre d'exclusion des patients en statut SORTIE
+        exclude_sortie = self.request.GET.get("exclude_sortie", "").strip() in ("1", "true", "on", "yes")
+        if exclude_sortie and "SORTIE" not in selected_codes:
+            qs = qs.exclude(current_status__code="SORTIE")
+
+        # 2. Recherche globale par texte (Nom, Prénom, Nom de naissance, IPP, NIR, N° Chambre)
         search_q = self.request.GET.get("q", "").strip()
         if search_q:
             qs = qs.filter(
@@ -558,7 +563,8 @@ class PatientListView(LoginRequiredMixin, ListView):
                 | Q(maiden_name__icontains=search_q)
                 | Q(ipp__icontains=search_q)
                 | Q(nir__icontains=search_q)
-            )
+                | Q(hospitalizations__bed__room_number__icontains=search_q)
+            ).distinct()
 
         return qs
 
@@ -577,18 +583,120 @@ class PatientListView(LoginRequiredMixin, ListView):
         selected_codes = self.get_selected_status_codes()
         user_role = getattr(self.request.user, "role", UserRole.MEDECIN)
 
+        available_beds = list(
+            Bed.objects.select_related("service")
+            .filter(status=BedStatus.DISPONIBLE)
+            .order_by("service__code", "room_number", "bed_number")
+        )
+
         context.update({
             "active_statuses": active_statuses,
             "all_statuses": all_statuses,
+            "available_beds": available_beds,
             "total_patients_count": Patient.objects.count(),
             "selected_status_codes": selected_codes,
             "selected_status_single": selected_codes[0] if len(selected_codes) == 1 else "",
+            "exclude_sortie": self.request.GET.get("exclude_sortie", "").strip() in ("1", "true", "on", "yes"),
             "search_query": self.request.GET.get("q", "").strip(),
             "color_choices": PatientStatusColor.choices,
             "is_admin_user": self.request.user.is_superuser or user_role == UserRole.ADMIN,
             "role_config": ROLE_PORTAL_CONFIG.get(user_role, ROLE_PORTAL_CONFIG[UserRole.MEDECIN]),
         })
         return context
+
+
+@login_required
+def patient_change_room_view(request: HttpRequest, pk: int) -> HttpResponse:
+    """
+    POST /core/patients/<pk>/change-room/
+    Modifie le numéro de chambre / lit d'un patient UNIQUEMENT lorsque son statut actuel est « SERVICE ».
+    Met automatiquement l'ancien lit en NETTOYAGE et le nouveau lit en OCCUPÉ.
+    """
+    if request.method != "POST":
+        return JsonResponse({"error": "Méthode POST requise."}, status=405)
+
+    patient = get_object_or_404(
+        Patient.objects.select_related("current_status").prefetch_related("hospitalizations__bed__service"),
+        pk=pk,
+    )
+    next_url = request.POST.get("next") or request.META.get("HTTP_REFERER") or "/core/patients/"
+    if not next_url.startswith("/"):
+        next_url = "/core/patients/"
+
+    if not patient.current_status or patient.current_status.code.upper() != "SERVICE":
+        messages.error(
+            request,
+            "La modification du numéro de chambre n'est autorisée que lorsque le statut actuel du patient est « Service ».",
+        )
+        return redirect(next_url)
+
+    bed_id = request.POST.get("bed_id", "").strip()
+    if not bed_id.isdigit():
+        messages.error(request, "Veuillez sélectionner une chambre / un lit valide.")
+        return redirect(next_url)
+
+    new_bed = get_object_or_404(Bed.objects.select_related("service"), pk=int(bed_id))
+    active_hosp = patient.active_hospitalization
+
+    if active_hosp and active_hosp.bed_id == new_bed.id:
+        messages.info(
+            request,
+            f"{patient.last_name.upper()} {patient.first_name} est déjà affecté(e) à la chambre {new_bed.room_number} (Lit {new_bed.bed_number}).",
+        )
+        return redirect(next_url)
+
+    if new_bed.status != BedStatus.DISPONIBLE:
+        messages.error(
+            request,
+            f"La chambre {new_bed.room_number} (Lit {new_bed.bed_number}) n'est pas disponible (Statut : {new_bed.get_status_display()}).",
+        )
+        return redirect(next_url)
+
+    try:
+        with transaction.atomic():
+            old_room_label = (
+                f"Ch. {active_hosp.bed.room_number} (Lit {active_hosp.bed.bed_number})"
+                if active_hosp and active_hosp.bed_id
+                else "Aucune"
+            )
+            if active_hosp:
+                active_hosp.bed = new_bed
+                active_hosp.full_clean()
+                active_hosp.save()
+            else:
+                now = timezone.now()
+                new_hosp = Hospitalization(
+                    patient=patient,
+                    bed=new_bed,
+                    practitioner=request.user if getattr(request.user, "is_medical_doctor", False) else None,
+                    admission_date=now,
+                    expected_discharge_date=now + timedelta(days=3),
+                    admission_reason="Affectation en chambre (Statut Service)",
+                    status=HospitalizationStatus.EN_COURS,
+                )
+                new_hosp.full_clean()
+                new_hosp.save()
+
+            SecurityAuditLog.log_action(
+                user=request.user,
+                action_type=AuditActionType.UPDATE,
+                resource_name=f"Chambre Patient {patient.ipp}",
+                details=(
+                    f"Changement de chambre pour {patient.last_name.upper()} {patient.first_name} ({patient.ipp}) : "
+                    f"{old_room_label} -> Ch. {new_bed.room_number} (Lit {new_bed.bed_number}, {new_bed.service.name})."
+                ),
+                ip_address=request.META.get("REMOTE_ADDR"),
+            )
+
+        messages.success(
+            request,
+            f"Chambre mise à jour pour {patient.last_name.upper()} {patient.first_name} : "
+            f"Ch. {new_bed.room_number} — Lit {new_bed.bed_number} ({new_bed.service.name}).",
+        )
+    except ValidationError as exc:
+        messages.error(request, f"Impossible de modifier la chambre : {exc}")
+
+    return redirect(next_url)
 
 
 @login_required

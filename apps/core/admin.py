@@ -106,26 +106,101 @@ class PatientStatusHistoryAdmin(admin.ModelAdmin):
     new_status_badge.short_description = "Nouveau Statut"
 
 
+class ExcludeSortieStatusFilter(admin.SimpleListFilter):
+    """Filtre latéral Admin pour exclure ou inclure les patients en statut Sortie."""
+
+    title = "Sorties (Statut Actuel)"
+    parameter_name = "exclude_sortie"
+
+    def lookups(self, request, model_admin):
+        return (
+            ("exclude", "Exclure les sorties (Présents uniquement)"),
+            ("only_sortie", "Uniquement les sorties"),
+        )
+
+    def queryset(self, request, queryset):
+        if self.value() == "exclude":
+            return queryset.exclude(current_status__code="SORTIE")
+        if self.value() == "only_sortie":
+            return queryset.filter(current_status__code="SORTIE")
+        return queryset
+
+
 @admin.register(Patient)
 class PatientAdmin(admin.ModelAdmin):
     change_list_template = "admin/core/patient/change_list.html"
     list_display = [
         "ipp",
         "last_name",
+        "maiden_name",
         "first_name",
         "birth_date",
         "gender",
         "blood_group",
+        "room_number_display",
         "current_status_badge",
         "status_updated_at",
         "nir_masked",
         "readmission_button",
         "consent_pdf_button",
     ]
-    list_filter = ["current_status", "blood_group", "gender", "created_at"]
-    search_fields = ["ipp", "last_name", "first_name", "nir", "email"]
+    list_filter = [ExcludeSortieStatusFilter, "current_status", "blood_group", "gender", "created_at"]
+    search_fields = ["ipp", "last_name", "maiden_name", "first_name", "nir", "email", "hospitalizations__bed__room_number"]
     readonly_fields = ["ipp", "status_updated_at", "created_at", "updated_at"]
     inlines = [PatientStatusHistoryInline]
+
+    def get_queryset(self, request):
+        return (
+            super()
+            .get_queryset(request)
+            .select_related("current_status")
+            .prefetch_related("hospitalizations__bed__service")
+        )
+
+    def changelist_view(self, request, extra_context=None):
+        extra_context = extra_context or {}
+        extra_context["available_beds"] = list(
+            Bed.objects.select_related("service")
+            .filter(status=BedStatus.DISPONIBLE)
+            .order_by("service__code", "room_number", "bed_number")
+        )
+        return super().changelist_view(request, extra_context=extra_context)
+
+    def room_number_display(self, obj: Patient) -> str:
+        is_service = bool(obj.current_status and obj.current_status.code.upper() == "SERVICE")
+        if not is_service:
+            return ""
+        hosp = obj.active_hospitalization
+        if hosp and hosp.bed_id:
+            badge = format_html(
+                '<span style="display: inline-block; padding: 3px 9px; border-radius: 6px; font-weight: 700; '
+                'background: #e0f2fe; color: #0369a1; border: 1px solid #bae6fd; white-space: nowrap; font-size: 11px;" '
+                'title="{} — Lit {}">🚪 Ch. {}</span>',
+                hosp.bed.service.name if hosp.bed.service_id else "",
+                hosp.bed.bed_number,
+                hosp.bed.room_number,
+            )
+            return format_html(
+                '<div style="display: inline-flex; align-items: center; gap: 5px; white-space: nowrap;">'
+                '{}'
+                '<button type="button" onclick="openAdminChangeRoomModal({}, \'{}\', \'{}\', \'{}\')" '
+                'style="padding: 3px 7px; border-radius: 6px; border: 1px solid #818cf8; background: #eef2ff; color: #3730a3; '
+                'font-size: 11px; font-weight: 700; cursor: pointer;" title="Modifier le numéro de chambre">✏️</button>'
+                '</div>',
+                badge,
+                obj.pk,
+                f"{obj.last_name.upper()} {obj.first_name}".replace("'", "\\'"),
+                hosp.bed_id,
+                f"Ch. {hosp.bed.room_number} (Lit {hosp.bed.bed_number} • {hosp.bed.service.code})".replace("'", "\\'"),
+            )
+        return format_html(
+            '<button type="button" onclick="openAdminChangeRoomModal({}, \'{}\', \'\', \'\')" '
+            'style="padding: 3px 8px; border-radius: 6px; border: 1px solid #818cf8; background: #eef2ff; color: #3730a3; '
+            'font-size: 11px; font-weight: 700; cursor: pointer; white-space: nowrap;">🚪 Attribuer chambre</button>',
+            obj.pk,
+            f"{obj.last_name.upper()} {obj.first_name}".replace("'", "\\'"),
+        )
+    room_number_display.short_description = "N° Chambre"
 
     def readmission_button(self, obj: Patient) -> str:
         if not obj.pk:
@@ -168,7 +243,9 @@ class PatientAdmin(admin.ModelAdmin):
 
     def get_readonly_fields(self, request, obj=None):
         ro = list(super().get_readonly_fields(request, obj))
-        if getattr(request.user, "role", None) == UserRole.GESTIONNAIRE_ADMISSION:
+        if obj is None and "ipp" in ro:
+            ro.remove("ipp")
+        if obj is not None and getattr(request.user, "role", None) == UserRole.GESTIONNAIRE_ADMISSION:
             # Allergies vitales en lecture seule uniquement (sécurité placement lit)
             if "known_allergies" not in ro:
                 ro.append("known_allergies")
@@ -176,6 +253,17 @@ class PatientAdmin(admin.ModelAdmin):
 
     def get_exclude(self, request, obj=None):
         excluded = list(super().get_exclude(request, obj) or [])
+        if obj is None:
+            for field_name in (
+                "ipp",
+                "national_id_number",
+                "blood_group",
+                "known_allergies",
+                "major_medical_history",
+                "ongoing_treatments",
+            ):
+                if field_name not in excluded:
+                    excluded.append(field_name)
         if getattr(request.user, "role", None) == UserRole.GESTIONNAIRE_ADMISSION:
             # Secret médical strict : Aucun accès aux antécédents médicaux ni aux traitements/prescriptions
             for field_name in ("major_medical_history", "ongoing_treatments"):

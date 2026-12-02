@@ -204,7 +204,7 @@ def normalize_admission_data(
         patient = source
         hosp = patient.hospitalizations.select_related("bed__service", "practitioner").order_by("-admission_date").first()
         if hosp:
-            practitioner = getattr(hosp, "practitioner", None)
+            practitioner = getattr(hosp, "practitioner", None) or getattr(patient, "attending_physician", None)
             provider_str = (
                 f"Dr {practitioner.get_full_name() or practitioner.username}"
                 if practitioner
@@ -214,7 +214,12 @@ def normalize_admission_data(
             adm_id = f"ADM-{hosp.admission_date.strftime('%Y')}-{hosp.id:05d}"
             adm_date = _format_date_fr(hosp.admission_date, include_time=True)
         else:
-            provider_str = "Médecin praticien référent"
+            attending = getattr(patient, "attending_physician", None)
+            provider_str = (
+                f"Dr {attending.get_full_name() or attending.username}"
+                if attending
+                else "Médecin praticien référent"
+            )
             bed_str = "Admission ambulatoire / En attente de lit"
             adm_id = f"ADM-{timezone.now().strftime('%Y')}-{patient.id or 1:05d}"
             adm_date = _format_date_fr(timezone.now(), include_time=True)
@@ -548,20 +553,17 @@ def _generate_with_reportlab(data: Dict[str, str]) -> bytes:
     # 3. CORPS DU TEXTE — SECTION CONSENTEMENT AUX SOINS & ANESTHÉSIE
     story.append(Paragraph("2. CONSENTEMENT ÉCLAIRÉ AUX SOINS, EXAMENS ET INTERVENTIONS", style_section_heading))
 
-    consent_paragraph_1 = (
+    consent_paragraph = (
         f"Je soussigné(e), <b>{data['patient_name']}</b> (ou son représentant légal "
         f"<b>{data['repr_name']}</b>, agissant en qualité de <b>{data['repr_relation']}</b>), "
-        f"donne par la présente mon consentement libre et éclairé pour les soins, examens, "
-        f"interventions et traitements médicaux jugés nécessaires par l'équipe médicale de l'établissement."
-    )
-    consent_paragraph_2 = (
-        f"Je soussigné(e) déclare avoir pris connaissance de ma maladie, du type d'intervention/examens, "
-        f"des risques opératoires liés à l'anesthésie ainsi qu'à l'intervention que je dois subir et donne "
-        f"mon consentement pour les soins prescrits par mon médecin traitant."
+        f"donne par la présente mon consentement libre et éclairé pour les soins prescrits "
+        f"par mon médecin traitant. Et déclare avoir pris connaissance de ma maladie, du type "
+        f"d'intervention/examens, des risques opératoires liés à l'anesthésie ainsi qu'à "
+        f"l'intervention que je dois subir."
     )
 
     consent_box = Table(
-        [[Paragraph(consent_paragraph_1 + "<br/><br/>" + consent_paragraph_2, style_body)]],
+        [[Paragraph(consent_paragraph, style_body)]],
         colWidths=[usable_width],
     )
     consent_box.setStyle(
@@ -576,33 +578,6 @@ def _generate_with_reportlab(data: Dict[str, str]) -> bytes:
         )
     )
     story.append(consent_box)
-    story.append(Spacer(1, 5 * mm))
-
-    # 4. CORPS DU TEXTE — SECTION DÉCHARGE & RESPONSABILITÉ
-    story.append(Paragraph("3. DÉCHARGE DE RESPONSABILITÉ & EFFETS PERSONNELS", style_section_heading))
-
-    discharge_paragraph = (
-        "Je reconnais avoir été informé(e) des risques potentiels liés aux traitements et procédures. "
-        "De plus, je décharge l'établissement de toute responsabilité concernant la perte ou le vol "
-        "d'objets de valeur non déposés au coffre de la clinique lors de mon admission."
-    )
-    discharge_box = Table(
-        [[Paragraph(discharge_paragraph, style_body)]],
-        colWidths=[usable_width],
-    )
-    discharge_box.setStyle(
-        TableStyle(
-            [
-                ("BACKGROUND", (0, 0), (-1, -1), BG_LIGHT),
-                ("BOX", (0, 0), (-1, -1), 0.6, BORDER_COLOR),
-                ("LEFTPADDING", (0, 0), (-1, -1), 4 * mm),
-                ("RIGHTPADDING", (0, 0), (-1, -1), 4 * mm),
-                ("TOPPADDING", (0, 0), (-1, -1), 3.5 * mm),
-                ("BOTTOMPADDING", (0, 0), (-1, -1), 3.5 * mm),
-            ]
-        )
-    )
-    story.append(discharge_box)
 
     if data.get("additional_notes"):
         story.append(Spacer(1, 4 * mm))
@@ -662,7 +637,7 @@ def _generate_with_reportlab(data: Dict[str, str]) -> bytes:
 
     signature_block = KeepTogether(
         [
-            Paragraph("4. VALIDATION ET SIGNATURES DES PARTIES", style_section_heading),
+            Paragraph("3. VALIDATION ET SIGNATURES DES PARTIES", style_section_heading),
             Spacer(1, 1.5 * mm),
             sig_table,
         ]
@@ -838,39 +813,23 @@ def _generate_with_native_pdf(data: Dict[str, str]) -> bytes:
         y -= box_h + 18.0
 
     # 3. SECTION 2 : CONSENTEMENT AUX SOINS
-    consent_p1 = (
+    consent_p = (
         f"Je soussigné(e), {data['patient_name']} (ou son représentant légal {data['repr_name']}, "
         f"agissant en qualité de {data['repr_relation']}), donne par la présente mon consentement "
-        f"libre et éclairé pour les soins, examens, interventions et traitements médicaux jugés "
-        f"nécessaires par l'équipe médicale de l'établissement."
+        f"libre et éclairé pour les soins prescrits par mon médecin traitant. Et déclare avoir pris "
+        f"connaissance de ma maladie, du type d'intervention/examens, des risques opératoires liés à "
+        f"l'anesthésie ainsi qu'à l'intervention que je dois subir."
     )
-    consent_p2 = (
-        f"Je soussigné(e) avoir pris connaissance de ma maladie, du type d'intervention/examens, "
-        f"des risques opératoires liés à l'anesthésie ainsi qu'à l'intervention que je dois subir "
-        f"et donne mon consentement pour les soins prescrits par mon médecin ({data['provider_id']})."
-    )
-    write_section_box("2. CONSENTEMENT ÉCLAIRÉ AUX SOINS, EXAMENS ET INTERVENTIONS", [consent_p1, consent_p2])
-
-    # 4. SECTION 3 : DÉCHARGE & RESPONSABILITÉ
-    discharge_p = (
-        "Je reconnais avoir été informé(e) des risques potentiels liés aux traitements et procédures. "
-        "De plus, je décharge l'établissement de toute responsabilité concernant la perte ou le vol "
-        "d'objets de valeur non déposés au coffre de l'hôpital lors de mon admission."
-    )
-    write_section_box(
-        "3. DÉCHARGE DE RESPONSABILITÉ & EFFETS PERSONNELS",
-        [discharge_p],
-        fill=(0.973, 0.980, 0.988),
-    )
+    write_section_box("2. CONSENTEMENT ÉCLAIRÉ AUX SOINS, EXAMENS ET INTERVENTIONS", [consent_p])
 
     if data.get("additional_notes"):
         write_section_box("OBSERVATIONS COMPLÉMENTAIRES", [data["additional_notes"]])
 
-    # 5. BLOC DE SIGNATURE CÔTÉ À CÔTE (Protection anti-isolement sur page blanche)
+    # 4. BLOC DE SIGNATURE CÔTÉ À CÔTE (Protection anti-isolement sur page blanche)
     if y - SIGNATURE_BLOCK_HEIGHT < BOTTOM_LIMIT:
         new_page()
 
-    draw_text(MARGIN, y, "4. VALIDATION ET SIGNATURES DES PARTIES", bold=True, size=10.5, rgb=(0.047, 0.290, 0.431))
+    draw_text(MARGIN, y, "3. VALIDATION ET SIGNATURES DES PARTIES", bold=True, size=10.5, rgb=(0.047, 0.290, 0.431))
     y -= 10.0
 
     col_w = (USABLE_W - 16.0) / 2.0

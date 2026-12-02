@@ -78,9 +78,9 @@
     "semantic_hash": "d41d8cd98f00b204e9800998ecf8427e"
   },
   "apps/core/admin.py": {
-    "mtime": 1794928481.7985103,
-    "seen": 1794928644.0346646,
-    "ast_hash": "0fbf5a3cfad2e7ac685970446c388dff",
+    "mtime": 1796210349.6289482,
+    "seen": 1796210924.3229973,
+    "ast_hash": "1c29dfdc98ad23d78b81f8a53839d56a",
     "semantic_hash": ""
   },
   "apps/core/apps.py": {
@@ -174,33 +174,33 @@
     "semantic_hash": "d41d8cd98f00b204e9800998ecf8427e"
   },
   "apps/core/models.py": {
-    "mtime": 1794489385.845762,
-    "seen": 1794489728.4230459,
-    "ast_hash": "d9d6ba7c126cec44a98f524df69798c8",
-    "semantic_hash": "d9d6ba7c126cec44a98f524df69798c8"
+    "mtime": 1796210347.8103013,
+    "seen": 1796210924.3356092,
+    "ast_hash": "50f66d235d750c36915c0638e9c37571",
+    "semantic_hash": ""
   },
   "apps/core/pdf_consent_service.py": {
-    "mtime": 1794395175.5386631,
-    "seen": 1794489728.4230464,
-    "ast_hash": "c4a21d91b5af03d817191ff5605df911",
-    "semantic_hash": "c4a21d91b5af03d817191ff5605df911"
+    "mtime": 1796210351.2711847,
+    "seen": 1796210924.335614,
+    "ast_hash": "81d48f2ea1e94af385607032e25d86c5",
+    "semantic_hash": ""
   },
   "apps/core/tests.py": {
-    "mtime": 1794910181.8033516,
-    "seen": 1794910642.652721,
-    "ast_hash": "7c9300d858f4e292eed52ef9fb69b219",
+    "mtime": 1796208829.9880326,
+    "seen": 1796209040.701206,
+    "ast_hash": "988084aaba37729ab1640b98e79b7cff",
     "semantic_hash": ""
   },
   "apps/core/urls.py": {
-    "mtime": 1794909059.576357,
-    "seen": 1794909777.0690048,
-    "ast_hash": "c32a865b9acd9d1fe2a83fa055e4ffd7",
+    "mtime": 1796206932.9523022,
+    "seen": 1796207150.781632,
+    "ast_hash": "658dbb9e2592f41f77dca4a8e1548a3c",
     "semantic_hash": ""
   },
   "apps/core/views.py": {
-    "mtime": 1794909629.1486382,
-    "seen": 1794909777.0690072,
-    "ast_hash": "3fa49440fce20393782ad255c5a7aff9",
+    "mtime": 1796208809.6242664,
+    "seen": 1796209040.7013478,
+    "ast_hash": "3162f6f053a60c481f9b775a7777e5c7",
     "semantic_hash": ""
   },
   "apps/facturation/__init__.py": {
@@ -408,9 +408,9 @@
     "semantic_hash": "3cc425b74ba7164a5565d4f5066abb84"
   },
   "apps/pharmacie/models.py": {
-    "mtime": 1794911057.3423672,
-    "seen": 1794911240.8787756,
-    "ast_hash": "4c7c9a19f3d7afa55ec9b801eb2ec27e",
+    "mtime": 1796205519.3342655,
+    "seen": 1796206711.4680605,
+    "ast_hash": "592144a5929effaa4d731c31f6b6249b",
     "semantic_hash": ""
   },
   "apps/pharmacie/services.py": {
@@ -420,9 +420,9 @@
     "semantic_hash": ""
   },
   "apps/pharmacie/tests.py": {
-    "mtime": 1794911956.254341,
-    "seen": 1794912124.1471677,
-    "ast_hash": "00b48dff8cc11d0a093854f87ab01a3a",
+    "mtime": 1796205519.5853405,
+    "seen": 1796206711.4681854,
+    "ast_hash": "2e884160115faa09b721e42eca84b382",
     "semantic_hash": ""
   },
   "apps/pharmacie/urls.py": {
@@ -432,9 +432,9 @@
     "semantic_hash": ""
   },
   "apps/pharmacie/views.py": {
-    "mtime": 1794911890.8633769,
-    "seen": 1794912124.147174,
-    "ast_hash": "881ff90700be39a63b8a019cffb0f118",
+    "mtime": 1796205519.636808,
+    "seen": 1796206711.4683108,
+    "ast_hash": "ae944a4b59cc8714919f50391588c011",
     "semantic_hash": ""
   },
   "apps/urologie/__init__.py": {
@@ -852,9 +852,9 @@
     "semantic_hash": ""
   },
   "adk-samples/.github/dependabot.yml": {
-    "mtime": 1794488801.0409687,
-    "seen": 1794908609.665094,
-    "ast_hash": "4c42d9e6e561b9d40e1d387727b149c5",
+    "mtime": 1795688925.0485117,
+    "seen": 1796202894.327081,
+    "ast_hash": "600636a23da6178bad60f797617ae87f",
     "semantic_hash": ""
   },
   "adk-samples/.github/policy.yml": {
@@ -1026,9 +1026,9 @@
     "semantic_hash": ""
   },
   "adk-samples/.github/scripts/process_issue_response.py": {
-    "mtime": 1794488801.072554,
-    "seen": 1794908609.6651378,
-    "ast_hash": "33741cb1cfab895861f9792b143939c6",
+    "mtime": 1795688925.050983,
+    "seen": 1796202894.3309844,
+    "ast_hash": "582651cbc05b07f223282fc6422e7b84",
     "semantic_hash": ""
   },
   "adk-samples/.github/scripts/recipe_canary_matrix.py": {
@@ -1080,9 +1080,9 @@
     "semantic_hash": ""
   },
   "adk-samples/.github/scripts/tests/test_ai_workflow_hardening.py": {
-    "mtime": 1794488801.082991,
-    "seen": 1794908609.6651502,
-    "ast_hash": "bfca543a9919924c151d6958f22b1e1b",
+    "mtime": 1795688925.052029,
+    "seen": 1796202894.3341107,
+    "ast_hash": "92a0811ae4aa99c0cae11904f321a7fe",
     "semantic_hash": ""
   },
   "adk-samples/.github/scripts/tests/test_canary_issues.py": {
@@ -1230,9 +1230,9 @@
     "semantic_hash": ""
   },
   "adk-samples/.github/scripts/tests/test_process_issue_response.py": {
-    "mtime": 1794488801.1066246,
-    "seen": 1794908609.6651828,
-    "ast_hash": "80afd783d77ab1ee93a8bd59d81edef2",
+    "mtime": 1795688925.0543752,
+    "seen": 1796202894.337604,
+    "ast_hash": "687a729143f56e05c827bc3a37fd8540",
     "semantic_hash": ""
   },
   "adk-samples/.github/scripts/tests/test_recipe_canary_matrix.py": {
@@ -1260,9 +1260,9 @@
     "semantic_hash": ""
   },
   "adk-samples/.github/scripts/tests/test_recipe_proposal_lane.py": {
-    "mtime": 1794488801.1098661,
-    "seen": 1794908609.6651893,
-    "ast_hash": "b32d52b62ee57feb58f788382e57566b",
+    "mtime": 1795688925.0554638,
+    "seen": 1796202894.3381689,
+    "ast_hash": "ff141cc8629f139093b3a88e6adc3601",
     "semantic_hash": ""
   },
   "adk-samples/.github/scripts/tests/test_review_budget.py": {
@@ -1290,9 +1290,9 @@
     "semantic_hash": ""
   },
   "adk-samples/.github/workflows/_ai-issue-response-core.yml": {
-    "mtime": 1794488801.1200128,
-    "seen": 1794908609.6651957,
-    "ast_hash": "a23301c757e6899d7155e3ab77179b69",
+    "mtime": 1795688925.0564973,
+    "seen": 1796202894.338759,
+    "ast_hash": "9968656ea54be72620b430ad8856b01e",
     "semantic_hash": ""
   },
   "adk-samples/.github/workflows/_ai-issue-triage-core.yml": {
@@ -1302,9 +1302,9 @@
     "semantic_hash": ""
   },
   "adk-samples/.github/workflows/_ai-pr-review-core.yml": {
-    "mtime": 1794488801.123013,
-    "seen": 1794908609.665198,
-    "ast_hash": "6acc644fda733d0c81e52e8bb0991957",
+    "mtime": 1795688925.0575056,
+    "seen": 1796202894.3388975,
+    "ast_hash": "8455db287d1f17783e19eaf4622db9ff",
     "semantic_hash": ""
   },
   "adk-samples/.github/workflows/ai-issue-automated-triage.yml": {
@@ -1314,9 +1314,9 @@
     "semantic_hash": ""
   },
   "adk-samples/.github/workflows/ai-issue-quick-response.yml": {
-    "mtime": 1794488801.124872,
-    "seen": 1794908609.6652005,
-    "ast_hash": "6a7990fccf45b25cb2dda8c08dcc7b33",
+    "mtime": 1795688925.0595112,
+    "seen": 1796202894.3390431,
+    "ast_hash": "b179bef05402b0a1c313427e8156a65e",
     "semantic_hash": ""
   },
   "adk-samples/.github/workflows/ai-issue-scheduled-triage.yml": {
@@ -1362,9 +1362,9 @@
     "semantic_hash": ""
   },
   "adk-samples/.github/workflows/dependabot-housekeeping.yml": {
-    "mtime": 1794488801.1310596,
-    "seen": 1794908609.6652107,
-    "ast_hash": "a9fe0e30b8b0e80a292033163d1eed47",
+    "mtime": 1795688925.060509,
+    "seen": 1796202894.3399873,
+    "ast_hash": "4e7ff45cbd8bed02fbb779c560e6b6ef",
     "semantic_hash": ""
   },
   "adk-samples/.github/workflows/dependency-cve-scan.yml": {
@@ -1380,9 +1380,9 @@
     "semantic_hash": ""
   },
   "adk-samples/.github/workflows/global-checks.yml": {
-    "mtime": 1794488801.1320698,
-    "seen": 1794908609.6652143,
-    "ast_hash": "0dfeefb85dff0cb5d1c6647171515312",
+    "mtime": 1795688925.0615137,
+    "seen": 1796202894.3402588,
+    "ast_hash": "37e0fcfaf5f6360f42382da030c606ea",
     "semantic_hash": ""
   },
   "adk-samples/.github/workflows/go-format.yml": {
@@ -1398,9 +1398,9 @@
     "semantic_hash": ""
   },
   "adk-samples/.github/workflows/go-validate-recipe.yml": {
-    "mtime": 1794488801.1345694,
-    "seen": 1794908609.6652176,
-    "ast_hash": "c88375c57b8ed95eee2475a0e4729204",
+    "mtime": 1795688925.062544,
+    "seen": 1796202894.340559,
+    "ast_hash": "3413154b662cdaf2b254aacec7664b33",
     "semantic_hash": ""
   },
   "adk-samples/.github/workflows/java-format.yml": {
@@ -1410,111 +1410,111 @@
     "semantic_hash": ""
   },
   "adk-samples/.github/workflows/java-tests.yml": {
-    "mtime": 1794488801.1365619,
-    "seen": 1794908609.6652198,
-    "ast_hash": "f6d460305996ca074bf7c1bad8986191",
+    "mtime": 1795688925.063049,
+    "seen": 1796202894.3407075,
+    "ast_hash": "25339851e2234e3a96a2e64471e16823",
     "semantic_hash": ""
   },
   "adk-samples/.github/workflows/java-validate-recipe.yml": {
-    "mtime": 1794488801.137569,
-    "seen": 1794908609.6652212,
-    "ast_hash": "63028ee85cc58d2a84664c80d2c0675c",
+    "mtime": 1795688925.063049,
+    "seen": 1796202894.3407092,
+    "ast_hash": "0df748ccb4c756bf2107549c068630bf",
     "semantic_hash": ""
   },
   "adk-samples/.github/workflows/kotlin-format.yml": {
-    "mtime": 1794488801.1389635,
-    "seen": 1794908609.6652224,
-    "ast_hash": "80ce5b13cdda3906cf327f3e02513441",
+    "mtime": 1795688925.064056,
+    "seen": 1796202894.3407109,
+    "ast_hash": "13b0cd6691524c9994220476fe878b43",
     "semantic_hash": ""
   },
   "adk-samples/.github/workflows/kotlin-tests.yml": {
-    "mtime": 1794488801.1389635,
-    "seen": 1794908609.6652234,
-    "ast_hash": "527f1ee99ef348308392b77d50bc31cb",
+    "mtime": 1795688925.065057,
+    "seen": 1796202894.3407125,
+    "ast_hash": "e0ce3931e2a10096b448a3622cb9c299",
     "semantic_hash": ""
   },
   "adk-samples/.github/workflows/kotlin-validate-recipe.yml": {
-    "mtime": 1794488801.1399834,
-    "seen": 1794908609.6652248,
-    "ast_hash": "5dea9ab6ee676d39cda1a38143bb23fc",
+    "mtime": 1795688925.066057,
+    "seen": 1796202894.3407137,
+    "ast_hash": "e24ff1171d9d7bf5dca9e038815d6219",
     "semantic_hash": ""
   },
   "adk-samples/.github/workflows/python-dependency-policy.yml": {
-    "mtime": 1794488801.142023,
-    "seen": 1794908609.6652257,
-    "ast_hash": "90f8edb5fae2af58ad7ba4f6485d9329",
+    "mtime": 1795688925.0685263,
+    "seen": 1796202894.3407197,
+    "ast_hash": "b8f1f3ff830e2fa8c9f39bd66fc1c4fb",
     "semantic_hash": ""
   },
   "adk-samples/.github/workflows/python-format.yml": {
-    "mtime": 1794488801.14304,
-    "seen": 1794908609.665227,
-    "ast_hash": "9cc71501e0eba460a08ab876c83fee68",
+    "mtime": 1795688925.0685263,
+    "seen": 1796202894.340721,
+    "ast_hash": "a0f01977a620fd52bb397c4fa40c0d8e",
     "semantic_hash": ""
   },
   "adk-samples/.github/workflows/python-tests.yml": {
-    "mtime": 1794488801.1441514,
-    "seen": 1794908609.6652281,
-    "ast_hash": "5199485f4c4b4b5b9776d86c214c5294",
+    "mtime": 1795688925.0695243,
+    "seen": 1796202894.340722,
+    "ast_hash": "1512a095f0e51a8f40ea43c8e6428397",
     "semantic_hash": ""
   },
   "adk-samples/.github/workflows/python-validate-recipe.yml": {
-    "mtime": 1794488801.1441514,
-    "seen": 1794908609.665229,
-    "ast_hash": "e2d06de3440c8f251cd7408be9feabf4",
+    "mtime": 1795688925.0695243,
+    "seen": 1796202894.3407238,
+    "ast_hash": "08a4efbef27a7d53bfd65ec689a1b531",
     "semantic_hash": ""
   },
   "adk-samples/.github/workflows/recipe-canary.yml": {
-    "mtime": 1794488801.1451683,
-    "seen": 1794908609.66523,
-    "ast_hash": "c2767ae11458f3462b08111933195848",
+    "mtime": 1795688925.0707452,
+    "seen": 1796202894.340725,
+    "ast_hash": "faa886ddca299c6abac24e90da9afe4d",
     "semantic_hash": ""
   },
   "adk-samples/.github/workflows/recipe-deprecator.yml": {
-    "mtime": 1794488801.1461668,
-    "seen": 1794908609.6652315,
-    "ast_hash": "d9a24b6737cae6e2b63ee1eab8b48dfa",
+    "mtime": 1795688925.0707452,
+    "seen": 1796202894.3407264,
+    "ast_hash": "44c29e5321e9dbf90e636c437cbffb4f",
     "semantic_hash": ""
   },
   "adk-samples/.github/workflows/recipe-docker-build.yml": {
-    "mtime": 1794488801.1461668,
-    "seen": 1794908609.6652324,
-    "ast_hash": "a14ccd0ee82126fdf3cb4908ca848e8a",
+    "mtime": 1795688925.0726595,
+    "seen": 1796202894.340728,
+    "ast_hash": "d13fa847bae1dccf011ea7cb9e1f3b85",
     "semantic_hash": ""
   },
   "adk-samples/.github/workflows/recipe-images.yml": {
-    "mtime": 1794488801.147166,
-    "seen": 1794908609.6652336,
-    "ast_hash": "593cdbec1234c29c3b5216a4e352ef8d",
+    "mtime": 1795688925.0747097,
+    "seen": 1796202894.3407292,
+    "ast_hash": "fd9b6475ceed43e0849587e167097a95",
     "semantic_hash": ""
   },
   "adk-samples/.github/workflows/recipe-proposal-intake.yml": {
-    "mtime": 1794488801.1481652,
-    "seen": 1794908609.665235,
-    "ast_hash": "51e1ce4107e11df780ae769ae61b56f6",
+    "mtime": 1795688925.0761335,
+    "seen": 1796202894.3407307,
+    "ast_hash": "4a38d7895ad9d71ea4fb51fbe9fd9039",
     "semantic_hash": ""
   },
   "adk-samples/.github/workflows/review-gate.yml": {
-    "mtime": 1794488801.149169,
-    "seen": 1794908609.665236,
-    "ast_hash": "3492aea64642ff6ccd26f934bc9596b0",
+    "mtime": 1795688925.0766418,
+    "seen": 1796202894.3407319,
+    "ast_hash": "6c974460218a262c66b44d3c1528737d",
     "semantic_hash": ""
   },
   "adk-samples/.github/workflows/stale-branch-sweep.yml": {
-    "mtime": 1794488801.1501687,
-    "seen": 1794908609.6652372,
-    "ast_hash": "847ffa23843d87f244a8bfff47767c1f",
+    "mtime": 1795688925.077706,
+    "seen": 1796202894.3407333,
+    "ast_hash": "df9aa7a76983889496b26927fee04387",
     "semantic_hash": ""
   },
   "adk-samples/.github/workflows/stale-sweep.yml": {
-    "mtime": 1794488801.1511672,
-    "seen": 1794908609.6652386,
-    "ast_hash": "398606d9a9884e5c4ff0b0abb0a512ff",
+    "mtime": 1795688925.078679,
+    "seen": 1796202894.3407345,
+    "ast_hash": "b69c0cea49f51dc0567a39b7d14c286b",
     "semantic_hash": ""
   },
   "adk-samples/.github/workflows/tools-tests.yml": {
-    "mtime": 1794488801.1511672,
-    "seen": 1794908609.6652396,
-    "ast_hash": "9bbc332d59c14275002f7db6d5151129",
+    "mtime": 1795688925.078679,
+    "seen": 1796202894.3407354,
+    "ast_hash": "e4031abc2afd54e1e347e475d739d6de",
     "semantic_hash": ""
   },
   "adk-samples/.github/workflows/typescript-format.yml": {
@@ -1530,21 +1530,21 @@
     "semantic_hash": ""
   },
   "adk-samples/.github/workflows/typescript-validate-recipe.yml": {
-    "mtime": 1794488801.1541703,
-    "seen": 1794908609.665243,
-    "ast_hash": "589ff467ff7bf05b99f3da7b824b98f8",
+    "mtime": 1795688925.079708,
+    "seen": 1796202894.341015,
+    "ast_hash": "67d0fb8a0d4d080f4b0939ddb5496b05",
     "semantic_hash": ""
   },
   "adk-samples/.github/workflows/validate-recipe-structure.yml": {
-    "mtime": 1794488801.1554456,
-    "seen": 1794908609.6652443,
-    "ast_hash": "80091363cfd16056c00c8a5fb59cb306",
+    "mtime": 1795688925.079708,
+    "seen": 1796202894.3410168,
+    "ast_hash": "28f860a48f9872459da6abdee9b815e9",
     "semantic_hash": ""
   },
   "adk-samples/.github/workflows/workflow-security-lint.yml": {
-    "mtime": 1794488801.1564622,
-    "seen": 1794908609.6652455,
-    "ast_hash": "bb90be4d57aaa89f6c442efc9dc0865b",
+    "mtime": 1795688925.0806499,
+    "seen": 1796202894.3410182,
+    "ast_hash": "3f1a5ae5e9d053b068f9a9862d69680d",
     "semantic_hash": ""
   },
   "adk-samples/.golangci.yml": {
@@ -18672,9 +18672,9 @@
     "semantic_hash": ""
   },
   "adk-samples/.agents/skills/repo-oracle/SKILL.md": {
-    "mtime": 1794488801.0119238,
-    "seen": 1794908609.6875439,
-    "ast_hash": "1b7d6392baf3b4d5e0ebfaa32605faf3",
+    "mtime": 1795688925.042651,
+    "seen": 1796202894.9257808,
+    "ast_hash": "7e513d71d42059a747f078252903164e",
     "semantic_hash": ""
   },
   "adk-samples/.agents/skills/repo-oracle/reference/drift-checks.md": {
@@ -18690,9 +18690,9 @@
     "semantic_hash": ""
   },
   "adk-samples/.agents/skills/repo-oracle/reference/runbooks.md": {
-    "mtime": 1794488801.0139732,
-    "seen": 1794908609.687548,
-    "ast_hash": "20ceb9d60485f3f17e703371cb54bb7a",
+    "mtime": 1795688925.0456336,
+    "seen": 1796202894.9260626,
+    "ast_hash": "c985a60e0d2933f2a14943153c7f67fb",
     "semantic_hash": ""
   },
   "adk-samples/.agents/skills/scaffold-python-recipe/SKILL.md": {
@@ -18720,9 +18720,9 @@
     "semantic_hash": ""
   },
   "adk-samples/.github/ISSUE_TEMPLATE/propose-a-new-recipe.md": {
-    "mtime": 1794488801.039598,
-    "seen": 1794908609.6875553,
-    "ast_hash": "8924b546aaf4a0fdb325128bef242787",
+    "mtime": 1795688925.0485117,
+    "seen": 1796202894.9266882,
+    "ast_hash": "2d0d957bbd78a75272cd46071b757782",
     "semantic_hash": ""
   },
   "adk-samples/.github/review-rules.md": {
@@ -18753,12 +18753,6 @@
     "mtime": 1794488801.114019,
     "seen": 1794908609.6875618,
     "ast_hash": "9eeea29306470c6efdc5871ed988648f",
-    "semantic_hash": ""
-  },
-  "adk-samples/.github/terraform/README.md": {
-    "mtime": 1794488801.1160178,
-    "seen": 1794908609.6875641,
-    "ast_hash": "409a16af085e7338446d57fbe1be4db8",
     "semantic_hash": ""
   },
   "adk-samples/AGENTS.md": {
@@ -19986,9 +19980,9 @@
     "semantic_hash": ""
   },
   "templates/admin/core/patient/change_list.html": {
-    "mtime": 1794928436.5968175,
-    "seen": 1794928644.1457658,
-    "ast_hash": "14df1add1f7723194986f9847ad12711",
+    "mtime": 1796206937.4870553,
+    "seen": 1796207150.8317375,
+    "ast_hash": "c207018f0483c30124cc358d7ce30531",
     "semantic_hash": ""
   },
   "templates/base.html": {
@@ -20040,9 +20034,9 @@
     "semantic_hash": ""
   },
   "templates/core/patient_list.html": {
-    "mtime": 1794907739.478056,
-    "seen": 1794908609.6878653,
-    "ast_hash": "c29c86d09ac934bca54ef0917840baf3",
+    "mtime": 1796209497.8091674,
+    "seen": 1796209824.1954014,
+    "ast_hash": "6ffc43f766a158fb79860fd5ee283f85",
     "semantic_hash": ""
   },
   "templates/core/patient_readmit.html": {
@@ -20124,9 +20118,9 @@
     "semantic_hash": ""
   },
   "templates/pharmacie/dashboard_pharmacie.html": {
-    "mtime": 1794912009.1564207,
-    "seen": 1794912124.203455,
-    "ast_hash": "5cde88f1bd45d5e10ca3226ef6823c01",
+    "mtime": 1796205520.913661,
+    "seen": 1796206711.5199354,
+    "ast_hash": "3998263207c2c899d7366e161c3309a5",
     "semantic_hash": ""
   },
   "templates/registration/login.html": {
@@ -20685,6 +20679,126 @@
     "mtime": 1794928178.523877,
     "seen": 1794928643.3967054,
     "ast_hash": "5831d7fbbd580aa82ff796e0c2665feb",
+    "semantic_hash": ""
+  },
+  "adk-samples/.github/scripts/check_recipe_proposal.py": {
+    "mtime": 1795688925.0495112,
+    "seen": 1796202894.3298926,
+    "ast_hash": "8c41aea9d67e84a4312e0cc67416ef6b",
+    "semantic_hash": ""
+  },
+  "adk-samples/.github/scripts/extract_triage_skill_rubric.py": {
+    "mtime": 1795688925.0495112,
+    "seen": 1796202894.3301632,
+    "ast_hash": "6feb30bd86b1f3853bbfbaa22e566a3f",
+    "semantic_hash": ""
+  },
+  "adk-samples/.github/scripts/process_recipe_proposal_response.py": {
+    "mtime": 1795688925.050983,
+    "seen": 1796202894.3309872,
+    "ast_hash": "abcd07ff8371afa686b2fcee41d4b0fd",
+    "semantic_hash": ""
+  },
+  "adk-samples/.github/scripts/tests/test_check_recipe_proposal.py": {
+    "mtime": 1795688925.052029,
+    "seen": 1796202894.3364778,
+    "ast_hash": "db9715c4d487d3a4d050de8fb007ca3e",
+    "semantic_hash": ""
+  },
+  "adk-samples/.github/scripts/tests/test_extract_triage_skill_rubric.py": {
+    "mtime": 1795688925.0533662,
+    "seen": 1796202894.3368814,
+    "ast_hash": "e32ebe5c327071d7fd8f938f72408fcf",
+    "semantic_hash": ""
+  },
+  "adk-samples/.github/scripts/tests/test_process_recipe_proposal_response.py": {
+    "mtime": 1795688925.0554638,
+    "seen": 1796202894.337606,
+    "ast_hash": "db7d668c5eb1bbe582116e82fb4a633a",
+    "semantic_hash": ""
+  },
+  "adk-samples/.github/workflows/_ai-recipe-proposal-triage-core.yml": {
+    "mtime": 1795688925.0585108,
+    "seen": 1796202894.3388994,
+    "ast_hash": "af94c893213a6525d67ae8c3ab67c579",
+    "semantic_hash": ""
+  },
+  "adk-samples/.github/workflows/ai-plugin-evaluator.yml": {
+    "mtime": 1795688925.0595112,
+    "seen": 1796202894.339181,
+    "ast_hash": "8f3421938f896250e096a33b8b97bd8e",
+    "semantic_hash": ""
+  },
+  "adk-samples/.github/workflows/ai-recipe-proposal-triage.yml": {
+    "mtime": 1795688925.0595112,
+    "seen": 1796202894.3398535,
+    "ast_hash": "ba89e55b8c91a0b6938dceccd8cfbf31",
+    "semantic_hash": ""
+  },
+  "adk-samples/.github/workflows/plugin-scaffolding-check.yml": {
+    "mtime": 1795688925.066057,
+    "seen": 1796202894.3407152,
+    "ast_hash": "c8b3cbdf40286eb5bc82d481c1b860d9",
+    "semantic_hash": ""
+  },
+  "adk-samples/.github/workflows/plugin-test-and-eval.yml": {
+    "mtime": 1795688925.067514,
+    "seen": 1796202894.3407173,
+    "ast_hash": "c9cbe4380a7115773e702a21dab7fe8e",
+    "semantic_hash": ""
+  },
+  "adk-samples/plugins/retail/skills/virtual-tryon/scripts/cleanup.py": {
+    "mtime": 1795688925.081744,
+    "seen": 1796202894.9036393,
+    "ast_hash": "1f5d1107ad7d9ed2e4c522278a51ee67",
+    "semantic_hash": ""
+  },
+  "adk-samples/tools/run_plugin_eval.py": {
+    "mtime": 1795688925.081744,
+    "seen": 1796202894.9059978,
+    "ast_hash": "a062c380a239a4315c934cd0f439f342",
+    "semantic_hash": ""
+  },
+  "adk-samples/tools/tests/test_plugin_workflows.py": {
+    "mtime": 1795688925.082783,
+    "seen": 1796202894.9068568,
+    "ast_hash": "59fb09aaf7bb14fb30b76804eac52d32",
+    "semantic_hash": ""
+  },
+  "adk-samples/tools/tests/test_run_plugin_eval.py": {
+    "mtime": 1795688925.0836515,
+    "seen": 1796202894.9068584,
+    "ast_hash": "65f989c6615e8331b8953fe4728fe329",
+    "semantic_hash": ""
+  },
+  "adk-samples/tools/tests/test_validate_plugin_scaffolding.py": {
+    "mtime": 1795688925.084651,
+    "seen": 1796202894.907289,
+    "ast_hash": "cb74671b3f5a8db0136ff672b0316ba7",
+    "semantic_hash": ""
+  },
+  "adk-samples/tools/validate_plugin_scaffolding.py": {
+    "mtime": 1795688925.084651,
+    "seen": 1796202894.90798,
+    "ast_hash": "7079a04e7342ba754778b29671e13cb0",
+    "semantic_hash": ""
+  },
+  "adk-samples/.agents/skills/triage-recipe-proposal/SKILL.md": {
+    "mtime": 1795688925.0465114,
+    "seen": 1796202894.926541,
+    "ast_hash": "08508a71db80325dd04fd29beb18355f",
+    "semantic_hash": ""
+  },
+  "apps/pharmacie/migrations/0003_alter_commandeachat_montant_total_ht_and_more.py": {
+    "mtime": 1796204436.8264244,
+    "seen": 1796204745.3419614,
+    "ast_hash": "f982d1278887300b68237c1199c3316a",
+    "semantic_hash": ""
+  },
+  "apps/core/migrations/0007_patient_attending_physician.py": {
+    "mtime": 1796210748.7798307,
+    "seen": 1796210924.3349266,
+    "ast_hash": "10188fdd179e7d04e0f405e9b83e28ce",
     "semantic_hash": ""
   },
   "adk-samples/contrib/typescript/financial-advisor/package-lock.json": {

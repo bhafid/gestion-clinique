@@ -413,7 +413,7 @@ class CreerCommandeDepuisSuggestionsView(LoginRequiredMixin, View):
             messages.success(
                 request,
                 f"Bon de Commande {commande.numero_commande} créé et envoyé à {commande.fournisseur.nom} "
-                f"(Total TTC : {commande.montant_total_ttc} €).",
+                f"(Total TTC : {commande.montant_total_ttc} DA).",
             )
         except (ValidationError, ValueError, Fournisseur.DoesNotExist) as exc:
             messages.error(request, f"Impossible de générer le bon de commande : {exc}")
@@ -748,7 +748,7 @@ class ImportMedicamentsExcelView(LoginRequiredMixin, View):
 
                 def _to_dec(val_str: str, fallback: str = "0.00") -> Decimal:
                     try:
-                        clean = (val_str or "").replace(" ", "").replace(",", ".").replace("€", "").replace("DA", "")
+                        clean = (val_str or "").replace(" ", "").replace(",", ".").replace("€", "").replace("DZD", "").replace("DA", "")
                         return Decimal(clean) if clean else Decimal(fallback)
                     except Exception:
                         return Decimal(fallback)
