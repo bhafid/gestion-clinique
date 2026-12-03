@@ -1716,6 +1716,14 @@ class PatientReadmitView(LoginRequiredMixin, View):
             messages.error(request, f"Impossible d'enregistrer la réadmission : {error_msg}")
             return render(request, self.template_name, self._build_context(request, patient), status=400)
 
+        if hasattr(request, "session"):
+            request.session["prompt_print_consent"] = {
+                "patient_name": f"{patient.last_name.upper()} {patient.first_name}",
+                "ipp": patient.ipp or "",
+                "pdf_url": reverse("core:admission_consent_pdf", kwargs={"pk": hosp.pk}),
+                "action_label": "réadmission",
+            }
+
         messages.success(
             request,
             f"Réadmission enregistrée pour {patient.last_name.upper()} {patient.first_name} ({patient.ipp}) "

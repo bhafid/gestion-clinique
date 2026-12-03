@@ -1,0 +1,43 @@
+{% if PROMPT_PRINT_CONSENT %}
+<!-- Modale de confirmation : Impression du Formulaire de Consentement -->
+<div id="printConsentPromptModal" style="position: fixed; inset: 0; z-index: 10000; background: rgba(15, 23, 42, 0.6); display: flex; align-items: center; justify-content: center; padding: 16px;">
+    <div style="background: #ffffff; border-radius: 14px; border: 1px solid #cbd5e1; max-width: 460px; width: 100%; overflow: hidden; box-shadow: 0 20px 25px -5px rgba(0, 0, 0, 0.25); font-family: 'Plus Jakarta Sans', system-ui, sans-serif;">
+        <div style="padding: 16px 20px; background: #0c4a6e; color: #ffffff; display: flex; align-items: center; justify-content: space-between;">
+            <div style="display: flex; align-items: center; gap: 8px; font-weight: 800; font-size: 14px;">
+                <span>📄</span>
+                <span>Imprimer le Consentement aux Soins ?</span>
+            </div>
+            <button type="button" onclick="document.getElementById('printConsentPromptModal').remove();" style="background: none; border: none; color: #bae6fd; font-size: 16px; font-weight: 700; cursor: pointer;">✕</button>
+        </div>
+        <div style="padding: 20px; color: #1e293b; font-size: 13px; line-height: 1.55;">
+            <p style="margin: 0 0 10px 0;">
+                La <strong>{{ PROMPT_PRINT_CONSENT.action_label }}</strong> de
+                <strong style="color: #0c4a6e;">{{ PROMPT_PRINT_CONSENT.patient_name }}</strong>
+                {% if PROMPT_PRINT_CONSENT.ipp %}<span style="color: #64748b; font-family: monospace;">({{ PROMPT_PRINT_CONSENT.ipp }})</span>{% endif %}
+                a bien été enregistrée.
+            </p>
+            <p style="margin: 0; color: #475569;">
+                Souhaitez-vous ouvrir et imprimer le <strong>formulaire de consentement aux soins (PDF)</strong> maintenant ?
+            </p>
+        </div>
+        <div style="padding: 14px 20px; background: #f8fafc; border-top: 1px solid #e2e8f0; display: flex; justify-content: flex-end; gap: 10px; flex-wrap: wrap;">
+            <button
+                type="button"
+                onclick="document.getElementById('printConsentPromptModal').remove();"
+                style="padding: 8px 16px; border-radius: 8px; border: 1px solid #cbd5e1; background: #ffffff; color: #475569; font-size: 12px; font-weight: 700; cursor: pointer;"
+            >
+                Non, plus tard
+            </button>
+            <a
+                href="{{ PROMPT_PRINT_CONSENT.pdf_url }}"
+                target="_blank"
+                rel="noopener"
+                onclick="document.getElementById('printConsentPromptModal').remove();"
+                style="display: inline-flex; align-items: center; gap: 6px; padding: 8px 16px; border-radius: 8px; background: #059669; color: #ffffff; font-size: 12px; font-weight: 800; text-decoration: none; cursor: pointer;"
+            >
+                🖨️ Oui, imprimer le consentement
+            </a>
+        </div>
+    </div>
+</div>
+{% endif %}

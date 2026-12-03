@@ -88,3 +88,8 @@
 </div>
 {% endblock %}
 
+{% block footer %}
+{{ block.super }}
+{% include "core/_print_consent_prompt_modal.html" %}
+{% endblock %}
+

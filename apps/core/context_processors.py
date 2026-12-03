@@ -85,8 +85,16 @@ def get_clinic_parameters_dict() -> Dict[str, str]:
 
 
 def clinic_branding(request: HttpRequest) -> Dict[str, object]:
-    """Injecte CLINIC_LOGO_DATA_URI et CLINIC_INFO dans tous les templates Django."""
+    """Injecte CLINIC_LOGO_DATA_URI, CLINIC_INFO et l'invite d'impression du consentement."""
     info = get_clinic_parameters_dict()
+    prompt_print_consent = None
+    if (
+        request.method == "GET"
+        and hasattr(request, "session")
+        and not request.path.startswith("/static/")
+        and not request.path.startswith("/core/api/")
+    ):
+        prompt_print_consent = request.session.pop("prompt_print_consent", None)
     return {
         "CLINIC_LOGO_DATA_URI": get_clinic_logo_data_uri(),
         "CLINIC_INFO": info,
@@ -94,6 +102,7 @@ def clinic_branding(request: HttpRequest) -> Dict[str, object]:
         "CLINIC_ADDRESS": info["adresse_complete"],
         "CLINIC_PHONE": info["telephone"],
         "CLINIC_EMAIL": info["email"],
+        "PROMPT_PRINT_CONSENT": prompt_print_consent,
     }
 
 

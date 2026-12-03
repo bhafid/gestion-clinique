@@ -857,6 +857,65 @@ class CoreModuleTestCase(TestCase):
         self.assertContains(res_admin_excl, self.patient.ipp)
         self.assertNotContains(res_admin_excl, patient_sorti.ipp)
 
+    def test_print_consent_prompt_on_patient_create_and_readmit(self) -> None:
+        """
+        Vérifie que la modale demandant si l'on souhaite imprimer le consentement
+        apparaît une seule fois après la création d'un patient et après une réadmission.
+        """
+        statuses = PatientStatusConfig.ensure_default_statuses()
+        admin_user = CustomUser.objects.create_user(
+            username="admin_prompt_test",
+            password="Password123!",
+            role=UserRole.ADMIN,
+            is_staff=True,
+            is_superuser=True,
+        )
+        client = Client()
+        client.force_login(admin_user)
+
+        # 1. Création fiche patient via Admin
+        res_create = client.post(
+            "/admin/core/patient/add/",
+            {
+                "nir": "190017511200888",
+                "last_name": "NOUVEAU",
+                "first_name": "Amine",
+                "birth_date": "1990-01-15",
+                "gender": "M",
+                "current_status": statuses["ADMISSION"].pk,
+                "status_history-TOTAL_FORMS": "0",
+                "status_history-INITIAL_FORMS": "0",
+                "status_history-MIN_NUM_FORMS": "0",
+                "status_history-MAX_NUM_FORMS": "1000",
+            },
+            follow=True,
+        )
+        self.assertEqual(res_create.status_code, 200)
+        self.assertContains(res_create, "Imprimer le Consentement aux Soins ?")
+        self.assertContains(res_create, "NOUVEAU Amine")
+
+        # Ne réapparaît pas au rechargement suivant
+        res_reload = client.get("/admin/core/patient/")
+        self.assertNotContains(res_reload, "Imprimer le Consentement aux Soins ?")
+
+        # 2. Réadmission patient
+        bed = Bed.objects.create(service=self.dept_chir, room_number="305", bed_number="1", status=BedStatus.DISPONIBLE)
+        self.patient.current_status = statuses["SORTIE"]
+        self.patient.save(update_fields=["current_status"])
+        res_readmit = client.post(
+            reverse("core:patient_readmit", kwargs={"pk": self.patient.pk}),
+            {
+                "bed_id": bed.pk,
+                "practitioner_id": self.doctor_chir.pk,
+                "admission_reason": "Suivi post-opératoire",
+                "next": reverse("core:patient_list"),
+            },
+            follow=True,
+        )
+        self.assertEqual(res_readmit.status_code, 200)
+        self.assertContains(res_readmit, "Imprimer le Consentement aux Soins ?")
+        self.assertContains(res_readmit, "/consent-pdf/")
+
 
 
 

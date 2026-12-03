@@ -78,9 +78,9 @@
     "semantic_hash": "d41d8cd98f00b204e9800998ecf8427e"
   },
   "apps/core/admin.py": {
-    "mtime": 1796210349.6289482,
-    "seen": 1796210924.3229973,
-    "ast_hash": "1c29dfdc98ad23d78b81f8a53839d56a",
+    "mtime": 1796288855.0148008,
+    "seen": 1796289332.0162215,
+    "ast_hash": "5d229d601b4ae46409136242555608f4",
     "semantic_hash": ""
   },
   "apps/core/apps.py": {
@@ -90,10 +90,10 @@
     "semantic_hash": "5169d73eab6b53b5e768f5cda1296e92"
   },
   "apps/core/context_processors.py": {
-    "mtime": 1794395175.3965144,
-    "seen": 1794489728.4230366,
-    "ast_hash": "78ba90e653be491da8c37e19b9229dc7",
-    "semantic_hash": "78ba90e653be491da8c37e19b9229dc7"
+    "mtime": 1796288852.2634077,
+    "seen": 1796289332.0167046,
+    "ast_hash": "18c9b0d9de890a69cd989e694eaae4e8",
+    "semantic_hash": ""
   },
   "apps/core/excel_utils.py": {
     "mtime": 1794390218.909388,
@@ -186,9 +186,9 @@
     "semantic_hash": ""
   },
   "apps/core/tests.py": {
-    "mtime": 1796208829.9880326,
-    "seen": 1796209040.701206,
-    "ast_hash": "988084aaba37729ab1640b98e79b7cff",
+    "mtime": 1796288877.9212084,
+    "seen": 1796289332.019876,
+    "ast_hash": "d826ee19bda998d5d35d727b797588d9",
     "semantic_hash": ""
   },
   "apps/core/urls.py": {
@@ -198,9 +198,9 @@
     "semantic_hash": ""
   },
   "apps/core/views.py": {
-    "mtime": 1796208809.6242664,
-    "seen": 1796209040.7013478,
-    "ast_hash": "3162f6f053a60c481f9b775a7777e5c7",
+    "mtime": 1796288857.9535937,
+    "seen": 1796289332.020038,
+    "ast_hash": "f971e31cd1db7beb4fdfbcb8d021e562",
     "semantic_hash": ""
   },
   "apps/facturation/__init__.py": {
@@ -19974,9 +19974,9 @@
     "semantic_hash": ""
   },
   "templates/admin/base_site.html": {
-    "mtime": 1794909629.3557832,
-    "seen": 1794909777.1556797,
-    "ast_hash": "c50464655ba6315e3593e5d2fd5c4f2f",
+    "mtime": 1796288859.732451,
+    "seen": 1796289332.1194632,
+    "ast_hash": "707a093c2a3f135227c6c6722f23ea4c",
     "semantic_hash": ""
   },
   "templates/admin/core/patient/change_list.html": {
@@ -20034,9 +20034,9 @@
     "semantic_hash": ""
   },
   "templates/core/patient_list.html": {
-    "mtime": 1796209497.8091674,
-    "seen": 1796209824.1954014,
-    "ast_hash": "6ffc43f766a158fb79860fd5ee283f85",
+    "mtime": 1796288861.2848566,
+    "seen": 1796289332.1230266,
+    "ast_hash": "04332d8c888c317c77b58898288bc0d2",
     "semantic_hash": ""
   },
   "templates/core/patient_readmit.html": {
@@ -20046,9 +20046,9 @@
     "semantic_hash": ""
   },
   "templates/dashboard/weekly_dashboard.html": {
-    "mtime": 1794909198.1601293,
-    "seen": 1794909777.1578655,
-    "ast_hash": "f5ff028d2af38c6f7f380fbeaf3a1a75",
+    "mtime": 1796288862.6200643,
+    "seen": 1796289332.1232245,
+    "ast_hash": "fa0b57d3153a67ab15367984f2d8ff29",
     "semantic_hash": ""
   },
   "templates/entrepot/billing_dashboard.html": {
@@ -20799,6 +20799,12 @@
     "mtime": 1796210748.7798307,
     "seen": 1796210924.3349266,
     "ast_hash": "10188fdd179e7d04e0f405e9b83e28ce",
+    "semantic_hash": ""
+  },
+  "templates/core/_print_consent_prompt_modal.html": {
+    "mtime": 1796288850.8812337,
+    "seen": 1796289332.1225476,
+    "ast_hash": "6df2fa08f445937c547873c562ed607f",
     "semantic_hash": ""
   },
   "adk-samples/contrib/typescript/financial-advisor/package-lock.json": {

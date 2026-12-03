@@ -6,6 +6,7 @@ Interface sécurisée avec filtres avancés, badges de statuts et audit trails.
 from django.contrib import admin
 from django.contrib.auth.admin import UserAdmin
 from django.core.exceptions import PermissionDenied
+from django.urls import reverse
 from django.utils.html import format_html
 
 from .models import (
@@ -270,6 +271,17 @@ class PatientAdmin(admin.ModelAdmin):
                 if field_name not in excluded:
                     excluded.append(field_name)
         return excluded
+
+    def response_add(self, request, obj, post_url_continue=None):
+        """Propose d'imprimer le formulaire de consentement juste après la création d'une fiche patient."""
+        if hasattr(request, "session"):
+            request.session["prompt_print_consent"] = {
+                "patient_name": f"{obj.last_name.upper()} {obj.first_name}",
+                "ipp": obj.ipp or "",
+                "pdf_url": reverse("core:patient_consent_pdf", kwargs={"pk": obj.pk}),
+                "action_label": "création de la fiche patient",
+            }
+        return super().response_add(request, obj, post_url_continue=post_url_continue)
 
     def has_delete_permission(self, request, obj=None) -> bool:
         if getattr(request.user, "role", None) == UserRole.GESTIONNAIRE_ADMISSION:
