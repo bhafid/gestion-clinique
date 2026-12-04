@@ -78,9 +78,9 @@
     "semantic_hash": "d41d8cd98f00b204e9800998ecf8427e"
   },
   "apps/core/admin.py": {
-    "mtime": 1796288855.0148008,
-    "seen": 1796289332.0162215,
-    "ast_hash": "5d229d601b4ae46409136242555608f4",
+    "mtime": 1796369779.5068746,
+    "seen": 1796370318.5122828,
+    "ast_hash": "c8fb36d7119422e2e6f39cf48332d55c",
     "semantic_hash": ""
   },
   "apps/core/apps.py": {
@@ -186,9 +186,9 @@
     "semantic_hash": ""
   },
   "apps/core/tests.py": {
-    "mtime": 1796288877.9212084,
-    "seen": 1796289332.019876,
-    "ast_hash": "d826ee19bda998d5d35d727b797588d9",
+    "mtime": 1796369780.8445437,
+    "seen": 1796370318.515409,
+    "ast_hash": "32c120893e0bebae4d1c33a901588a67",
     "semantic_hash": ""
   },
   "apps/core/urls.py": {
@@ -198,9 +198,9 @@
     "semantic_hash": ""
   },
   "apps/core/views.py": {
-    "mtime": 1796288857.9535937,
-    "seen": 1796289332.020038,
-    "ast_hash": "f971e31cd1db7beb4fdfbcb8d021e562",
+    "mtime": 1796369776.730351,
+    "seen": 1796370318.5155625,
+    "ast_hash": "7ffe0237583e9e9cbacbf82743bede8e",
     "semantic_hash": ""
   },
   "apps/facturation/__init__.py": {
@@ -20010,9 +20010,9 @@
     "semantic_hash": ""
   },
   "templates/core/patient_list.html": {
-    "mtime": 1796288861.2848566,
-    "seen": 1796289332.1230266,
-    "ast_hash": "04332d8c888c317c77b58898288bc0d2",
+    "mtime": 1796369778.0945396,
+    "seen": 1796370318.587519,
+    "ast_hash": "23b2e2a9ff270234399c068972b85789",
     "semantic_hash": ""
   },
   "templates/core/patient_readmit.html": {
