@@ -108,23 +108,38 @@ class PatientStatusHistoryAdmin(admin.ModelAdmin):
 
 
 class ExcludeSortieStatusFilter(admin.SimpleListFilter):
-    """Filtre latéral Admin pour exclure ou inclure les patients en statut Sortie."""
+    """Filtre latéral Admin excluant par défaut les patients en statut Sortie."""
 
     title = "Sorties (Statut Actuel)"
     parameter_name = "exclude_sortie"
 
     def lookups(self, request, model_admin):
         return (
-            ("exclude", "Exclure les sorties (Présents uniquement)"),
+            ("all", "Inclure les sorties (Tous)"),
             ("only_sortie", "Uniquement les sorties"),
         )
 
+    def choices(self, changelist):
+        yield {
+            "selected": self.value() is None,
+            "query_string": changelist.get_query_string(remove=[self.parameter_name]),
+            "display": "Exclure les sorties (Par défaut)",
+        }
+        for lookup, title in self.lookup_choices:
+            yield {
+                "selected": self.value() == str(lookup),
+                "query_string": changelist.get_query_string({self.parameter_name: lookup}),
+                "display": title,
+            }
+
     def queryset(self, request, queryset):
-        if self.value() == "exclude":
-            return queryset.exclude(current_status__code="SORTIE")
+        if self.value() == "all":
+            return queryset
         if self.value() == "only_sortie":
             return queryset.filter(current_status__code="SORTIE")
-        return queryset
+        if request.GET.get("current_status__id__exact"):
+            return queryset
+        return queryset.exclude(current_status__code="SORTIE")
 
 
 @admin.register(Patient)

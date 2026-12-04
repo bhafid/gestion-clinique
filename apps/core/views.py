@@ -531,6 +531,14 @@ class PatientListView(LoginRequiredMixin, ListView):
                     codes.append(cleaned)
         return codes
 
+    def should_exclude_sortie(self, selected_codes: List[str]) -> bool:
+        """Exclut les patients en statut SORTIE par défaut, sauf si désactivé ou si SORTIE est sélectionné."""
+        if "SORTIE" in selected_codes:
+            return False
+        if "exclude_sortie" not in self.request.GET:
+            return True
+        return self.request.GET.get("exclude_sortie", "").strip().lower() in ("1", "true", "on", "yes")
+
     def get_queryset(self):
         PatientStatusConfig.ensure_default_statuses()
         qs = (
@@ -549,9 +557,8 @@ class PatientListView(LoginRequiredMixin, ListView):
         if selected_codes:
             qs = qs.filter(current_status__code__in=selected_codes)
 
-        # 1b. Filtre d'exclusion des patients en statut SORTIE
-        exclude_sortie = self.request.GET.get("exclude_sortie", "").strip() in ("1", "true", "on", "yes")
-        if exclude_sortie and "SORTIE" not in selected_codes:
+        # 1b. Filtre d'exclusion des patients en statut SORTIE (actif par défaut)
+        if self.should_exclude_sortie(selected_codes):
             qs = qs.exclude(current_status__code="SORTIE")
 
         # 2. Recherche globale par texte (Nom, Prénom, Nom de naissance, IPP, NIR, N° Chambre)
@@ -596,7 +603,7 @@ class PatientListView(LoginRequiredMixin, ListView):
             "total_patients_count": Patient.objects.count(),
             "selected_status_codes": selected_codes,
             "selected_status_single": selected_codes[0] if len(selected_codes) == 1 else "",
-            "exclude_sortie": self.request.GET.get("exclude_sortie", "").strip() in ("1", "true", "on", "yes"),
+            "exclude_sortie": self.should_exclude_sortie(selected_codes),
             "search_query": self.request.GET.get("q", "").strip(),
             "color_choices": PatientStatusColor.choices,
             "is_admin_user": self.request.user.is_superuser or user_role == UserRole.ADMIN,

@@ -516,9 +516,9 @@
     "semantic_hash": ""
   },
   "hospital_system/urls.py": {
-    "mtime": 1794909065.3064659,
-    "seen": 1794909777.0938647,
-    "ast_hash": "7bcbd8a97b1604d1b5f45b87fa2846ab",
+    "mtime": 1796368933.493507,
+    "seen": 1796369122.4019997,
+    "ast_hash": "2d40b74ebb4fadd1486a35720c70818b",
     "semantic_hash": ""
   },
   "hospital_system/wsgi.py": {
@@ -6528,9 +6528,9 @@
     "semantic_hash": ""
   },
   "adk-samples/core/python/ambient-quality-agent/extension/acli_aqua.py": {
-    "mtime": 1794488802.8941023,
-    "seen": 1794908609.6663675,
-    "ast_hash": "231317e5cfcdfafa61a8c03e624766c2",
+    "mtime": 1796289527.4376912,
+    "seen": 1796369121.8051617,
+    "ast_hash": "22352a18ceeb91ffca3d4c6bc8d87371",
     "semantic_hash": ""
   },
   "adk-samples/core/python/ambient-quality-agent/extension/acli_deploy.py": {
@@ -6558,9 +6558,9 @@
     "semantic_hash": ""
   },
   "adk-samples/core/python/ambient-quality-agent/pyproject.toml": {
-    "mtime": 1794928178.3347223,
-    "seen": 1794928643.1337814,
-    "ast_hash": "21df011669f1e1c7eb2038afc5dbe706",
+    "mtime": 1796289527.4406931,
+    "seen": 1796369121.8065536,
+    "ast_hash": "d630825d61624f5d3e2169a4e260ffa6",
     "semantic_hash": ""
   },
   "adk-samples/core/python/ambient-quality-agent/src/__init__.py": {
@@ -6618,9 +6618,9 @@
     "semantic_hash": ""
   },
   "adk-samples/core/python/ambient-quality-agent/src/ambient_quality_agent/config.py": {
-    "mtime": 1794928178.3388631,
-    "seen": 1794928643.13888,
-    "ast_hash": "8845fe3ba820a4e593bdd7181741532a",
+    "mtime": 1796289527.4446945,
+    "seen": 1796369121.80929,
+    "ast_hash": "d5f93a6696dcbcae48cc0cbf144ce79b",
     "semantic_hash": ""
   },
   "adk-samples/core/python/ambient-quality-agent/src/ambient_quality_agent/core/__init__.py": {
@@ -6660,9 +6660,9 @@
     "semantic_hash": ""
   },
   "adk-samples/core/python/ambient-quality-agent/src/ambient_quality_agent/core/chat_agent.py": {
-    "mtime": 1794488802.933842,
-    "seen": 1794908609.666394,
-    "ast_hash": "3e70293954715a16d9c3ca579aaf3b47",
+    "mtime": 1796289527.44669,
+    "seen": 1796369121.810946,
+    "ast_hash": "0bafbfabf318aae6ad71fb62772df5e0",
     "semantic_hash": ""
   },
   "adk-samples/core/python/ambient-quality-agent/src/ambient_quality_agent/core/chat_tools_pending.py": {
@@ -6672,15 +6672,15 @@
     "semantic_hash": ""
   },
   "adk-samples/core/python/ambient-quality-agent/src/ambient_quality_agent/core/command_routes.py": {
-    "mtime": 1794928178.3413894,
-    "seen": 1794928643.1418948,
-    "ast_hash": "494ccc22e7a24f7259f203b865c266b7",
+    "mtime": 1796289527.4486914,
+    "seen": 1796369121.811192,
+    "ast_hash": "a19bb671bead16aa98d09ef50bed2fa6",
     "semantic_hash": ""
   },
   "adk-samples/core/python/ambient-quality-agent/src/ambient_quality_agent/core/custom_investigation_skill.py": {
-    "mtime": 1794488802.9388344,
-    "seen": 1794908609.666398,
-    "ast_hash": "1e837f41f39ee129c9ef91ac8f3a4952",
+    "mtime": 1796289527.4506896,
+    "seen": 1796369121.8111947,
+    "ast_hash": "e3d19354a05803e9c37d7b1304ff67c0",
     "semantic_hash": ""
   },
   "adk-samples/core/python/ambient-quality-agent/src/ambient_quality_agent/core/goal_chat_tools.py": {
@@ -6696,15 +6696,15 @@
     "semantic_hash": ""
   },
   "adk-samples/core/python/ambient-quality-agent/src/ambient_quality_agent/core/investigation/job_execution.py": {
-    "mtime": 1794928178.3434024,
-    "seen": 1794928643.1430936,
-    "ast_hash": "f313b8b3d1ac4c533fd9f78565c22ae8",
+    "mtime": 1796289527.4516902,
+    "seen": 1796369121.811711,
+    "ast_hash": "b797cec5b7a401f18641d35ab0f8b12e",
     "semantic_hash": ""
   },
   "adk-samples/core/python/ambient-quality-agent/src/ambient_quality_agent/core/investigation/job_scheduling.py": {
-    "mtime": 1794928178.3434024,
-    "seen": 1794928643.1430972,
-    "ast_hash": "f64e9b8c528d61e116bf569e61841af9",
+    "mtime": 1796289527.4556942,
+    "seen": 1796369121.8117144,
+    "ast_hash": "89f6765b2291900a8c2ab3174be994fc",
     "semantic_hash": ""
   },
   "adk-samples/core/python/ambient-quality-agent/src/ambient_quality_agent/core/investigation/locking.py": {
@@ -6714,15 +6714,15 @@
     "semantic_hash": ""
   },
   "adk-samples/core/python/ambient-quality-agent/src/ambient_quality_agent/core/investigation/model.py": {
-    "mtime": 1794928178.344902,
-    "seen": 1794928643.143467,
-    "ast_hash": "eaff20297671f3b6d967797c1be852fb",
+    "mtime": 1796289527.4577365,
+    "seen": 1796369121.8119729,
+    "ast_hash": "7ca5ecbac5fed00383551182fbe9a7f1",
     "semantic_hash": ""
   },
   "adk-samples/core/python/ambient-quality-agent/src/ambient_quality_agent/core/investigation/preview.py": {
-    "mtime": 1794928178.345915,
-    "seen": 1794928643.14347,
-    "ast_hash": "bbc05bae53045733f3562d6d69f74b9d",
+    "mtime": 1796289527.459694,
+    "seen": 1796369121.8119752,
+    "ast_hash": "f63bafa7b727a85b37556da409a8f8b9",
     "semantic_hash": ""
   },
   "adk-samples/core/python/ambient-quality-agent/src/ambient_quality_agent/core/labels.py": {
@@ -6750,39 +6750,39 @@
     "semantic_hash": ""
   },
   "adk-samples/core/python/ambient-quality-agent/src/ambient_quality_agent/core/nodes/__init__.py": {
-    "mtime": 1794488802.9565995,
-    "seen": 1794908609.6664374,
-    "ast_hash": "822eb9aed4d51e40065566e3549d2b06",
+    "mtime": 1796289527.4606943,
+    "seen": 1796369121.8129842,
+    "ast_hash": "b0ab22241a78dfb5126a991a079be305",
     "semantic_hash": ""
   },
   "adk-samples/core/python/ambient-quality-agent/src/ambient_quality_agent/core/nodes/_code_metrics.py": {
-    "mtime": 1794488802.9586265,
-    "seen": 1794908609.6664388,
-    "ast_hash": "b7de3d66d697bbbe56f6841a247fc94d",
+    "mtime": 1796289527.4616923,
+    "seen": 1796369121.8129876,
+    "ast_hash": "a7ff1a5b1a55291214f9285bed17ccfc",
     "semantic_hash": ""
   },
   "adk-samples/core/python/ambient-quality-agent/src/ambient_quality_agent/core/nodes/_common.py": {
-    "mtime": 1794928178.3469114,
-    "seen": 1794928643.1455958,
-    "ast_hash": "d7eaa086f0f1f6c108b77f7765316768",
+    "mtime": 1796289527.4636896,
+    "seen": 1796369121.8129897,
+    "ast_hash": "024de3b3a6362bca2113ae8e72887efa",
     "semantic_hash": ""
   },
   "adk-samples/core/python/ambient-quality-agent/src/ambient_quality_agent/core/nodes/_remote_code_metrics.py": {
-    "mtime": 1794488802.9627266,
-    "seen": 1794908609.6664424,
-    "ast_hash": "1f3d2231302d0069a426db16ef56dd82",
+    "mtime": 1796289527.4647784,
+    "seen": 1796369121.8129919,
+    "ast_hash": "ee0669a407c7a16ecb0e413939cf6678",
     "semantic_hash": ""
   },
   "adk-samples/core/python/ambient-quality-agent/src/ambient_quality_agent/core/nodes/_sweep.py": {
-    "mtime": 1794928178.347911,
-    "seen": 1794928643.1459746,
-    "ast_hash": "d59f757ba6a5397ee2724fff37d10f04",
+    "mtime": 1796289527.4666946,
+    "seen": 1796369121.8133082,
+    "ast_hash": "cbfddfa7773ea7e62fcd3d06d4d476b6",
     "semantic_hash": ""
   },
   "adk-samples/core/python/ambient-quality-agent/src/ambient_quality_agent/core/nodes/eval.py": {
-    "mtime": 1794928178.3491075,
-    "seen": 1794928643.1459782,
-    "ast_hash": "70ffbf8ff32432782fbab30e29733a97",
+    "mtime": 1796289527.4686904,
+    "seen": 1796369121.8133106,
+    "ast_hash": "9d2ce8a504a2120d06cb18db60092ba0",
     "semantic_hash": ""
   },
   "adk-samples/core/python/ambient-quality-agent/src/ambient_quality_agent/core/nodes/init.py": {
@@ -6792,21 +6792,21 @@
     "semantic_hash": ""
   },
   "adk-samples/core/python/ambient-quality-agent/src/ambient_quality_agent/core/nodes/insight_correlation.py": {
-    "mtime": 1794928178.350299,
-    "seen": 1794928643.1463454,
-    "ast_hash": "bfcad67ab4503c78913d7cf258a719c3",
+    "mtime": 1796289527.4706955,
+    "seen": 1796369121.8135636,
+    "ast_hash": "83e483fd51e867c61b0ea7713c1eb8c3",
     "semantic_hash": ""
   },
   "adk-samples/core/python/ambient-quality-agent/src/ambient_quality_agent/core/nodes/review.py": {
-    "mtime": 1794928178.3517435,
-    "seen": 1794928643.1463494,
-    "ast_hash": "b84caced83d5c94cf37d61cd44eb2910",
+    "mtime": 1796289527.4726925,
+    "seen": 1796369121.8135664,
+    "ast_hash": "1f9d22015527dc394aafad74716912cc",
     "semantic_hash": ""
   },
   "adk-samples/core/python/ambient-quality-agent/src/ambient_quality_agent/core/orchestrator.py": {
-    "mtime": 1794488802.96973,
-    "seen": 1794908609.6664526,
-    "ast_hash": "890918b852375492058c966a757e5eea",
+    "mtime": 1796289527.4746954,
+    "seen": 1796369121.8135705,
+    "ast_hash": "d0ee456b40dd82e9048bdd8f118bec9a",
     "semantic_hash": ""
   },
   "adk-samples/core/python/ambient-quality-agent/src/ambient_quality_agent/core/protocol.py": {
@@ -6822,9 +6822,9 @@
     "semantic_hash": ""
   },
   "adk-samples/core/python/ambient-quality-agent/src/ambient_quality_agent/core/rca_tools.py": {
-    "mtime": 1794488802.9732826,
-    "seen": 1794908609.6664572,
-    "ast_hash": "7726b1a393eacf5826410321b42fa5f9",
+    "mtime": 1796289527.4766924,
+    "seen": 1796369121.814917,
+    "ast_hash": "cb625d7e6a4eaa6359c00dbadf03ed06",
     "semantic_hash": ""
   },
   "adk-samples/core/python/ambient-quality-agent/src/ambient_quality_agent/core/root_cause_tools.py": {
@@ -6846,9 +6846,9 @@
     "semantic_hash": ""
   },
   "adk-samples/core/python/ambient-quality-agent/src/ambient_quality_agent/core/state.py": {
-    "mtime": 1794928178.3537662,
-    "seen": 1794928643.1489725,
-    "ast_hash": "31d8787a22f5f34a9228aa6b6064b35f",
+    "mtime": 1796289527.4786935,
+    "seen": 1796369121.8157,
+    "ast_hash": "f4800695a3b7e5b69eccf221d5b37d87",
     "semantic_hash": ""
   },
   "adk-samples/core/python/ambient-quality-agent/src/ambient_quality_agent/core/workflow.py": {
@@ -6858,9 +6858,9 @@
     "semantic_hash": ""
   },
   "adk-samples/core/python/ambient-quality-agent/src/ambient_quality_agent/fast_api_app.py": {
-    "mtime": 1794928178.3550868,
-    "seen": 1794928643.1489813,
-    "ast_hash": "81bea89dd787024df76907096ac0ef33",
+    "mtime": 1796289527.4796925,
+    "seen": 1796369121.8159704,
+    "ast_hash": "9a0c36b43cf1cdd4372bde842bc339f8",
     "semantic_hash": ""
   },
   "adk-samples/core/python/ambient-quality-agent/src/ambient_quality_agent/providers.py": {
@@ -6888,9 +6888,9 @@
     "semantic_hash": ""
   },
   "adk-samples/core/python/ambient-quality-agent/src/ambient_quality_agent/standalone/insight_reader.py": {
-    "mtime": 1794928178.359435,
-    "seen": 1794928643.150986,
-    "ast_hash": "771bcb07d8bf7fc7cc417b3385fe7c34",
+    "mtime": 1796289527.486697,
+    "seen": 1796369121.8174405,
+    "ast_hash": "e2629c89747838861d05d6810655d064",
     "semantic_hash": ""
   },
   "adk-samples/core/python/ambient-quality-agent/src/ambient_quality_agent/standalone/insights.py": {
@@ -6912,21 +6912,21 @@
     "semantic_hash": ""
   },
   "adk-samples/core/python/ambient-quality-agent/src/ambient_quality_agent/standalone/store.py": {
-    "mtime": 1794488803.045611,
-    "seen": 1794908609.6664762,
-    "ast_hash": "94b769fdcb7f297f063d6923dce42352",
+    "mtime": 1796289527.4898064,
+    "seen": 1796369121.8182154,
+    "ast_hash": "8fb1bf6ee206b01b2a6607f79cc101f2",
     "semantic_hash": ""
   },
   "adk-samples/core/python/ambient-quality-agent/src/ambient_quality_agent/standalone/trajectories.py": {
-    "mtime": 1794488803.046611,
-    "seen": 1794908609.666478,
-    "ast_hash": "58200233dcf53a65df63536b7046a256",
+    "mtime": 1796289527.490695,
+    "seen": 1796369121.8182192,
+    "ast_hash": "3d524150979a3296740327707e4e4ad2",
     "semantic_hash": ""
   },
   "adk-samples/core/python/ambient-quality-agent/src/ambient_quality_agent/startup_checks.py": {
-    "mtime": 1794488803.0476089,
-    "seen": 1794908609.666479,
-    "ast_hash": "a9e5072b3c3e38837b2581e2b83de2d1",
+    "mtime": 1796289527.4926963,
+    "seen": 1796369121.818222,
+    "ast_hash": "d13a5d2bff257dd6153241ca6cf053b1",
     "semantic_hash": ""
   },
   "adk-samples/core/python/ambient-quality-agent/src/ambient_quality_agent/telemetry/__init__.py": {
@@ -6948,9 +6948,9 @@
     "semantic_hash": ""
   },
   "adk-samples/core/python/ambient-quality-agent/src/ambient_quality_agent/tools/agent_revision.py": {
-    "mtime": 1794488803.069645,
-    "seen": 1794908609.6664848,
-    "ast_hash": "22303acc14d234fb9b11f615df2140bc",
+    "mtime": 1796289527.4946945,
+    "seen": 1796369121.8193398,
+    "ast_hash": "879d5079f28269fe3466dc171cbc7aea",
     "semantic_hash": ""
   },
   "adk-samples/core/python/ambient-quality-agent/src/ambient_quality_agent/tools/cloudtasks.py": {
@@ -7032,27 +7032,27 @@
     "semantic_hash": ""
   },
   "adk-samples/core/python/ambient-quality-agent/src/ambient_quality_agent/tools/ingestion/base.py": {
-    "mtime": 1794928178.363487,
-    "seen": 1794928643.1619031,
-    "ast_hash": "ee23bc53b12502d541127c8d029ba0c4",
+    "mtime": 1796289527.5016916,
+    "seen": 1796369121.8232152,
+    "ast_hash": "3ac4f6897d5d9884c275fe0d5026a3e4",
     "semantic_hash": ""
   },
   "adk-samples/core/python/ambient-quality-agent/src/ambient_quality_agent/tools/ingestion/bigquery_fetcher.py": {
-    "mtime": 1794928178.364969,
-    "seen": 1794928643.1619074,
-    "ast_hash": "3f6dd8302fa6797fb66abab3fe12983b",
+    "mtime": 1796289527.5056896,
+    "seen": 1796369121.823218,
+    "ast_hash": "9e3ed9746faa95271f3e5cb74276e213",
     "semantic_hash": ""
   },
   "adk-samples/core/python/ambient-quality-agent/src/ambient_quality_agent/tools/ingestion/cloud_logging_fetcher.py": {
-    "mtime": 1794928178.364969,
-    "seen": 1794928643.1619105,
-    "ast_hash": "27bb92139ee4e58e8f2e2eb5a3cb0b6a",
+    "mtime": 1796289527.507699,
+    "seen": 1796369121.8232203,
+    "ast_hash": "1b81d68b4e904aa379d5ef1f02982176",
     "semantic_hash": ""
   },
   "adk-samples/core/python/ambient-quality-agent/src/ambient_quality_agent/tools/ingestion/cloud_ops_fetcher.py": {
-    "mtime": 1794928178.3662794,
-    "seen": 1794928643.161913,
-    "ast_hash": "83a96ad058f98b4c6e115d630cf81863",
+    "mtime": 1796289527.509702,
+    "seen": 1796369121.8232222,
+    "ast_hash": "3784a8d46803ed2c0d65fee540f1572f",
     "semantic_hash": ""
   },
   "adk-samples/core/python/ambient-quality-agent/src/ambient_quality_agent/tools/ingestion/instruction_changes.py": {
@@ -7074,21 +7074,21 @@
     "semantic_hash": ""
   },
   "adk-samples/core/python/ambient-quality-agent/src/ambient_quality_agent/tools/ingestion/models.py": {
-    "mtime": 1794488803.1423683,
-    "seen": 1794908609.6665118,
-    "ast_hash": "e0ddc106085175935551550879439f0b",
+    "mtime": 1796289527.5107007,
+    "seen": 1796369121.8240247,
+    "ast_hash": "ca2590735e1d85fb3c36a83088831d81",
     "semantic_hash": ""
   },
   "adk-samples/core/python/ambient-quality-agent/src/ambient_quality_agent/tools/ingestion/selector.py": {
-    "mtime": 1794488803.1453705,
-    "seen": 1794908609.6665132,
-    "ast_hash": "89fdee033bbabae4a69ce6263c8bdbb1",
+    "mtime": 1796289527.5137029,
+    "seen": 1796369121.8240318,
+    "ast_hash": "a1d124fddac6d7668a3e219d92aff298",
     "semantic_hash": ""
   },
   "adk-samples/core/python/ambient-quality-agent/src/ambient_quality_agent/tools/ingestion/starter.py": {
-    "mtime": 1794488803.1463673,
-    "seen": 1794908609.6665146,
-    "ast_hash": "a30bad9c66159553d5bb903af0721eb2",
+    "mtime": 1796289527.5147016,
+    "seen": 1796369121.8240352,
+    "ast_hash": "6f7010caff70198337ebeea891076c07",
     "semantic_hash": ""
   },
   "adk-samples/core/python/ambient-quality-agent/src/ambient_quality_agent/tools/ingestion/trace_converter.py": {
@@ -7110,9 +7110,9 @@
     "semantic_hash": ""
   },
   "adk-samples/core/python/ambient-quality-agent/src/ambient_quality_agent/tools/insights/bigquery_reader.py": {
-    "mtime": 1794928178.3726985,
-    "seen": 1794928643.1637921,
-    "ast_hash": "e414ef448a6474b2e591f97def8fada7",
+    "mtime": 1796289527.518705,
+    "seen": 1796369121.8248165,
+    "ast_hash": "d276656fa5b2c2d3ca7b0349a3b82b3c",
     "semantic_hash": ""
   },
   "adk-samples/core/python/ambient-quality-agent/src/ambient_quality_agent/tools/insights/bigquery_root_cause_store.py": {
@@ -7122,9 +7122,9 @@
     "semantic_hash": ""
   },
   "adk-samples/core/python/ambient-quality-agent/src/ambient_quality_agent/tools/insights/bigquery_store.py": {
-    "mtime": 1794928178.3746917,
-    "seen": 1794928643.1637993,
-    "ast_hash": "9022b38c9b11a96b1ebbe4811c6a1b87",
+    "mtime": 1796289527.5222268,
+    "seen": 1796369121.825084,
+    "ast_hash": "2e118c0b978c528916019d676c1fffd9",
     "semantic_hash": ""
   },
   "adk-samples/core/python/ambient-quality-agent/src/ambient_quality_agent/tools/insights/clustering.py": {
@@ -7152,15 +7152,15 @@
     "semantic_hash": ""
   },
   "adk-samples/core/python/ambient-quality-agent/src/ambient_quality_agent/tools/insights/models.py": {
-    "mtime": 1794928178.3779685,
-    "seen": 1794928643.164351,
-    "ast_hash": "b2ad27ef3ccd9534e00609259afdb5cd",
+    "mtime": 1796289527.5242274,
+    "seen": 1796369121.82615,
+    "ast_hash": "e38a80ee713905acea4fe0726e3f34d9",
     "semantic_hash": ""
   },
   "adk-samples/core/python/ambient-quality-agent/src/ambient_quality_agent/tools/insights/reader.py": {
-    "mtime": 1794488803.1652775,
-    "seen": 1794908609.6665301,
-    "ast_hash": "2cd2673f700f1cff0e8ca842222e7fcc",
+    "mtime": 1796289527.5253425,
+    "seen": 1796369121.826153,
+    "ast_hash": "05bf071aa0a5c26b95fbaa2ad453e15d",
     "semantic_hash": ""
   },
   "adk-samples/core/python/ambient-quality-agent/src/ambient_quality_agent/tools/insights/root_cause_store.py": {
@@ -7188,21 +7188,21 @@
     "semantic_hash": ""
   },
   "adk-samples/core/python/ambient-quality-agent/src/ambient_quality_agent/tools/investigations/bigquery_store.py": {
-    "mtime": 1794928178.37998,
-    "seen": 1794928643.1667488,
-    "ast_hash": "7280b675d2a7f761e5a6bf4af3d728ca",
+    "mtime": 1796289527.5272286,
+    "seen": 1796369121.8272734,
+    "ast_hash": "002bc8a3837d1f37786f34e98dbc9118",
     "semantic_hash": ""
   },
   "adk-samples/core/python/ambient-quality-agent/src/ambient_quality_agent/tools/investigations/health.py": {
-    "mtime": 1794928178.3809803,
-    "seen": 1794928643.1667535,
-    "ast_hash": "5770f5e7ba4c18219ba8cc6a1e2e536a",
+    "mtime": 1796289527.5292282,
+    "seen": 1796369121.8272762,
+    "ast_hash": "81a33db2a41302c8beaed75ab2e3f682",
     "semantic_hash": ""
   },
   "adk-samples/core/python/ambient-quality-agent/src/ambient_quality_agent/tools/investigations/models.py": {
-    "mtime": 1794928178.3809803,
-    "seen": 1794928643.1667569,
-    "ast_hash": "c2ca7c86bfb248e4c95f3a076ef7e9f0",
+    "mtime": 1796289527.5307395,
+    "seen": 1796369121.8272789,
+    "ast_hash": "b9129f383a56529b7a3c8186369dc1b7",
     "semantic_hash": ""
   },
   "adk-samples/core/python/ambient-quality-agent/src/ambient_quality_agent/tools/investigations/store.py": {
@@ -7254,9 +7254,9 @@
     "semantic_hash": ""
   },
   "adk-samples/core/python/ambient-quality-agent/src/ambient_quality_agent/tools/objects/gcs_store.py": {
-    "mtime": 1794928178.3839893,
-    "seen": 1794928643.1712615,
-    "ast_hash": "471224b8b594d9b0aea1efcf04a3c28f",
+    "mtime": 1796289527.5327504,
+    "seen": 1796369121.8295205,
+    "ast_hash": "418be2a397613e915ad256db69ab5c86",
     "semantic_hash": ""
   },
   "adk-samples/core/python/ambient-quality-agent/src/ambient_quality_agent/tools/objects/store.py": {
@@ -7272,21 +7272,21 @@
     "semantic_hash": ""
   },
   "adk-samples/core/python/ambient-quality-agent/src/ambient_quality_agent/tools/observed_agent_config/access_check.py": {
-    "mtime": 1794488803.2172413,
-    "seen": 1794908609.666553,
-    "ast_hash": "dff9fe591df469123bb7b9d7352b3734",
+    "mtime": 1796289527.5350194,
+    "seen": 1796369121.830083,
+    "ast_hash": "f73b0580ae0fa4ec94f0b72ea8fb197b",
     "semantic_hash": ""
   },
   "adk-samples/core/python/ambient-quality-agent/src/ambient_quality_agent/tools/observed_agent_config/commands.py": {
-    "mtime": 1794488803.2187808,
-    "seen": 1794908609.6665545,
-    "ast_hash": "add349f4e934456981a98da2bcc7bce5",
+    "mtime": 1796289527.5385523,
+    "seen": 1796369121.8300853,
+    "ast_hash": "3ce295a95d7c3923f7e8d6b05f506826",
     "semantic_hash": ""
   },
   "adk-samples/core/python/ambient-quality-agent/src/ambient_quality_agent/tools/observed_agent_config/effective_config.py": {
-    "mtime": 1794488803.2187808,
-    "seen": 1794908609.6665554,
-    "ast_hash": "23736106b6cd57b31ec05333e1a5ca97",
+    "mtime": 1796289527.5405667,
+    "seen": 1796369121.8300874,
+    "ast_hash": "8668e70ee47287075c0bb0942d4f545e",
     "semantic_hash": ""
   },
   "adk-samples/core/python/ambient-quality-agent/src/ambient_quality_agent/tools/observed_agent_config/keys.py": {
@@ -7314,9 +7314,9 @@
     "semantic_hash": ""
   },
   "adk-samples/core/python/ambient-quality-agent/src/ambient_quality_agent/tools/orchestrator/config_tools.py": {
-    "mtime": 1794488803.2292657,
-    "seen": 1794908609.6665616,
-    "ast_hash": "0f2859da43b7adaae970bb283a6b5dad",
+    "mtime": 1796289527.5415719,
+    "seen": 1796369121.8314652,
+    "ast_hash": "19cdc649a41341bec0c0cfbdcece1e89",
     "semantic_hash": ""
   },
   "adk-samples/core/python/ambient-quality-agent/src/ambient_quality_agent/tools/orchestrator/document_tools.py": {
@@ -7326,15 +7326,15 @@
     "semantic_hash": ""
   },
   "adk-samples/core/python/ambient-quality-agent/src/ambient_quality_agent/tools/orchestrator/health_tools.py": {
-    "mtime": 1794488803.2329018,
-    "seen": 1794908609.666564,
-    "ast_hash": "8e3ce79f30199974395d76a5a28bbd19",
+    "mtime": 1796289527.5427046,
+    "seen": 1796369121.831757,
+    "ast_hash": "7a8d6372f5a154cfcbd7f8c5184ab9f8",
     "semantic_hash": ""
   },
   "adk-samples/core/python/ambient-quality-agent/src/ambient_quality_agent/tools/orchestrator/insight_tools.py": {
-    "mtime": 1794928178.3859994,
-    "seen": 1794928643.1763856,
-    "ast_hash": "3bfa8ceb214ec6779175379c23ed373a",
+    "mtime": 1796289527.5446904,
+    "seen": 1796369121.8317616,
+    "ast_hash": "a8f967925cb67fbacbcd19a83729b0f3",
     "semantic_hash": ""
   },
   "adk-samples/core/python/ambient-quality-agent/src/ambient_quality_agent/tools/orchestrator/paging.py": {
@@ -7350,9 +7350,9 @@
     "semantic_hash": ""
   },
   "adk-samples/core/python/ambient-quality-agent/src/ambient_quality_agent/tools/orchestrator/trajectory_tools.py": {
-    "mtime": 1794488803.2402577,
-    "seen": 1794908609.6665692,
-    "ast_hash": "35135d7d78362e19e43a18320713f8bc",
+    "mtime": 1796289527.5455937,
+    "seen": 1796369121.8339028,
+    "ast_hash": "c01f48120d4b18aaeb9d5084c577e4e7",
     "semantic_hash": ""
   },
   "adk-samples/core/python/ambient-quality-agent/src/ambient_quality_agent/tools/review/__init__.py": {
@@ -7362,21 +7362,21 @@
     "semantic_hash": ""
   },
   "adk-samples/core/python/ambient-quality-agent/src/ambient_quality_agent/tools/review/agentic_reviewer/__init__.py": {
-    "mtime": 1794928178.3869972,
-    "seen": 1794928643.1782575,
-    "ast_hash": "19bfecffdc9bd71a4c31345c403b2f26",
+    "mtime": 1796289527.547651,
+    "seen": 1796369121.8345447,
+    "ast_hash": "17b59a3f88b84426e9ecb49312fac3da",
     "semantic_hash": ""
   },
   "adk-samples/core/python/ambient-quality-agent/src/ambient_quality_agent/tools/review/agentic_reviewer/agent.py": {
-    "mtime": 1794928178.3879962,
-    "seen": 1794928643.1782615,
-    "ast_hash": "39f4d90c94cccee809eefc290d2c4bec",
+    "mtime": 1796289527.5495937,
+    "seen": 1796369121.8345494,
+    "ast_hash": "0e10d7d43dd4f72df018a763787a3f4c",
     "semantic_hash": ""
   },
   "adk-samples/core/python/ambient-quality-agent/src/ambient_quality_agent/tools/review/agentic_reviewer/elided_trajectory.py": {
-    "mtime": 1794928178.3889978,
-    "seen": 1794928643.1782646,
-    "ast_hash": "871991e4d03c6a113293ecd1b0cf3e90",
+    "mtime": 1796289527.5605946,
+    "seen": 1796369121.834574,
+    "ast_hash": "a4ce074be476018dbcd5284dc0d982e4",
     "semantic_hash": ""
   },
   "adk-samples/core/python/ambient-quality-agent/src/ambient_quality_agent/tools/review/agentic_reviewer/final_answer.py": {
@@ -7386,21 +7386,21 @@
     "semantic_hash": ""
   },
   "adk-samples/core/python/ambient-quality-agent/src/ambient_quality_agent/tools/review/agentic_reviewer/prompts.py": {
-    "mtime": 1794928178.390995,
-    "seen": 1794928643.1782706,
-    "ast_hash": "ed84092a892c184dde6da80a625469a0",
+    "mtime": 1796289527.5636263,
+    "seen": 1796369121.8350382,
+    "ast_hash": "bbd6aea51593f99e58a43f67bcf48e3f",
     "semantic_hash": ""
   },
   "adk-samples/core/python/ambient-quality-agent/src/ambient_quality_agent/tools/review/agentic_reviewer/reviewer.py": {
-    "mtime": 1794928178.390995,
-    "seen": 1794928643.178273,
-    "ast_hash": "72e3cf0f15839506c173dcdd5736d6eb",
+    "mtime": 1796289527.5666423,
+    "seen": 1796369121.8350477,
+    "ast_hash": "90f9a671aec5973a1e62d501c50c87f0",
     "semantic_hash": ""
   },
   "adk-samples/core/python/ambient-quality-agent/src/ambient_quality_agent/tools/review/agentic_reviewer/tools/__init__.py": {
-    "mtime": 1794928178.3919964,
-    "seen": 1794928643.1782775,
-    "ast_hash": "9094125f9d3e534825d11eb660a7965a",
+    "mtime": 1796289527.5676022,
+    "seen": 1796369121.835051,
+    "ast_hash": "320d539be0d6a660776628bd2fd51aab",
     "semantic_hash": ""
   },
   "adk-samples/core/python/ambient-quality-agent/src/ambient_quality_agent/tools/review/agentic_reviewer/tools/_jq_worker.py": {
@@ -7410,15 +7410,9 @@
     "semantic_hash": ""
   },
   "adk-samples/core/python/ambient-quality-agent/src/ambient_quality_agent/tools/review/agentic_reviewer/tools/jq.py": {
-    "mtime": 1794488803.2579823,
-    "seen": 1794908609.6665819,
-    "ast_hash": "d36946a0935a3d6d5095d37a327b65de",
-    "semantic_hash": ""
-  },
-  "adk-samples/core/python/ambient-quality-agent/src/ambient_quality_agent/tools/review/agentic_reviewer/trajectory_json.py": {
-    "mtime": 1794928178.3939946,
-    "seen": 1794928643.1790347,
-    "ast_hash": "a4e07204e2883a7937f23748970b178b",
+    "mtime": 1796289527.5735948,
+    "seen": 1796369121.8353548,
+    "ast_hash": "50ce1c1c8c7975bcfbd31acb44cc839e",
     "semantic_hash": ""
   },
   "adk-samples/core/python/ambient-quality-agent/src/ambient_quality_agent/tools/source_code/__init__.py": {
@@ -7458,9 +7452,9 @@
     "semantic_hash": ""
   },
   "adk-samples/core/python/ambient-quality-agent/src/ambient_quality_agent/tools/telemetry/describe.py": {
-    "mtime": 1794488803.269544,
-    "seen": 1794908609.666593,
-    "ast_hash": "1bb9b0a41caa745dd546a383e4dc0729",
+    "mtime": 1796289527.5765946,
+    "seen": 1796369121.8369193,
+    "ast_hash": "d6ba09faf6e4db9ed700d3e538a07226",
     "semantic_hash": ""
   },
   "adk-samples/core/python/ambient-quality-agent/src/ambient_quality_agent/tools/telemetry/schema.py": {
@@ -7470,33 +7464,33 @@
     "semantic_hash": ""
   },
   "adk-samples/core/python/ambient-quality-agent/src/ambient_quality_agent/tools/trajectories/__init__.py": {
-    "mtime": 1794488803.2715414,
-    "seen": 1794908609.6665952,
-    "ast_hash": "7277db4fe5205fa663c2543b51447c04",
+    "mtime": 1796289527.5795958,
+    "seen": 1796369121.8371446,
+    "ast_hash": "6315a3aef9fa58337f1a2a14288820f5",
     "semantic_hash": ""
   },
   "adk-samples/core/python/ambient-quality-agent/src/ambient_quality_agent/tools/trajectories/bigquery_reader.py": {
-    "mtime": 1794488803.2740946,
-    "seen": 1794908609.6665967,
-    "ast_hash": "b6099581e554451062b4a987c1fe2d74",
+    "mtime": 1796289527.5815938,
+    "seen": 1796369121.8371472,
+    "ast_hash": "10b44c6b04911e54df6911921c58524c",
     "semantic_hash": ""
   },
   "adk-samples/core/python/ambient-quality-agent/src/ambient_quality_agent/tools/trajectories/bigquery_store.py": {
-    "mtime": 1794488803.275086,
-    "seen": 1794908609.6665976,
-    "ast_hash": "f10e80341b71d3e4fef05497e65c2e2e",
+    "mtime": 1796289527.5885894,
+    "seen": 1796369121.8371491,
+    "ast_hash": "f9e747578d00266be4658ee4ab2ceb23",
     "semantic_hash": ""
   },
   "adk-samples/core/python/ambient-quality-agent/src/ambient_quality_agent/tools/trajectories/bundles.py": {
-    "mtime": 1794488803.277511,
-    "seen": 1794908609.6665988,
-    "ast_hash": "8f28ea40b93f6ab0cae5af9aebd66737",
+    "mtime": 1796289527.5925944,
+    "seen": 1796369121.8371518,
+    "ast_hash": "1cddeb0099a865dc4ddac731fadadf25",
     "semantic_hash": ""
   },
   "adk-samples/core/python/ambient-quality-agent/src/ambient_quality_agent/tools/trajectories/models.py": {
-    "mtime": 1794488803.2786176,
-    "seen": 1794908609.6666,
-    "ast_hash": "2edc0d47d3a077e50cc9c386a66dfa20",
+    "mtime": 1796289527.596594,
+    "seen": 1796369121.8371537,
+    "ast_hash": "915fcb4f5853a91bc0267c08543d0e9d",
     "semantic_hash": ""
   },
   "adk-samples/core/python/ambient-quality-agent/src/ambient_quality_agent/tools/trajectories/reader.py": {
@@ -7506,15 +7500,15 @@
     "semantic_hash": ""
   },
   "adk-samples/core/python/ambient-quality-agent/src/ambient_quality_agent/tools/trajectories/recorder.py": {
-    "mtime": 1794488803.2817588,
-    "seen": 1794908609.6666026,
-    "ast_hash": "1e1e6aa9d15c70c677a1a25841c7d46b",
+    "mtime": 1796289527.599597,
+    "seen": 1796369121.837373,
+    "ast_hash": "3583a723df2a34d8983bc9ab9520c9cf",
     "semantic_hash": ""
   },
   "adk-samples/core/python/ambient-quality-agent/src/ambient_quality_agent/tools/trajectories/store.py": {
-    "mtime": 1794488803.2817588,
-    "seen": 1794908609.6666038,
-    "ast_hash": "b9adf4f6ddf75df9dca86352cbed80fc",
+    "mtime": 1796289527.6015904,
+    "seen": 1796369121.8373752,
+    "ast_hash": "5abdf26719409d258aa75f46625db20e",
     "semantic_hash": ""
   },
   "adk-samples/core/python/ambient-quality-agent/src/ambient_quality_agent/tools/transient_retry.py": {
@@ -7530,15 +7524,15 @@
     "semantic_hash": ""
   },
   "adk-samples/core/python/ambient-quality-agent/src/ambient_quality_cli/aqua_cli.py": {
-    "mtime": 1794928178.3960004,
-    "seen": 1794928643.1892211,
-    "ast_hash": "29417f0802bfb91c6092bf316a8e6ac1",
+    "mtime": 1796289527.6096015,
+    "seen": 1796369121.8378792,
+    "ast_hash": "7b17ebca185d4e57f29720b265a4d75b",
     "semantic_hash": ""
   },
   "adk-samples/core/python/ambient-quality-agent/src/ambient_quality_cli/discovery.py": {
-    "mtime": 1794488803.29259,
-    "seen": 1794908609.6666083,
-    "ast_hash": "a72466ba1729052c7cd361f40fb7dbf7",
+    "mtime": 1796289527.6126037,
+    "seen": 1796369121.8378818,
+    "ast_hash": "f0d44524ed2a98e933fa76d059a427da",
     "semantic_hash": ""
   },
   "adk-samples/core/python/ambient-quality-agent/src/ambient_quality_cli/gcs.py": {
@@ -7548,9 +7542,9 @@
     "semantic_hash": ""
   },
   "adk-samples/core/python/ambient-quality-agent/src/ambient_quality_cli/grants.py": {
-    "mtime": 1794488803.2965908,
-    "seen": 1794908609.6666107,
-    "ast_hash": "54a03265b8c46791b39e58aff4239f15",
+    "mtime": 1796289527.614602,
+    "seen": 1796369121.8381069,
+    "ast_hash": "7b1c313055eb87badd38dd5dba62871e",
     "semantic_hash": ""
   },
   "adk-samples/core/python/ambient-quality-agent/src/ambient_quality_cli/metrics.py": {
@@ -7590,9 +7584,9 @@
     "semantic_hash": ""
   },
   "adk-samples/core/python/ambient-quality-agent/src/ambient_quality_shared/__init__.py": {
-    "mtime": 1794928178.3969953,
-    "seen": 1794928643.1923661,
-    "ast_hash": "656e5abb596d7a3cc078d087dbc61389",
+    "mtime": 1796289527.616643,
+    "seen": 1796369121.8395014,
+    "ast_hash": "6d65ac76fc2f4d23fb44c0c4d204f226",
     "semantic_hash": ""
   },
   "adk-samples/core/python/ambient-quality-agent/src/ambient_quality_shared/agent_client.py": {
@@ -7620,15 +7614,15 @@
     "semantic_hash": ""
   },
   "adk-samples/core/python/ambient-quality-agent/src/ambient_quality_shared/grant_commands.py": {
-    "mtime": 1794488803.3164828,
-    "seen": 1794908609.6666253,
-    "ast_hash": "6e3a4c8a87600efd1573f45f47e169a3",
+    "mtime": 1796289527.624132,
+    "seen": 1796369121.840473,
+    "ast_hash": "85d9acd67c10b1772e7c67d803ecbccb",
     "semantic_hash": ""
   },
   "adk-samples/core/python/ambient-quality-agent/src/ambient_quality_shared/protocol.py": {
-    "mtime": 1794928178.3969953,
-    "seen": 1794928643.1940694,
-    "ast_hash": "aed3fd60a3df8e515db7fd520c0f5d95",
+    "mtime": 1796289527.6291282,
+    "seen": 1796369121.840475,
+    "ast_hash": "2a733a18b5898f17ec58800090eebc08",
     "semantic_hash": ""
   },
   "adk-samples/core/python/ambient-quality-agent/src/ambient_quality_shared/schemas/__init__.py": {
@@ -7674,9 +7668,9 @@
     "semantic_hash": ""
   },
   "adk-samples/core/python/ambient-quality-agent/terraform/modules/aqa/schemas/insight_occurrences.json": {
-    "mtime": 1794488803.3670044,
-    "seen": 1794908609.666636,
-    "ast_hash": "bc384a19dd6c329d1b28557ef0cce1f3",
+    "mtime": 1796289527.6581244,
+    "seen": 1796369121.8435695,
+    "ast_hash": "31e4d833870276fc741d42a002819219",
     "semantic_hash": ""
   },
   "adk-samples/core/python/ambient-quality-agent/terraform/modules/aqa/schemas/insight_root_causes.json": {
@@ -7704,21 +7698,21 @@
     "semantic_hash": ""
   },
   "adk-samples/core/python/ambient-quality-agent/terraform/modules/aqa/schemas/trajectories.json": {
-    "mtime": 1794488803.372933,
-    "seen": 1794908609.666642,
-    "ast_hash": "8d54734e2e332157606a4eab7badcd88",
+    "mtime": 1796289527.6601248,
+    "seen": 1796369121.8445458,
+    "ast_hash": "5dc313fe5936c04ca84c2b151882ddcd",
     "semantic_hash": ""
   },
   "adk-samples/core/python/ambient-quality-agent/terraform/modules/aqa/schemas/trajectory_payload_turns.json": {
-    "mtime": 1794488803.372933,
-    "seen": 1794908609.666643,
-    "ast_hash": "a0c0d899a82197516743772ff6fcc79d",
+    "mtime": 1796289527.6611528,
+    "seen": 1796369121.8445487,
+    "ast_hash": "ffc888974d12f488e362483b257398cb",
     "semantic_hash": ""
   },
   "adk-samples/core/python/ambient-quality-agent/terraform/modules/aqa/schemas/trajectory_payloads.json": {
-    "mtime": 1794488803.3744855,
-    "seen": 1794908609.6666443,
-    "ast_hash": "2f8c98171b22f119cdb32507d86c8182",
+    "mtime": 1796289527.6631525,
+    "seen": 1796369121.8445506,
+    "ast_hash": "9ca091130a9ecac4b352360eef2bd24c",
     "semantic_hash": ""
   },
   "adk-samples/core/python/ambient-quality-agent/tests/__init__.py": {
@@ -7728,9 +7722,9 @@
     "semantic_hash": ""
   },
   "adk-samples/core/python/ambient-quality-agent/tests/conftest.py": {
-    "mtime": 1794928178.4029949,
-    "seen": 1794928643.204273,
-    "ast_hash": "b78aaa84aa88cb4da1c4fd304e52b26d",
+    "mtime": 1796289527.6651497,
+    "seen": 1796369121.8448431,
+    "ast_hash": "c3f9fab9f5e71d2d0b5549523a1faba6",
     "semantic_hash": ""
   },
   "adk-samples/core/python/ambient-quality-agent/tests/fixtures/telemetry_schemas/agent_events.json": {
@@ -7752,9 +7746,9 @@
     "semantic_hash": ""
   },
   "adk-samples/core/python/ambient-quality-agent/tests/test_acli_extension.py": {
-    "mtime": 1794928178.403995,
-    "seen": 1794928643.2054849,
-    "ast_hash": "b534ed5fcc5cff060d6408735d52439a",
+    "mtime": 1796289527.6841867,
+    "seen": 1796369121.8455603,
+    "ast_hash": "e2c19ea1086db89dd49e731b0e9380b9",
     "semantic_hash": ""
   },
   "adk-samples/core/python/ambient-quality-agent/tests/test_acli_publish_source.py": {
@@ -7794,15 +7788,15 @@
     "semantic_hash": ""
   },
   "adk-samples/core/python/ambient-quality-agent/tests/test_agentic_reviewer.py": {
-    "mtime": 1794928178.4059968,
-    "seen": 1794928643.2077713,
-    "ast_hash": "4ea5e7aea98347c1f27daad3ee09a167",
+    "mtime": 1796289527.6869364,
+    "seen": 1796369121.8469138,
+    "ast_hash": "a89cb64d01fc1c0d40466778025e882d",
     "semantic_hash": ""
   },
   "adk-samples/core/python/ambient-quality-agent/tests/test_agentic_reviewer_elided_trajectory.py": {
-    "mtime": 1794928178.4069967,
-    "seen": 1794928643.2077773,
-    "ast_hash": "2730ab1afdd8ac2b10a0d8f017abe178",
+    "mtime": 1796289527.6919324,
+    "seen": 1796369121.846926,
+    "ast_hash": "cd3c367a3ce305d1a2f8272c5599c997",
     "semantic_hash": ""
   },
   "adk-samples/core/python/ambient-quality-agent/tests/test_agentic_reviewer_final_answer.py": {
@@ -7812,15 +7806,9 @@
     "semantic_hash": ""
   },
   "adk-samples/core/python/ambient-quality-agent/tests/test_agentic_reviewer_jq.py": {
-    "mtime": 1794488803.4205523,
-    "seen": 1794908609.6666634,
-    "ast_hash": "8c79fe1ffc5532289eec34137dffccfe",
-    "semantic_hash": ""
-  },
-  "adk-samples/core/python/ambient-quality-agent/tests/test_agentic_reviewer_trajectory_json.py": {
-    "mtime": 1794488803.422565,
-    "seen": 1794908609.6666646,
-    "ast_hash": "470ea2e79f0c3f7388c06f4cf6726092",
+    "mtime": 1796289527.696988,
+    "seen": 1796369121.8471522,
+    "ast_hash": "18a71d3b5dd133ca3851112c5e1cae98",
     "semantic_hash": ""
   },
   "adk-samples/core/python/ambient-quality-agent/tests/test_agents_cli_parity.py": {
@@ -7848,15 +7836,15 @@
     "semantic_hash": ""
   },
   "adk-samples/core/python/ambient-quality-agent/tests/test_aqua_cli_attach.py": {
-    "mtime": 1794488803.4394164,
-    "seen": 1794908609.6666703,
-    "ast_hash": "f5780c00dba406da81201954d68b1ef2",
+    "mtime": 1796289527.707122,
+    "seen": 1796369121.8495815,
+    "ast_hash": "9e2016f4b03214b4833a65a90f59bbf7",
     "semantic_hash": ""
   },
   "adk-samples/core/python/ambient-quality-agent/tests/test_aqua_cli_discovery.py": {
-    "mtime": 1794488803.44442,
-    "seen": 1794908609.6666715,
-    "ast_hash": "07164ceb2d334c98d177e9c4b9b0b7cc",
+    "mtime": 1796289527.709122,
+    "seen": 1796369121.849584,
+    "ast_hash": "0849063615e0ac77758b56fae16bd2e9",
     "semantic_hash": ""
   },
   "adk-samples/core/python/ambient-quality-agent/tests/test_aqua_cli_metrics.py": {
@@ -7878,9 +7866,9 @@
     "semantic_hash": ""
   },
   "adk-samples/core/python/ambient-quality-agent/tests/test_bigquery_fetcher.py": {
-    "mtime": 1794928178.4119961,
-    "seen": 1794928643.211136,
-    "ast_hash": "177b300ea3bbe5273235f0f3fa189cda",
+    "mtime": 1796289527.7245553,
+    "seen": 1796369121.8506994,
+    "ast_hash": "0012f872623635005e74e0c528599bdc",
     "semantic_hash": ""
   },
   "adk-samples/core/python/ambient-quality-agent/tests/test_bigquery_root_cause_store.py": {
@@ -7902,9 +7890,9 @@
     "semantic_hash": ""
   },
   "adk-samples/core/python/ambient-quality-agent/tests/test_chat_custom_investigation.py": {
-    "mtime": 1794488803.4584577,
-    "seen": 1794908609.6666815,
-    "ast_hash": "98ef55b3c2beca5f29d23ceb1c73eaa2",
+    "mtime": 1796289527.7255576,
+    "seen": 1796369121.85141,
+    "ast_hash": "1d26ce61fa914c5f015fe4a86727dc35",
     "semantic_hash": ""
   },
   "adk-samples/core/python/ambient-quality-agent/tests/test_cli_gcs.py": {
@@ -7944,15 +7932,15 @@
     "semantic_hash": ""
   },
   "adk-samples/core/python/ambient-quality-agent/tests/test_cloud_logging_fetcher.py": {
-    "mtime": 1794928178.413996,
-    "seen": 1794928643.215443,
-    "ast_hash": "e94b136e37c32d167a081ea02c0ceb12",
+    "mtime": 1796289527.7286692,
+    "seen": 1796369121.8528097,
+    "ast_hash": "4bac9a91c4eb9f6750d74576ecdc487d",
     "semantic_hash": ""
   },
   "adk-samples/core/python/ambient-quality-agent/tests/test_cloud_ops_fetcher.py": {
-    "mtime": 1794928178.4149961,
-    "seen": 1794928643.2154493,
-    "ast_hash": "68f0987f26a8acbcf852cf83962b7d67",
+    "mtime": 1796289527.7306514,
+    "seen": 1796369121.8528125,
+    "ast_hash": "5bf235dfc69e2deddc2ec52e99a42d50",
     "semantic_hash": ""
   },
   "adk-samples/core/python/ambient-quality-agent/tests/test_cloudtasks.py": {
@@ -7968,15 +7956,15 @@
     "semantic_hash": ""
   },
   "adk-samples/core/python/ambient-quality-agent/tests/test_command_routes.py": {
-    "mtime": 1794928178.4159942,
-    "seen": 1794928643.217002,
-    "ast_hash": "ac9566510cf0bf6bfb956938eb4dc28f",
+    "mtime": 1796289527.7316506,
+    "seen": 1796369121.853285,
+    "ast_hash": "07d54d79dcf5fab20d8f3be9d095ffeb",
     "semantic_hash": ""
   },
   "adk-samples/core/python/ambient-quality-agent/tests/test_config_and_state.py": {
-    "mtime": 1794928178.416999,
-    "seen": 1794928643.2170076,
-    "ast_hash": "4f7bf6c96d1ee6c9ed1aab820a502b3d",
+    "mtime": 1796289527.7336667,
+    "seen": 1796369121.853288,
+    "ast_hash": "186314c2ad5f699a960e1806f48a6ab8",
     "semantic_hash": ""
   },
   "adk-samples/core/python/ambient-quality-agent/tests/test_config_engine_location.py": {
@@ -7992,9 +7980,9 @@
     "semantic_hash": ""
   },
   "adk-samples/core/python/ambient-quality-agent/tests/test_describe_telemetry.py": {
-    "mtime": 1794488803.495947,
-    "seen": 1794908609.666699,
-    "ast_hash": "2f853d262d66c80f8bcba3c0dd6c6036",
+    "mtime": 1796289527.7365575,
+    "seen": 1796369121.8537462,
+    "ast_hash": "5fe2ff5d0fbae5d9f569250ad465e9f8",
     "semantic_hash": ""
   },
   "adk-samples/core/python/ambient-quality-agent/tests/test_document_tools.py": {
@@ -8082,9 +8070,9 @@
     "semantic_hash": ""
   },
   "adk-samples/core/python/ambient-quality-agent/tests/test_health_schedule.py": {
-    "mtime": 1794488803.5453866,
-    "seen": 1794908609.6667173,
-    "ast_hash": "c8df7320c188858d971e73d13dfc2ac5",
+    "mtime": 1796289527.7385585,
+    "seen": 1796369121.8567753,
+    "ast_hash": "acc8962abe42a2fd81812d7ffb2e92b1",
     "semantic_hash": ""
   },
   "adk-samples/core/python/ambient-quality-agent/tests/test_ingestion_selector.py": {
@@ -8106,9 +8094,9 @@
     "semantic_hash": ""
   },
   "adk-samples/core/python/ambient-quality-agent/tests/test_insight_correlation.py": {
-    "mtime": 1794928178.418995,
-    "seen": 1794928643.2269316,
-    "ast_hash": "a0923feee3b518bfa19d34cfc4d07011",
+    "mtime": 1796289527.7416084,
+    "seen": 1796369121.857446,
+    "ast_hash": "a6330f211aa107aba668588797def851",
     "semantic_hash": ""
   },
   "adk-samples/core/python/ambient-quality-agent/tests/test_insight_matching.py": {
@@ -8124,15 +8112,15 @@
     "semantic_hash": ""
   },
   "adk-samples/core/python/ambient-quality-agent/tests/test_insight_reader.py": {
-    "mtime": 1794928178.4209998,
-    "seen": 1794928643.2269435,
-    "ast_hash": "d3d36a3940db3923f967a8d41c99bc77",
+    "mtime": 1796289527.7455566,
+    "seen": 1796369121.8579144,
+    "ast_hash": "284415621aea2f869afcbf02c1b4ed9a",
     "semantic_hash": ""
   },
   "adk-samples/core/python/ambient-quality-agent/tests/test_insight_reader_in_memory.py": {
-    "mtime": 1794928178.4219992,
-    "seen": 1794928643.226947,
-    "ast_hash": "f2e1455151a3d585dbc09ab72c7d1fa8",
+    "mtime": 1796289527.746557,
+    "seen": 1796369121.8579183,
+    "ast_hash": "24b4c6299066f4fc15517031c9cee044",
     "semantic_hash": ""
   },
   "adk-samples/core/python/ambient-quality-agent/tests/test_insight_store.py": {
@@ -8148,9 +8136,9 @@
     "semantic_hash": ""
   },
   "adk-samples/core/python/ambient-quality-agent/tests/test_insight_tools.py": {
-    "mtime": 1794488803.5670795,
-    "seen": 1794908609.6667304,
-    "ast_hash": "7339a9c47a1b6e0633116ae84c93e82f",
+    "mtime": 1796289527.7496543,
+    "seen": 1796369121.8583994,
+    "ast_hash": "e2dea9e2e53f7fc61a291ade173b60bf",
     "semantic_hash": ""
   },
   "adk-samples/core/python/ambient-quality-agent/tests/test_insight_verification.py": {
@@ -8160,9 +8148,9 @@
     "semantic_hash": ""
   },
   "adk-samples/core/python/ambient-quality-agent/tests/test_insights_schema.py": {
-    "mtime": 1794488803.5710917,
-    "seen": 1794908609.6667328,
-    "ast_hash": "951187e8c0d4368f8be3cd82b3ba429d",
+    "mtime": 1796289527.7505543,
+    "seen": 1796369121.8586612,
+    "ast_hash": "823880fa318efd8476f82d4e131d5dd4",
     "semantic_hash": ""
   },
   "adk-samples/core/python/ambient-quality-agent/tests/test_instruction_changes.py": {
@@ -8172,15 +8160,15 @@
     "semantic_hash": ""
   },
   "adk-samples/core/python/ambient-quality-agent/tests/test_investigation_execute.py": {
-    "mtime": 1794488803.5736184,
-    "seen": 1794908609.6667356,
-    "ast_hash": "54726c760ab582ff00e1eecb6ff0586d",
+    "mtime": 1796289527.7555554,
+    "seen": 1796369121.8588781,
+    "ast_hash": "c2e6312a44cffe0ee2c2019b8ada029a",
     "semantic_hash": ""
   },
   "adk-samples/core/python/ambient-quality-agent/tests/test_investigation_health.py": {
-    "mtime": 1794488803.5756617,
-    "seen": 1794908609.6667368,
-    "ast_hash": "5a1e3b93a8fea544ffba679e0cb436e6",
+    "mtime": 1796289527.7576108,
+    "seen": 1796369121.8588808,
+    "ast_hash": "7bdd8a7ff07454e013330e84f8544c99",
     "semantic_hash": ""
   },
   "adk-samples/core/python/ambient-quality-agent/tests/test_investigation_locking.py": {
@@ -8190,9 +8178,9 @@
     "semantic_hash": ""
   },
   "adk-samples/core/python/ambient-quality-agent/tests/test_investigation_preview.py": {
-    "mtime": 1794928178.4249988,
-    "seen": 1794928643.2302253,
-    "ast_hash": "f13aa969dcc61527d8c40d392d8793ad",
+    "mtime": 1796289527.7595544,
+    "seen": 1796369121.8591013,
+    "ast_hash": "40046d711767a5d045e4764b319e3a99",
     "semantic_hash": ""
   },
   "adk-samples/core/python/ambient-quality-agent/tests/test_investigation_run.py": {
@@ -8220,9 +8208,9 @@
     "semantic_hash": ""
   },
   "adk-samples/core/python/ambient-quality-agent/tests/test_investigations_schema.py": {
-    "mtime": 1794488803.589384,
-    "seen": 1794908609.6667647,
-    "ast_hash": "f0334377429102dfd7b61d97e6235f1d",
+    "mtime": 1796289527.7606773,
+    "seen": 1796369121.8600683,
+    "ast_hash": "452b38b6419ad10dbaef9693a94bcb9a",
     "semantic_hash": ""
   },
   "adk-samples/core/python/ambient-quality-agent/tests/test_judge_metrics.py": {
@@ -8298,15 +8286,15 @@
     "semantic_hash": ""
   },
   "adk-samples/core/python/ambient-quality-agent/tests/test_object_store.py": {
-    "mtime": 1794928178.4290006,
-    "seen": 1794928643.2383573,
-    "ast_hash": "6e33b8eeb7d49ecb39e54bc8dfc78a6f",
+    "mtime": 1796289527.7616508,
+    "seen": 1796369121.863054,
+    "ast_hash": "7114b8e9da1fe8466bacc045dfeeca54",
     "semantic_hash": ""
   },
   "adk-samples/core/python/ambient-quality-agent/tests/test_observed_agent_config.py": {
-    "mtime": 1794928178.4290006,
-    "seen": 1794928643.2383614,
-    "ast_hash": "5aad30eb394f4056ef98684ec7c3fa01",
+    "mtime": 1796289527.7635827,
+    "seen": 1796369121.8630571,
+    "ast_hash": "a4e6f615c3c677fcf12cb01ef31bb7f8",
     "semantic_hash": ""
   },
   "adk-samples/core/python/ambient-quality-agent/tests/test_observed_agent_config_access_check.py": {
@@ -8322,9 +8310,9 @@
     "semantic_hash": ""
   },
   "adk-samples/core/python/ambient-quality-agent/tests/test_observed_agent_config_effective_config.py": {
-    "mtime": 1794488803.6145895,
-    "seen": 1794908609.6667862,
-    "ast_hash": "a2efcc3acde3cacf32fd51722fef3b69",
+    "mtime": 1796289527.76468,
+    "seen": 1796369121.8636205,
+    "ast_hash": "ede42ccf782638d442fa4fe8b286e632",
     "semantic_hash": ""
   },
   "adk-samples/core/python/ambient-quality-agent/tests/test_observed_agent_config_schedule.py": {
@@ -8382,9 +8370,9 @@
     "semantic_hash": ""
   },
   "adk-samples/core/python/ambient-quality-agent/tests/test_review_node.py": {
-    "mtime": 1794928178.4309995,
-    "seen": 1794928643.2421124,
-    "ast_hash": "4d313c3b85ae48c57e2f333780c573bd",
+    "mtime": 1796289527.7676547,
+    "seen": 1796369121.8665676,
+    "ast_hash": "bfc4f442dfd8943ab8a4665429422be2",
     "semantic_hash": ""
   },
   "adk-samples/core/python/ambient-quality-agent/tests/test_root_cause_store_in_memory.py": {
@@ -8466,9 +8454,9 @@
     "semantic_hash": ""
   },
   "adk-samples/core/python/ambient-quality-agent/tests/test_startup_checks.py": {
-    "mtime": 1794928178.4329996,
-    "seen": 1794928643.245827,
-    "ast_hash": "37be8cbc27a6bcbb0d9d2d77bd128592",
+    "mtime": 1796289527.7686453,
+    "seen": 1796369121.8698473,
+    "ast_hash": "42fcd8140e98aa08cfe395d05da7459f",
     "semantic_hash": ""
   },
   "adk-samples/core/python/ambient-quality-agent/tests/test_startup_lifespan_wiring.py": {
@@ -8478,9 +8466,9 @@
     "semantic_hash": ""
   },
   "adk-samples/core/python/ambient-quality-agent/tests/test_sweep.py": {
-    "mtime": 1794928178.4340017,
-    "seen": 1794928643.2461185,
-    "ast_hash": "c493d23ec347602fb4eb4551044b7762",
+    "mtime": 1796289527.7715566,
+    "seen": 1796369121.8700626,
+    "ast_hash": "d08b7da469a15097362629cc9a937bfb",
     "semantic_hash": ""
   },
   "adk-samples/core/python/ambient-quality-agent/tests/test_task_store.py": {
@@ -8514,15 +8502,15 @@
     "semantic_hash": ""
   },
   "adk-samples/core/python/ambient-quality-agent/tests/test_trajectories_schema.py": {
-    "mtime": 1794488803.6663375,
-    "seen": 1794908609.6668239,
-    "ast_hash": "337feb625f36faf07a2ef37bd6fc5513",
+    "mtime": 1796289527.7746584,
+    "seen": 1796369121.8713346,
+    "ast_hash": "2ec3e2d75dfc1538d8e0396b0dc52049",
     "semantic_hash": ""
   },
   "adk-samples/core/python/ambient-quality-agent/tests/test_trajectory_bundle_read.py": {
-    "mtime": 1794488803.6673377,
-    "seen": 1794908609.6668253,
-    "ast_hash": "e8857b7ed584ece6fae37dceef8eed08",
+    "mtime": 1796289527.77662,
+    "seen": 1796369121.8713381,
+    "ast_hash": "8a7efc9efa698204faa142b143e06168",
     "semantic_hash": ""
   },
   "adk-samples/core/python/ambient-quality-agent/tests/test_trajectory_bundle_write.py": {
@@ -8538,51 +8526,51 @@
     "semantic_hash": ""
   },
   "adk-samples/core/python/ambient-quality-agent/tests/test_trajectory_ingestion.py": {
-    "mtime": 1794488803.6704922,
-    "seen": 1794908609.6668286,
-    "ast_hash": "631da4595b745db95c299e452f1597cb",
+    "mtime": 1796289527.7796395,
+    "seen": 1796369121.8717923,
+    "ast_hash": "8f2890fe66eb563bb6ba05a923c389f7",
     "semantic_hash": ""
   },
   "adk-samples/core/python/ambient-quality-agent/tests/test_trajectory_payloads_schema.py": {
-    "mtime": 1794928178.4360204,
-    "seen": 1794928643.2490282,
-    "ast_hash": "6e354962296c863dea346dea54e1a048",
+    "mtime": 1796289527.782615,
+    "seen": 1796369121.8717947,
+    "ast_hash": "db34d5a6f6d771bd11ff54113a2f627a",
     "semantic_hash": ""
   },
   "adk-samples/core/python/ambient-quality-agent/tests/test_trajectory_reader.py": {
-    "mtime": 1794488803.673632,
-    "seen": 1794908609.6668308,
-    "ast_hash": "27f03200844523ce968e0c39cc89cf89",
+    "mtime": 1796289527.7835562,
+    "seen": 1796369121.8717968,
+    "ast_hash": "20b40aea8f806b1b0659b7d0196aedab",
     "semantic_hash": ""
   },
   "adk-samples/core/python/ambient-quality-agent/tests/test_trajectory_reader_in_memory.py": {
-    "mtime": 1794488803.6756597,
-    "seen": 1794908609.6668322,
-    "ast_hash": "dd47c8ebb6dc56dd06f41d43d8b199be",
+    "mtime": 1796289527.7846577,
+    "seen": 1796369121.8718,
+    "ast_hash": "fde128f7260bdc02a0ac6bafe6420739",
     "semantic_hash": ""
   },
   "adk-samples/core/python/ambient-quality-agent/tests/test_trajectory_recorder.py": {
-    "mtime": 1794488803.6766524,
-    "seen": 1794908609.6668334,
-    "ast_hash": "fcde884b83b693590a49fe4f6abe05cc",
+    "mtime": 1796289527.7875693,
+    "seen": 1796369121.8718026,
+    "ast_hash": "5990b777682c9055a484e51b18202061",
     "semantic_hash": ""
   },
   "adk-samples/core/python/ambient-quality-agent/tests/test_trajectory_store.py": {
-    "mtime": 1794488803.6776567,
-    "seen": 1794908609.666834,
-    "ast_hash": "697b5c31154687b190ee741a7a9fe159",
+    "mtime": 1796289527.78957,
+    "seen": 1796369121.8718052,
+    "ast_hash": "6b3d342211db3271b0b3fea41c70d2e6",
     "semantic_hash": ""
   },
   "adk-samples/core/python/ambient-quality-agent/tests/test_trajectory_store_in_memory.py": {
-    "mtime": 1794488803.6776567,
-    "seen": 1794908609.6668355,
-    "ast_hash": "ed078c2f958a09f5149985f734645a5b",
+    "mtime": 1796289527.7906804,
+    "seen": 1796369121.8718069,
+    "ast_hash": "27dc026d63486ed67c766416654f0d09",
     "semantic_hash": ""
   },
   "adk-samples/core/python/ambient-quality-agent/tests/test_trajectory_tools.py": {
-    "mtime": 1794488803.679122,
-    "seen": 1794908609.6668365,
-    "ast_hash": "cbfe39c7eb1e988af65645a0004b57ec",
+    "mtime": 1796289527.7925713,
+    "seen": 1796369121.8718095,
+    "ast_hash": "937888810458653b97b48a846c21bdab",
     "semantic_hash": ""
   },
   "adk-samples/core/python/ambient-quality-agent/tests/test_transient_retry.py": {
@@ -8616,9 +8604,9 @@
     "semantic_hash": ""
   },
   "adk-samples/core/python/ambient-quality-agent/tests/test_ui_investigations.py": {
-    "mtime": 1794928178.439021,
-    "seen": 1794928643.255178,
-    "ast_hash": "bc652c4592328e97fa77805bd8c5682b",
+    "mtime": 1796289527.7946713,
+    "seen": 1796369121.8729808,
+    "ast_hash": "df1e2cc40730027c856876030520859d",
     "semantic_hash": ""
   },
   "adk-samples/core/python/ambient-quality-agent/tests/test_ui_lha.py": {
@@ -8628,9 +8616,9 @@
     "semantic_hash": ""
   },
   "adk-samples/core/python/ambient-quality-agent/tests/test_ui_schedule.py": {
-    "mtime": 1794488803.6910686,
-    "seen": 1794908609.6668468,
-    "ast_hash": "e660cd55f6f01b61737369b57692d42d",
+    "mtime": 1796289527.7966762,
+    "seen": 1796369121.8734565,
+    "ast_hash": "64f32d1a666436ff7dd5cedab1fa2fdb",
     "semantic_hash": ""
   },
   "adk-samples/core/python/ambient-quality-agent/tests/test_ui_telemetry.py": {
@@ -8658,15 +8646,15 @@
     "semantic_hash": ""
   },
   "adk-samples/core/python/ambient-quality-agent/tools/ci/check_conventions.py": {
-    "mtime": 1794928178.44202,
-    "seen": 1794928643.256752,
-    "ast_hash": "fe059ccb7c4dc0bea008b89097aaf2c4",
+    "mtime": 1796289527.7986815,
+    "seen": 1796369121.8746967,
+    "ast_hash": "d2365ff1f944e5784d422ea63e3965f3",
     "semantic_hash": ""
   },
   "adk-samples/core/python/ambient-quality-agent/tools/ci/test_check_conventions.py": {
-    "mtime": 1794928178.44302,
-    "seen": 1794928643.2567585,
-    "ast_hash": "909f3cee1ff11fec05a0f70525cd9084",
+    "mtime": 1796289527.7996635,
+    "seen": 1796369121.8747008,
+    "ast_hash": "0aaa97692bfdac43f07cccb897caa6dc",
     "semantic_hash": ""
   },
   "adk-samples/core/python/ambient-quality-agent/tools/conftest.py": {
@@ -8682,9 +8670,9 @@
     "semantic_hash": ""
   },
   "adk-samples/core/python/ambient-quality-agent/tools/local_run.py": {
-    "mtime": 1794488803.711575,
-    "seen": 1794908609.6668575,
-    "ast_hash": "e7e69bb47c1f63485383244b27b456d4",
+    "mtime": 1796289527.8006678,
+    "seen": 1796369121.8751674,
+    "ast_hash": "ab82f037d8a7cae1c8ff054e8067ee63",
     "semantic_hash": ""
   },
   "adk-samples/core/python/ambient-quality-agent/tools/local_ui.sh": {
@@ -8694,15 +8682,15 @@
     "semantic_hash": ""
   },
   "adk-samples/core/python/ambient-quality-agent/tools/mock_aqa_data.py": {
-    "mtime": 1794928178.4450202,
-    "seen": 1794928643.257821,
-    "ast_hash": "18aa10a67c2353884e4dbd81d115f562",
+    "mtime": 1796289527.8042855,
+    "seen": 1796369121.8753977,
+    "ast_hash": "14c5e636a1b1277b8a38dc59f62cb8f4",
     "semantic_hash": ""
   },
   "adk-samples/core/python/ambient-quality-agent/tools/mock_aqa_server.py": {
-    "mtime": 1794928178.4460201,
-    "seen": 1794928643.2578251,
-    "ast_hash": "a0e829c633d9ac87b73b531b258d4ad4",
+    "mtime": 1796289527.8075066,
+    "seen": 1796369121.8753996,
+    "ast_hash": "c2afd8a1130352333bcc0a93164c4735",
     "semantic_hash": ""
   },
   "adk-samples/core/python/ambient-quality-agent/tools/mock_ui.sh": {
@@ -8718,9 +8706,9 @@
     "semantic_hash": ""
   },
   "adk-samples/core/python/ambient-quality-agent/tools/test_mock_aqa.py": {
-    "mtime": 1794928178.4480255,
-    "seen": 1794928643.2585545,
-    "ast_hash": "9b57911deb77c5cb2bbe6242d4881115",
+    "mtime": 1796289527.8105042,
+    "seen": 1796369121.87583,
+    "ast_hash": "d0dcbcd33a732a6a76be0b7084d27741",
     "semantic_hash": ""
   },
   "adk-samples/core/python/ambient-quality-agent/ui/agents-cli-manifest.yaml": {
@@ -8730,9 +8718,9 @@
     "semantic_hash": ""
   },
   "adk-samples/core/python/ambient-quality-agent/ui/app.py": {
-    "mtime": 1794928178.4520204,
-    "seen": 1794928643.2595904,
-    "ast_hash": "1eb532ebf1e4ebd16cb812f9f22c1f44",
+    "mtime": 1796289527.8135052,
+    "seen": 1796369121.876049,
+    "ast_hash": "2163b72d202b2cc11a55523e004145d4",
     "semantic_hash": ""
   },
   "adk-samples/core/python/ambient-quality-agent/ui/deploy_ui_cloud_run.sh": {
@@ -8766,9 +8754,9 @@
     "semantic_hash": ""
   },
   "adk-samples/core/python/ambient-quality-agent/ui/web/components/__tests__/run-investigation-button.test.tsx": {
-    "mtime": 1794928178.45702,
-    "seen": 1794928643.2611742,
-    "ast_hash": "498f6c781ca9bed472e9f013111badd8",
+    "mtime": 1796289527.815938,
+    "seen": 1796369121.8776464,
+    "ast_hash": "caab8adbaff906a2234b61946cdd1cbd",
     "semantic_hash": ""
   },
   "adk-samples/core/python/ambient-quality-agent/ui/web/components/brand/wordmark.tsx": {
@@ -8802,15 +8790,9 @@
     "semantic_hash": ""
   },
   "adk-samples/core/python/ambient-quality-agent/ui/web/components/chat/__tests__/chat-shell.navigation.test.tsx": {
-    "mtime": 1794488803.7652633,
-    "seen": 1794908609.66688,
-    "ast_hash": "eb29ff8d058bdcbd2ba8c88afdb7a521",
-    "semantic_hash": ""
-  },
-  "adk-samples/core/python/ambient-quality-agent/ui/web/components/chat/__tests__/command-palette.export.test.tsx": {
-    "mtime": 1794488803.7667413,
-    "seen": 1794908609.6668813,
-    "ast_hash": "07cf445199d22ab326573c7fe9408630",
+    "mtime": 1796289527.8170364,
+    "seen": 1796369121.8791387,
+    "ast_hash": "3587fce67773d5ed832cf2538f4bda00",
     "semantic_hash": ""
   },
   "adk-samples/core/python/ambient-quality-agent/ui/web/components/chat/__tests__/dormant-actions.test.tsx": {
@@ -9072,21 +9054,15 @@
     "semantic_hash": ""
   },
   "adk-samples/core/python/ambient-quality-agent/ui/web/components/chat/chat-shell.tsx": {
-    "mtime": 1794928178.4620204,
-    "seen": 1794928643.2867262,
-    "ast_hash": "7716e4b673ba1ce9696d25606bf2a087",
+    "mtime": 1796289527.8199534,
+    "seen": 1796369121.8923917,
+    "ast_hash": "ed882d06f89b3a9e1037b9915f474f0c",
     "semantic_hash": ""
   },
   "adk-samples/core/python/ambient-quality-agent/ui/web/components/chat/chat-title-controls.tsx": {
     "mtime": 1794488803.8462727,
     "seen": 1794908609.6669345,
     "ast_hash": "7544102e2bbabc3fc8d4c9e4c408a6c6",
-    "semantic_hash": ""
-  },
-  "adk-samples/core/python/ambient-quality-agent/ui/web/components/chat/command-palette.tsx": {
-    "mtime": 1794488803.848272,
-    "seen": 1794908609.666936,
-    "ast_hash": "ce801faef7652b95982097622293cfb6",
     "semantic_hash": ""
   },
   "adk-samples/core/python/ambient-quality-agent/ui/web/components/chat/confirmation-context.tsx": {
@@ -9300,15 +9276,15 @@
     "semantic_hash": ""
   },
   "adk-samples/core/python/ambient-quality-agent/ui/web/components/config/__tests__/schedule-card.test.tsx": {
-    "mtime": 1794488803.9360626,
-    "seen": 1794908609.666979,
-    "ast_hash": "dbb2c73c1b9880170473214fc39d67dc",
+    "mtime": 1796289527.822686,
+    "seen": 1796369121.9035876,
+    "ast_hash": "64025cd79c7ae6908de6054f5d9d5efc",
     "semantic_hash": ""
   },
   "adk-samples/core/python/ambient-quality-agent/ui/web/components/config/__tests__/selector-card.test.tsx": {
-    "mtime": 1794488803.9510605,
-    "seen": 1794908609.66698,
-    "ast_hash": "b6a33e86d3259c28545d16c15ab3c4a8",
+    "mtime": 1796289527.8246293,
+    "seen": 1796369121.9035926,
+    "ast_hash": "079b461899f53f396151e2f5bc1c1782",
     "semantic_hash": ""
   },
   "adk-samples/core/python/ambient-quality-agent/ui/web/components/config/__tests__/source-card.test.tsx": {
@@ -9318,9 +9294,9 @@
     "semantic_hash": ""
   },
   "adk-samples/core/python/ambient-quality-agent/ui/web/components/config/__tests__/telemetry-card.test.tsx": {
-    "mtime": 1794488803.9540746,
-    "seen": 1794908609.6669827,
-    "ast_hash": "9342e97fe34278279bf5a3b9497c2662",
+    "mtime": 1796289527.8265474,
+    "seen": 1796369121.9038167,
+    "ast_hash": "e035f5fe3fedd28d11a1ee6574f7ed23",
     "semantic_hash": ""
   },
   "adk-samples/core/python/ambient-quality-agent/ui/web/components/config/config-view.tsx": {
@@ -9348,15 +9324,15 @@
     "semantic_hash": ""
   },
   "adk-samples/core/python/ambient-quality-agent/ui/web/components/config/schedule-card.tsx": {
-    "mtime": 1794488803.9660962,
-    "seen": 1794908609.6669881,
-    "ast_hash": "cc25312b57feb69c3c0f3cbbc3260c0d",
+    "mtime": 1796289527.8275516,
+    "seen": 1796369121.90506,
+    "ast_hash": "b3220db9951b6a01b77b5167ae8c3844",
     "semantic_hash": ""
   },
   "adk-samples/core/python/ambient-quality-agent/ui/web/components/config/selector-card.tsx": {
-    "mtime": 1794488803.9670863,
-    "seen": 1794908609.6669893,
-    "ast_hash": "daa5ff4c918f1840a2b9709e4bdaa7a6",
+    "mtime": 1796289527.8295524,
+    "seen": 1796369121.9050634,
+    "ast_hash": "78b61a87b80b34dda7dfe1f12be31c73",
     "semantic_hash": ""
   },
   "adk-samples/core/python/ambient-quality-agent/ui/web/components/config/source-card.tsx": {
@@ -9366,9 +9342,9 @@
     "semantic_hash": ""
   },
   "adk-samples/core/python/ambient-quality-agent/ui/web/components/config/telemetry-card.tsx": {
-    "mtime": 1794488803.9748826,
-    "seen": 1794908609.6669917,
-    "ast_hash": "bd6a88f0f3e40c9f1f975637f89433e1",
+    "mtime": 1796289527.830486,
+    "seen": 1796369121.9052787,
+    "ast_hash": "019c77937d9737deae68af70fe6c459a",
     "semantic_hash": ""
   },
   "adk-samples/core/python/ambient-quality-agent/ui/web/components/conversation/__tests__/conversation-view.test.tsx": {
@@ -9378,9 +9354,9 @@
     "semantic_hash": ""
   },
   "adk-samples/core/python/ambient-quality-agent/ui/web/components/conversation/__tests__/investigations.$investigationId.trajectories.$trajectoryId.test.tsx": {
-    "mtime": 1794488803.982985,
-    "seen": 1794908609.666994,
-    "ast_hash": "2e81bf9b4ccf53af2f6c0e1a10f5e0b2",
+    "mtime": 1796289527.8325384,
+    "seen": 1796369121.9055178,
+    "ast_hash": "a9dd66e080d34d0b4c3c948429d04e4a",
     "semantic_hash": ""
   },
   "adk-samples/core/python/ambient-quality-agent/ui/web/components/conversation/conversation-view.tsx": {
@@ -9396,21 +9372,21 @@
     "semantic_hash": ""
   },
   "adk-samples/core/python/ambient-quality-agent/ui/web/components/home/__tests__/stat-bar.test.tsx": {
-    "mtime": 1794928178.46902,
-    "seen": 1794928643.3077953,
-    "ast_hash": "79523bbea9fe54bbe5336ecd9cdd0843",
+    "mtime": 1796289527.834537,
+    "seen": 1796369121.9062195,
+    "ast_hash": "b4b251b120b867b0991e0eb246aaa7b2",
     "semantic_hash": ""
   },
   "adk-samples/core/python/ambient-quality-agent/ui/web/components/home/home-view.tsx": {
-    "mtime": 1794928178.4700198,
-    "seen": 1794928643.307798,
-    "ast_hash": "6ed4808ab65ffe40cd464e924973fb95",
+    "mtime": 1796289527.8364453,
+    "seen": 1796369121.9062226,
+    "ast_hash": "0c86ffa361696d78515c5b61f84477e9",
     "semantic_hash": ""
   },
   "adk-samples/core/python/ambient-quality-agent/ui/web/components/home/stat-bar.tsx": {
-    "mtime": 1794928178.4710193,
-    "seen": 1794928643.3078012,
-    "ast_hash": "4f124926a40b1ccebe73dddbca2563aa",
+    "mtime": 1796289527.8374484,
+    "seen": 1796369121.9062257,
+    "ast_hash": "231bdd422aba855813a70e86ced37ae6",
     "semantic_hash": ""
   },
   "adk-samples/core/python/ambient-quality-agent/ui/web/components/insights/__tests__/insight-detail.chat.test.tsx": {
@@ -9438,9 +9414,9 @@
     "semantic_hash": ""
   },
   "adk-samples/core/python/ambient-quality-agent/ui/web/components/insights/__tests__/insight-detail.test.tsx": {
-    "mtime": 1794928178.4750192,
-    "seen": 1794928643.308954,
-    "ast_hash": "d568baaede08b6b3f7258b2206cd40c2",
+    "mtime": 1796289527.8404496,
+    "seen": 1796369121.9070795,
+    "ast_hash": "748660c9be760ab5528d3c85054fd9aa",
     "semantic_hash": ""
   },
   "adk-samples/core/python/ambient-quality-agent/ui/web/components/insights/__tests__/insight-detail.undiagnosed.test.tsx": {
@@ -9504,9 +9480,9 @@
     "semantic_hash": ""
   },
   "adk-samples/core/python/ambient-quality-agent/ui/web/components/insights/__tests__/top-issues-rail.test.tsx": {
-    "mtime": 1794928178.4809277,
-    "seen": 1794928643.3112175,
-    "ast_hash": "3aa867d3b95e1e69107f0503fee175b1",
+    "mtime": 1796289527.8414426,
+    "seen": 1796369121.9099927,
+    "ast_hash": "dd00b96739899e63be1527ca0e7cc343",
     "semantic_hash": ""
   },
   "adk-samples/core/python/ambient-quality-agent/ui/web/components/insights/diagnose-in-chat-button.tsx": {
@@ -9516,9 +9492,9 @@
     "semantic_hash": ""
   },
   "adk-samples/core/python/ambient-quality-agent/ui/web/components/insights/insight-detail.tsx": {
-    "mtime": 1794928178.4836347,
-    "seen": 1794928643.3112235,
-    "ast_hash": "4da00373f87124cab2c50ae23d46ba93",
+    "mtime": 1796289527.844044,
+    "seen": 1796369121.9102793,
+    "ast_hash": "2327bfec242b25d2801e2178850fb546",
     "semantic_hash": ""
   },
   "adk-samples/core/python/ambient-quality-agent/ui/web/components/insights/insight-rca-prompt.ts": {
@@ -9528,9 +9504,9 @@
     "semantic_hash": ""
   },
   "adk-samples/core/python/ambient-quality-agent/ui/web/components/insights/insights-view.tsx": {
-    "mtime": 1794928178.4847205,
-    "seen": 1794928643.311681,
-    "ast_hash": "78c60c24f85e25d2f97f52113efc0275",
+    "mtime": 1796289527.845044,
+    "seen": 1796369121.9105322,
+    "ast_hash": "3e6b56c440e9f53d4d003e21c97ccb9e",
     "semantic_hash": ""
   },
   "adk-samples/core/python/ambient-quality-agent/ui/web/components/insights/merge-bar.tsx": {
@@ -9552,9 +9528,9 @@
     "semantic_hash": ""
   },
   "adk-samples/core/python/ambient-quality-agent/ui/web/components/insights/top-issues-rail.tsx": {
-    "mtime": 1794928178.4847205,
-    "seen": 1794928643.3128326,
-    "ast_hash": "84b5b9e0ea52be019d39ee719149f251",
+    "mtime": 1796289527.8470442,
+    "seen": 1796369121.9115422,
+    "ast_hash": "e109de3032eaaccdc6699eb041661e7e",
     "semantic_hash": ""
   },
   "adk-samples/core/python/ambient-quality-agent/ui/web/components/investigations/__tests__/conversation-link.test.tsx": {
@@ -9582,9 +9558,9 @@
     "semantic_hash": ""
   },
   "adk-samples/core/python/ambient-quality-agent/ui/web/components/investigations/__tests__/investigation-detail.test.tsx": {
-    "mtime": 1794928178.4870636,
-    "seen": 1794928643.3139443,
-    "ast_hash": "ef6f86462d9a547bd848d90f899964d7",
+    "mtime": 1796289527.8480437,
+    "seen": 1796369121.9131596,
+    "ast_hash": "f13a1c9d6732917791ef023920e7f14d",
     "semantic_hash": ""
   },
   "adk-samples/core/python/ambient-quality-agent/ui/web/components/investigations/__tests__/investigation-insights-route.test.tsx": {
@@ -9594,9 +9570,9 @@
     "semantic_hash": ""
   },
   "adk-samples/core/python/ambient-quality-agent/ui/web/components/investigations/__tests__/investigation-row-detail.test.tsx": {
-    "mtime": 1794488804.0714345,
-    "seen": 1794908609.6670358,
-    "ast_hash": "e3a776fcd9d4e40498f781433e188fcc",
+    "mtime": 1796289527.8496566,
+    "seen": 1796369121.9137146,
+    "ast_hash": "b8a19737dd1c97e6ada5983cc74213c2",
     "semantic_hash": ""
   },
   "adk-samples/core/python/ambient-quality-agent/ui/web/components/investigations/__tests__/investigation-status.test.tsx": {
@@ -9666,9 +9642,9 @@
     "semantic_hash": ""
   },
   "adk-samples/core/python/ambient-quality-agent/ui/web/components/investigations/investigation-detail-view.tsx": {
-    "mtime": 1794928178.4925783,
-    "seen": 1794928643.320019,
-    "ast_hash": "453119925553f9e47fcef205f66fdf6e",
+    "mtime": 1796289527.8517532,
+    "seen": 1796369121.9177384,
+    "ast_hash": "832602822af42446cb7f02db86b78503",
     "semantic_hash": ""
   },
   "adk-samples/core/python/ambient-quality-agent/ui/web/components/investigations/investigation-event-ledger.tsx": {
@@ -9678,9 +9654,9 @@
     "semantic_hash": ""
   },
   "adk-samples/core/python/ambient-quality-agent/ui/web/components/investigations/investigations-table.tsx": {
-    "mtime": 1794928178.4942422,
-    "seen": 1794928643.320717,
-    "ast_hash": "ee539ec211bb532d7ee27bd734e1e3b8",
+    "mtime": 1796289527.8556724,
+    "seen": 1796369121.918208,
+    "ast_hash": "e1ceb8be4ad6cb94c9cfb5117ec5d143",
     "semantic_hash": ""
   },
   "adk-samples/core/python/ambient-quality-agent/ui/web/components/investigations/investigations-view.tsx": {
@@ -9690,9 +9666,9 @@
     "semantic_hash": ""
   },
   "adk-samples/core/python/ambient-quality-agent/ui/web/components/investigations/recent-investigations-rail.tsx": {
-    "mtime": 1794928178.4942422,
-    "seen": 1794928643.3211396,
-    "ast_hash": "4a4110ec7d1c1d06e6928c66fb317259",
+    "mtime": 1796289527.8576665,
+    "seen": 1796369121.9184644,
+    "ast_hash": "e3939300f9abb64b7ab02c9fd3d30907",
     "semantic_hash": ""
   },
   "adk-samples/core/python/ambient-quality-agent/ui/web/components/investigations/trajectory-back-link.tsx": {
@@ -9732,9 +9708,9 @@
     "semantic_hash": ""
   },
   "adk-samples/core/python/ambient-quality-agent/ui/web/components/nav/__tests__/tab-bar.test.tsx": {
-    "mtime": 1794928178.4967487,
-    "seen": 1794928643.3232036,
-    "ast_hash": "35a0c99c66be04b3147716030d2fa043",
+    "mtime": 1796289527.86067,
+    "seen": 1796369121.920858,
+    "ast_hash": "121840b9fae5616a7beecf1d43e5bdbc",
     "semantic_hash": ""
   },
   "adk-samples/core/python/ambient-quality-agent/ui/web/components/nav/agent-selector.tsx": {
@@ -9762,15 +9738,15 @@
     "semantic_hash": ""
   },
   "adk-samples/core/python/ambient-quality-agent/ui/web/components/nav/tab-bar.tsx": {
-    "mtime": 1794928178.4979224,
-    "seen": 1794928643.3243144,
-    "ast_hash": "f2f52016a749afd8afd718d6a300275a",
+    "mtime": 1796289527.86277,
+    "seen": 1796369121.9218702,
+    "ast_hash": "2d8573bbf80c080f51bba317a912158e",
     "semantic_hash": ""
   },
   "adk-samples/core/python/ambient-quality-agent/ui/web/components/run-investigation-button.tsx": {
-    "mtime": 1794928178.4979224,
-    "seen": 1794928643.3243172,
-    "ast_hash": "cb22335c4b7a60501ff7b27ab5696b8b",
+    "mtime": 1796289527.8632805,
+    "seen": 1796369121.9218736,
+    "ast_hash": "1065643e8b86413ff72dbf747ce91ea8",
     "semantic_hash": ""
   },
   "adk-samples/core/python/ambient-quality-agent/ui/web/components/stats/__tests__/day-chart.test.tsx": {
@@ -10122,9 +10098,9 @@
     "semantic_hash": ""
   },
   "adk-samples/core/python/ambient-quality-agent/ui/web/lib/__fixtures__/counters.ts": {
-    "mtime": 1794488804.2218146,
-    "seen": 1794908609.6671362,
-    "ast_hash": "e964a880052ba2fb1ca4899954d52ec4",
+    "mtime": 1796289527.8667536,
+    "seen": 1796369121.9423094,
+    "ast_hash": "5e0d55b5245d169541692911cfcd96b9",
     "semantic_hash": ""
   },
   "adk-samples/core/python/ambient-quality-agent/ui/web/lib/__fixtures__/events/file-attachment.json": {
@@ -10284,9 +10260,9 @@
     "semantic_hash": ""
   },
   "adk-samples/core/python/ambient-quality-agent/ui/web/lib/__tests__/config-fields.test.ts": {
-    "mtime": 1794488804.2622466,
-    "seen": 1794908609.6671686,
-    "ast_hash": "449bb4b4222d8596c19228931efeec9c",
+    "mtime": 1796289527.8687549,
+    "seen": 1796369121.9524858,
+    "ast_hash": "d8e5591dda95dcbe7dfa2e4dd356b0c5",
     "semantic_hash": ""
   },
   "adk-samples/core/python/ambient-quality-agent/ui/web/lib/__tests__/conversation.test.ts": {
@@ -10410,15 +10386,15 @@
     "semantic_hash": ""
   },
   "adk-samples/core/python/ambient-quality-agent/ui/web/lib/__tests__/investigation-state.test.ts": {
-    "mtime": 1794928178.5083938,
-    "seen": 1794928643.365742,
-    "ast_hash": "abc71880cc3396144cefc41d39dbfe2e",
+    "mtime": 1796289527.8717165,
+    "seen": 1796369121.957581,
+    "ast_hash": "79a87b11946e971932fcc0c93b07abc6",
     "semantic_hash": ""
   },
   "adk-samples/core/python/ambient-quality-agent/ui/web/lib/__tests__/investigation-summary.test.ts": {
-    "mtime": 1794928178.5083938,
-    "seen": 1794928643.365745,
-    "ast_hash": "6bbe9535d9eb64dd51e078c0add3845e",
+    "mtime": 1796289527.8738594,
+    "seen": 1796369121.957584,
+    "ast_hash": "de06201f3b29c24bbe7ea385f8e5857b",
     "semantic_hash": ""
   },
   "adk-samples/core/python/ambient-quality-agent/ui/web/lib/__tests__/is-resubscribe-inactive-error.test.ts": {
@@ -10578,9 +10554,9 @@
     "semantic_hash": ""
   },
   "adk-samples/core/python/ambient-quality-agent/ui/web/lib/aqua-api.ts": {
-    "mtime": 1794928178.511866,
-    "seen": 1794928643.37753,
-    "ast_hash": "f45e3bef3e4d2f9029492eb4d41f72cf",
+    "mtime": 1796289527.8761547,
+    "seen": 1796369121.965096,
+    "ast_hash": "9b042f8143be5267f7b661f8c9e4b8a6",
     "semantic_hash": ""
   },
   "adk-samples/core/python/ambient-quality-agent/ui/web/lib/aqua-conversations.ts": {
@@ -10614,9 +10590,9 @@
     "semantic_hash": ""
   },
   "adk-samples/core/python/ambient-quality-agent/ui/web/lib/config-fields.ts": {
-    "mtime": 1794488804.344175,
-    "seen": 1794908609.6672323,
-    "ast_hash": "b6ca59a03dc6fe7796e110a4bb0e3b14",
+    "mtime": 1796289527.8781826,
+    "seen": 1796369121.9668026,
+    "ast_hash": "4059100bc5cb774f2e08eee7fb73ef99",
     "semantic_hash": ""
   },
   "adk-samples/core/python/ambient-quality-agent/ui/web/lib/conversation.ts": {
@@ -10626,9 +10602,9 @@
     "semantic_hash": ""
   },
   "adk-samples/core/python/ambient-quality-agent/ui/web/lib/counters.ts": {
-    "mtime": 1794488804.3471694,
-    "seen": 1794908609.6672347,
-    "ast_hash": "c53d30f14037dc6050a431d07cc48979",
+    "mtime": 1796289527.8802514,
+    "seen": 1796369121.9670684,
+    "ast_hash": "4420904c67bc2be33838a89d3bcd2804",
     "semantic_hash": ""
   },
   "adk-samples/core/python/ambient-quality-agent/ui/web/lib/cron.ts": {
@@ -10668,9 +10644,9 @@
     "semantic_hash": ""
   },
   "adk-samples/core/python/ambient-quality-agent/ui/web/lib/funnel.ts": {
-    "mtime": 1794488804.358403,
-    "seen": 1794908609.667243,
-    "ast_hash": "cd0a2585c7a999cb7e87f536ba9ff3e4",
+    "mtime": 1796289527.883365,
+    "seen": 1796369121.9698384,
+    "ast_hash": "40db34722b191e5de2030a8cceb3662a",
     "semantic_hash": ""
   },
   "adk-samples/core/python/ambient-quality-agent/ui/web/lib/graphemes.ts": {
@@ -10710,15 +10686,15 @@
     "semantic_hash": ""
   },
   "adk-samples/core/python/ambient-quality-agent/ui/web/lib/investigation-state.ts": {
-    "mtime": 1794928178.5189104,
-    "seen": 1794928643.3843873,
-    "ast_hash": "4f8657654e272215dc49cb8c867e1b64",
+    "mtime": 1796289527.8850634,
+    "seen": 1796369121.9729366,
+    "ast_hash": "db497e8e52c051cdf02647990a8be1ae",
     "semantic_hash": ""
   },
   "adk-samples/core/python/ambient-quality-agent/ui/web/lib/investigation-summary.ts": {
-    "mtime": 1794928178.5195506,
-    "seen": 1794928643.3843937,
-    "ast_hash": "2dd0fa47f38d1aebafdfe7a12e5f81ff",
+    "mtime": 1796289527.8861773,
+    "seen": 1796369121.9729419,
+    "ast_hash": "403d2d37437e6ecbffab848794b1c23b",
     "semantic_hash": ""
   },
   "adk-samples/core/python/ambient-quality-agent/ui/web/lib/is-resubscribe-inactive-error.ts": {
@@ -10938,9 +10914,9 @@
     "semantic_hash": ""
   },
   "adk-samples/core/python/ambient-quality-agent/ui/web/src/routes/__root.tsx": {
-    "mtime": 1794488804.7645025,
-    "seen": 1794908609.667297,
-    "ast_hash": "6d496ddff2c1667cc06a6c8a0684d004",
+    "mtime": 1796289527.889077,
+    "seen": 1796369121.9899464,
+    "ast_hash": "67534c20fc5906a6b200c822f1147345",
     "semantic_hash": ""
   },
   "adk-samples/core/python/ambient-quality-agent/ui/web/src/routes/c.tsx": {
@@ -10980,9 +10956,9 @@
     "semantic_hash": ""
   },
   "adk-samples/core/python/ambient-quality-agent/ui/web/src/routes/investigations.$investigationId.trajectories.$trajectoryId.tsx": {
-    "mtime": 1794488804.774078,
-    "seen": 1794908609.6673052,
-    "ast_hash": "884ac8cf3c730d07ee4d77d340e7836a",
+    "mtime": 1796289527.8901124,
+    "seen": 1796369121.9923377,
+    "ast_hash": "998474e7496a474d84b357331a79400d",
     "semantic_hash": ""
   },
   "adk-samples/core/python/ambient-quality-agent/ui/web/src/routes/investigations.index.tsx": {
@@ -19218,21 +19194,21 @@
     "semantic_hash": ""
   },
   "adk-samples/core/python/ambient-quality-agent/README.md": {
-    "mtime": 1794928178.329679,
-    "seen": 1794928644.104544,
-    "ast_hash": "ccf4a69e18aef132d839915b60dfbe20",
+    "mtime": 1796289527.4326992,
+    "seen": 1796369122.4340086,
+    "ast_hash": "86ab7e55261538bfe60272992452180e",
     "semantic_hash": ""
   },
   "adk-samples/core/python/ambient-quality-agent/extension/README.md": {
-    "mtime": 1794928178.3307676,
-    "seen": 1794928644.104547,
-    "ast_hash": "474ce85c2ad0c054b13e113e3e3c0b19",
+    "mtime": 1796289527.434692,
+    "seen": 1796369122.4340124,
+    "ast_hash": "8001da3bb8e8dc7f537d79759e24c209",
     "semantic_hash": ""
   },
   "adk-samples/core/python/ambient-quality-agent/skills/agents-cli-aqua/SKILL.md": {
-    "mtime": 1794928178.3372614,
-    "seen": 1794928644.1045496,
-    "ast_hash": "d0bc42e2fd6c456a20598aacdc00773c",
+    "mtime": 1796289527.4426932,
+    "seen": 1796369122.434015,
+    "ast_hash": "142bd36bc9040f45e1a09f364c3fe9dc",
     "semantic_hash": ""
   },
   "adk-samples/core/python/ambient-quality-agent/src/ambient_quality_agent/requirements.txt": {
@@ -19242,9 +19218,9 @@
     "semantic_hash": ""
   },
   "adk-samples/core/python/ambient-quality-agent/src/ambient_quality_agent/skills/custom-investigation/SKILL.md": {
-    "mtime": 1794488803.0013156,
-    "seen": 1794908609.6876805,
-    "ast_hash": "d8b45e4aa329d5852efbac2710c4aae0",
+    "mtime": 1796289527.4826949,
+    "seen": 1796369122.4343393,
+    "ast_hash": "920ba7949c22fd52932a7cd0ee9c10e8",
     "semantic_hash": ""
   },
   "adk-samples/core/python/ambient-quality-agent/src/ambient_quality_agent/skills/custom-investigation/references/big_query.md": {
@@ -19302,9 +19278,9 @@
     "semantic_hash": ""
   },
   "adk-samples/core/python/ambient-quality-agent/ui/DASHBOARD.md": {
-    "mtime": 1794928178.449025,
-    "seen": 1794928644.107548,
-    "ast_hash": "9d142a12f9c0e522d4b9d3d63a362b71",
+    "mtime": 1796289527.8115065,
+    "seen": 1796369122.4365375,
+    "ast_hash": "14f14ba0dea5409d01a32823e19e0af1",
     "semantic_hash": ""
   },
   "adk-samples/core/python/ambient-quality-agent/ui/README.md": {
@@ -20532,51 +20508,51 @@
     "semantic_hash": ""
   },
   "adk-samples/core/python/ambient-quality-agent/src/ambient_quality_agent/offline.py": {
-    "mtime": 1794928178.3550868,
-    "seen": 1794928643.1489851,
-    "ast_hash": "dbdbf50f9d57846f0f0b647195cc8b5b",
+    "mtime": 1796289527.4816914,
+    "seen": 1796369121.8159745,
+    "ast_hash": "fe890c5203cca35782e5ba3c580b8040",
     "semantic_hash": ""
   },
   "adk-samples/core/python/ambient-quality-agent/src/ambient_quality_agent/tools/ingestion/trajectory_files.py": {
-    "mtime": 1794928178.369885,
-    "seen": 1794928643.163784,
-    "ast_hash": "71e1d94c865d10240397d4161e99d960",
+    "mtime": 1796289527.5167446,
+    "seen": 1796369121.8245466,
+    "ast_hash": "2005ee67e6aa3dff5b54bab37a17151e",
     "semantic_hash": ""
   },
   "adk-samples/core/python/ambient-quality-agent/src/ambient_quality_agent/tools/review/agentic_reviewer/tools/grep_read.py": {
-    "mtime": 1794928178.3929956,
-    "seen": 1794928643.1786587,
-    "ast_hash": "c04e560a6b8e7c965c6f10e49833d709",
+    "mtime": 1796289527.5715964,
+    "seen": 1796369121.8353524,
+    "ast_hash": "8f2be4e3424e9732ac71f89bef2d2465",
     "semantic_hash": ""
   },
   "adk-samples/core/python/ambient-quality-agent/src/ambient_quality_agent/tools/review/agentic_reviewer/toolsets.py": {
-    "mtime": 1794928178.3929956,
-    "seen": 1794928643.179031,
-    "ast_hash": "6a801bd97564f025c5693c7e2751e601",
+    "mtime": 1796289527.5755942,
+    "seen": 1796369121.835357,
+    "ast_hash": "995d0b492f81d457c80894825aafdb6f",
     "semantic_hash": ""
   },
   "adk-samples/core/python/ambient-quality-agent/tests/test_agentic_reviewer_grep_read.py": {
-    "mtime": 1794928178.4079962,
-    "seen": 1794928643.2077847,
-    "ast_hash": "89b518dfda2ebbd68fc7579471fffd28",
+    "mtime": 1796289527.6950328,
+    "seen": 1796369121.8471498,
+    "ast_hash": "ccdefcf038885663a9576f6f91b98272",
     "semantic_hash": ""
   },
   "adk-samples/core/python/ambient-quality-agent/tests/test_agentic_reviewer_toolsets.py": {
-    "mtime": 1794928178.4079962,
-    "seen": 1794928643.2081664,
-    "ast_hash": "c6d346590d7f088e06ca00675e82a818",
+    "mtime": 1796289527.6990366,
+    "seen": 1796369121.8471558,
+    "ast_hash": "220bb22f51bf2636c7b6e90de0a2a039",
     "semantic_hash": ""
   },
   "adk-samples/core/python/ambient-quality-agent/tests/test_investigation_cancel.py": {
-    "mtime": 1794928178.422999,
-    "seen": 1794928643.2284095,
-    "ast_hash": "f0a0377a8a64e00d6665859c9639a87a",
+    "mtime": 1796289527.7535582,
+    "seen": 1796369121.8588734,
+    "ast_hash": "f154ea9acf735a9a7b145a2f135a1510",
     "semantic_hash": ""
   },
   "adk-samples/core/python/ambient-quality-agent/tests/test_offline.py": {
-    "mtime": 1794928178.4300005,
-    "seen": 1794928643.2402363,
-    "ast_hash": "d76e385196c79fbbdc2be1dc52ea45c1",
+    "mtime": 1796289527.765649,
+    "seen": 1796369121.8646808,
+    "ast_hash": "ec5922fe650e10394f85d2079d96a3ee",
     "semantic_hash": ""
   },
   "adk-samples/core/python/ambient-quality-agent/tests/test_stage.py": {
@@ -20586,9 +20562,9 @@
     "semantic_hash": ""
   },
   "adk-samples/core/python/ambient-quality-agent/tests/test_trajectory_files.py": {
-    "mtime": 1794928178.4360204,
-    "seen": 1794928643.248732,
-    "ast_hash": "fa91fa85f489e5fb2df5afa9c1949974",
+    "mtime": 1796289527.7786658,
+    "seen": 1796369121.8717902,
+    "ast_hash": "cc5bcec948f223c8648a1d9c3be78555",
     "semantic_hash": ""
   },
   "adk-samples/core/python/ambient-quality-agent/tests/test_ui_viewer.py": {
@@ -20805,6 +20781,522 @@
     "mtime": 1796288850.8812337,
     "seen": 1796289332.1225476,
     "ast_hash": "6df2fa08f445937c547873c562ed607f",
+    "semantic_hash": ""
+  },
+  "adk-samples/core/python/ambient-quality-agent/src/ambient_quality_agent/tools/ingestion/atif_fetcher.py": {
+    "mtime": 1796289527.495741,
+    "seen": 1796369121.8232005,
+    "ast_hash": "773f337116eb48ccd842aa9b70d4113a",
+    "semantic_hash": ""
+  },
+  "adk-samples/core/python/ambient-quality-agent/src/ambient_quality_agent/tools/ingestion/atif_files.py": {
+    "mtime": 1796289527.4966924,
+    "seen": 1796369121.8232045,
+    "ast_hash": "e949d05ac8564373def6ae7c014d1e82",
+    "semantic_hash": ""
+  },
+  "adk-samples/core/python/ambient-quality-agent/src/ambient_quality_agent/tools/ingestion/atif_ingest.py": {
+    "mtime": 1796289527.497694,
+    "seen": 1796369121.823207,
+    "ast_hash": "9409347d6729d2558d2e9f31f33d99b0",
+    "semantic_hash": ""
+  },
+  "adk-samples/core/python/ambient-quality-agent/src/ambient_quality_agent/tools/ingestion/atif_references.py": {
+    "mtime": 1796289527.4986935,
+    "seen": 1796369121.8232102,
+    "ast_hash": "c4449b5c64adde198d9e1e2350aab5f1",
+    "semantic_hash": ""
+  },
+  "adk-samples/core/python/ambient-quality-agent/src/ambient_quality_agent/tools/ingestion/atif_source.py": {
+    "mtime": 1796289527.49971,
+    "seen": 1796369121.8232129,
+    "ast_hash": "e7b5bfab0923805c33b5f983b57d4ff2",
+    "semantic_hash": ""
+  },
+  "adk-samples/core/python/ambient-quality-agent/src/ambient_quality_agent/tools/ingestion/sampling.py": {
+    "mtime": 1796289527.511701,
+    "seen": 1796369121.8240285,
+    "ast_hash": "86f21cd4558bb9143626fd297c1060a3",
+    "semantic_hash": ""
+  },
+  "adk-samples/core/python/ambient-quality-agent/src/ambient_quality_agent/tools/ingestion/trajectory_source.py": {
+    "mtime": 1796289527.517726,
+    "seen": 1796369121.8245497,
+    "ast_hash": "3dd3291b21a7c11309825b82d0389b6a",
+    "semantic_hash": ""
+  },
+  "adk-samples/core/python/ambient-quality-agent/src/ambient_quality_agent/tools/investigations/ongoing.py": {
+    "mtime": 1796289527.5307395,
+    "seen": 1796369121.8272815,
+    "ast_hash": "48df21340652f787e1fce4b988e0ed51",
+    "semantic_hash": ""
+  },
+  "adk-samples/core/python/ambient-quality-agent/src/ambient_quality_agent/tools/review/agentic_reviewer/agentdata/__init__.py": {
+    "mtime": 1796289527.5505939,
+    "seen": 1796369121.8345525,
+    "ast_hash": "c9dc8b8df6586be7377f40bb5748e4a7",
+    "semantic_hash": ""
+  },
+  "adk-samples/core/python/ambient-quality-agent/src/ambient_quality_agent/tools/review/agentic_reviewer/agentdata/document.py": {
+    "mtime": 1796289527.551592,
+    "seen": 1796369121.834555,
+    "ast_hash": "59a507603c91ebc17150bf28d13ffe0b",
+    "semantic_hash": ""
+  },
+  "adk-samples/core/python/ambient-quality-agent/src/ambient_quality_agent/tools/review/agentic_reviewer/agentdata/elider.py": {
+    "mtime": 1796289527.5535989,
+    "seen": 1796369121.8345573,
+    "ast_hash": "07aa34d201241e185e6b3690f7e77faf",
+    "semantic_hash": ""
+  },
+  "adk-samples/core/python/ambient-quality-agent/src/ambient_quality_agent/tools/review/agentic_reviewer/agentdata/trajectory.py": {
+    "mtime": 1796289527.554596,
+    "seen": 1796369121.8345597,
+    "ast_hash": "72fbd8f4d29d8f3a02c40e1bcd388b94",
+    "semantic_hash": ""
+  },
+  "adk-samples/core/python/ambient-quality-agent/src/ambient_quality_agent/tools/review/agentic_reviewer/atif/__init__.py": {
+    "mtime": 1796289527.5555959,
+    "seen": 1796369121.8345613,
+    "ast_hash": "347e29dc39c9b819d7a56aac401b81ea",
+    "semantic_hash": ""
+  },
+  "adk-samples/core/python/ambient-quality-agent/src/ambient_quality_agent/tools/review/agentic_reviewer/atif/document.py": {
+    "mtime": 1796289527.5565953,
+    "seen": 1796369121.8345647,
+    "ast_hash": "35552004eff5beed42766f5a616d8dda",
+    "semantic_hash": ""
+  },
+  "adk-samples/core/python/ambient-quality-agent/src/ambient_quality_agent/tools/review/agentic_reviewer/atif/elider.py": {
+    "mtime": 1796289527.5575976,
+    "seen": 1796369121.8345678,
+    "ast_hash": "d8a71ffc3a2536ebc1739be763e9acb7",
+    "semantic_hash": ""
+  },
+  "adk-samples/core/python/ambient-quality-agent/src/ambient_quality_agent/tools/review/agentic_reviewer/atif/prompts.py": {
+    "mtime": 1796289527.5585954,
+    "seen": 1796369121.8345697,
+    "ast_hash": "6ed5430fc313d188a823946c3a565d38",
+    "semantic_hash": ""
+  },
+  "adk-samples/core/python/ambient-quality-agent/src/ambient_quality_agent/tools/review/agentic_reviewer/atif/trajectory.py": {
+    "mtime": 1796289527.5595942,
+    "seen": 1796369121.8345716,
+    "ast_hash": "429b765609699fa19e01c83300fbe0a7",
+    "semantic_hash": ""
+  },
+  "adk-samples/core/python/ambient-quality-agent/src/ambient_quality_agent/tools/review/agentic_reviewer/file_types.py": {
+    "mtime": 1796289527.5615957,
+    "seen": 1796369121.8345764,
+    "ast_hash": "ad295f7edd75b0c0e54fc0099d7798e2",
+    "semantic_hash": ""
+  },
+  "adk-samples/core/python/ambient-quality-agent/src/ambient_quality_agent/tools/review/agentic_reviewer/review_document.py": {
+    "mtime": 1796289527.564595,
+    "seen": 1796369121.8350437,
+    "ast_hash": "09fd6782be4e26d9c769194d32e484b6",
+    "semantic_hash": ""
+  },
+  "adk-samples/core/python/ambient-quality-agent/src/ambient_quality_agent/tools/review/agentic_reviewer/tools/attachment.py": {
+    "mtime": 1796289527.5685902,
+    "seen": 1796369121.8353474,
+    "ast_hash": "e98b06a24e91695f2b71a690ad2cda4e",
+    "semantic_hash": ""
+  },
+  "adk-samples/core/python/ambient-quality-agent/src/ambient_quality_shared/access_checks.py": {
+    "mtime": 1796289527.6176028,
+    "seen": 1796369121.839506,
+    "ast_hash": "cdd7720ae7c4d085b869322f74cc751f",
+    "semantic_hash": ""
+  },
+  "adk-samples/core/python/ambient-quality-agent/src/ambient_quality_shared/atif_uri.py": {
+    "mtime": 1796289527.618604,
+    "seen": 1796369121.840015,
+    "ast_hash": "136c976b92985eb3c295c79101deee6d",
+    "semantic_hash": ""
+  },
+  "adk-samples/core/python/ambient-quality-agent/src/aqua_atif/__init__.py": {
+    "mtime": 1796289527.632126,
+    "seen": 1796369121.8435266,
+    "ast_hash": "f00b5e88140a010be271bef77f43deff",
+    "semantic_hash": ""
+  },
+  "adk-samples/core/python/ambient-quality-agent/src/aqua_atif/annotate.py": {
+    "mtime": 1796289527.6341288,
+    "seen": 1796369121.8435297,
+    "ast_hash": "3ef7d157188ef3b7582530c3f115b5c8",
+    "semantic_hash": ""
+  },
+  "adk-samples/core/python/ambient-quality-agent/src/aqua_atif/errors.py": {
+    "mtime": 1796289527.6351278,
+    "seen": 1796369121.843532,
+    "ast_hash": "47917badcad152f3df68b04a7bbfc46a",
+    "semantic_hash": ""
+  },
+  "adk-samples/core/python/ambient-quality-agent/src/aqua_atif/markers.py": {
+    "mtime": 1796289527.6391284,
+    "seen": 1796369121.843536,
+    "ast_hash": "14bcb640b1a55b9e018d3db3b8e5d26d",
+    "semantic_hash": ""
+  },
+  "adk-samples/core/python/ambient-quality-agent/src/aqua_atif/models/__init__.py": {
+    "mtime": 1796289527.6431308,
+    "seen": 1796369121.8435388,
+    "ast_hash": "f60960a68b24fb414d016d850f74cd22",
+    "semantic_hash": ""
+  },
+  "adk-samples/core/python/ambient-quality-agent/src/aqua_atif/models/agent.py": {
+    "mtime": 1796289527.644141,
+    "seen": 1796369121.8435402,
+    "ast_hash": "e718f96a396c669daa42bf8917c493b9",
+    "semantic_hash": ""
+  },
+  "adk-samples/core/python/ambient-quality-agent/src/aqua_atif/models/content.py": {
+    "mtime": 1796289527.6451411,
+    "seen": 1796369121.8435419,
+    "ast_hash": "dbe1b3758e004208ef553e4c906355d9",
+    "semantic_hash": ""
+  },
+  "adk-samples/core/python/ambient-quality-agent/src/aqua_atif/models/final_metrics.py": {
+    "mtime": 1796289527.6451411,
+    "seen": 1796369121.8435435,
+    "ast_hash": "686d986cd19bc9196638811cb03bab9f",
+    "semantic_hash": ""
+  },
+  "adk-samples/core/python/ambient-quality-agent/src/aqua_atif/models/metrics.py": {
+    "mtime": 1796289527.6461387,
+    "seen": 1796369121.8435452,
+    "ast_hash": "8d5849377a3e17a8abfabdf377acaed2",
+    "semantic_hash": ""
+  },
+  "adk-samples/core/python/ambient-quality-agent/src/aqua_atif/models/observation.py": {
+    "mtime": 1796289527.6471386,
+    "seen": 1796369121.8435469,
+    "ast_hash": "36d7d0cbb50d173d9dc427f2d1e4396d",
+    "semantic_hash": ""
+  },
+  "adk-samples/core/python/ambient-quality-agent/src/aqua_atif/models/observation_result.py": {
+    "mtime": 1796289527.648125,
+    "seen": 1796369121.8435483,
+    "ast_hash": "8bf6e6c2a7e09b5af807990db0fa163b",
+    "semantic_hash": ""
+  },
+  "adk-samples/core/python/ambient-quality-agent/src/aqua_atif/models/step.py": {
+    "mtime": 1796289527.648125,
+    "seen": 1796369121.8435507,
+    "ast_hash": "974cf2f8cf566fb408b997ea69ca41b9",
+    "semantic_hash": ""
+  },
+  "adk-samples/core/python/ambient-quality-agent/src/aqua_atif/models/subagent_trajectory_ref.py": {
+    "mtime": 1796289527.649127,
+    "seen": 1796369121.8435526,
+    "ast_hash": "7e79890fa0c2abf7d4d8b44945dd7123",
+    "semantic_hash": ""
+  },
+  "adk-samples/core/python/ambient-quality-agent/src/aqua_atif/models/tool_call.py": {
+    "mtime": 1796289527.65015,
+    "seen": 1796369121.843554,
+    "ast_hash": "7d71fc872c731809fee6846df939a556",
+    "semantic_hash": ""
+  },
+  "adk-samples/core/python/ambient-quality-agent/src/aqua_atif/models/trajectory.py": {
+    "mtime": 1796289527.6511405,
+    "seen": 1796369121.8435562,
+    "ast_hash": "622528faffc1cd256587cbcede63cf65",
+    "semantic_hash": ""
+  },
+  "adk-samples/core/python/ambient-quality-agent/src/aqua_atif/parsing.py": {
+    "mtime": 1796289527.6521392,
+    "seen": 1796369121.843558,
+    "ast_hash": "9923d0eb3adc0a31c702fce2c2a6c86c",
+    "semantic_hash": ""
+  },
+  "adk-samples/core/python/ambient-quality-agent/src/aqua_atif/paths.py": {
+    "mtime": 1796289527.6541295,
+    "seen": 1796369121.8435602,
+    "ast_hash": "7b27397b591735d05183db33dffea0bd",
+    "semantic_hash": ""
+  },
+  "adk-samples/core/python/ambient-quality-agent/src/aqua_atif/producer.py": {
+    "mtime": 1796289527.65513,
+    "seen": 1796369121.8435621,
+    "ast_hash": "ec484f000b6ae9a1e36face69052d457",
+    "semantic_hash": ""
+  },
+  "adk-samples/core/python/ambient-quality-agent/src/aqua_atif/reviewer.py": {
+    "mtime": 1796289527.6561294,
+    "seen": 1796369121.8435645,
+    "ast_hash": "03a47352e768d014102a700926994f29",
+    "semantic_hash": ""
+  },
+  "adk-samples/core/python/ambient-quality-agent/src/aqua_atif/validation.py": {
+    "mtime": 1796289527.6571255,
+    "seen": 1796369121.8435667,
+    "ast_hash": "8711ddc57878397f118e8c05faebf978",
+    "semantic_hash": ""
+  },
+  "adk-samples/core/python/ambient-quality-agent/tests/fixtures/atif/complete_v1_7.atif.json": {
+    "mtime": 1796289527.6671479,
+    "seen": 1796369121.844846,
+    "ast_hash": "8adc91eddbd580b003f07d1d552c40a5",
+    "semantic_hash": ""
+  },
+  "adk-samples/core/python/ambient-quality-agent/tests/fixtures/atif/harbor_terminus_2/hello-world-context-summarization-linear-history.trajectory.json": {
+    "mtime": 1796289527.6711366,
+    "seen": 1796369121.8448484,
+    "ast_hash": "7241892ac6b98384da27e0cec4d97e13",
+    "semantic_hash": ""
+  },
+  "adk-samples/core/python/ambient-quality-agent/tests/fixtures/atif/harbor_terminus_2/hello-world-context-summarization.trajectory.json": {
+    "mtime": 1796289527.6731558,
+    "seen": 1796369121.8448513,
+    "ast_hash": "467fc04461302e6c799e4034bf301608",
+    "semantic_hash": ""
+  },
+  "adk-samples/core/python/ambient-quality-agent/tests/fixtures/atif/harbor_terminus_2/hello-world-context-summarization.trajectory.summarization-1-answers.json": {
+    "mtime": 1796289527.67415,
+    "seen": 1796369121.8448539,
+    "ast_hash": "d06f7ec900e29f5c2e304084d02304d4",
+    "semantic_hash": ""
+  },
+  "adk-samples/core/python/ambient-quality-agent/tests/fixtures/atif/harbor_terminus_2/hello-world-context-summarization.trajectory.summarization-1-questions.json": {
+    "mtime": 1796289527.675133,
+    "seen": 1796369121.8448555,
+    "ast_hash": "6704fbeb4c9713311855ce0e2a94a0f0",
+    "semantic_hash": ""
+  },
+  "adk-samples/core/python/ambient-quality-agent/tests/fixtures/atif/harbor_terminus_2/hello-world-context-summarization.trajectory.summarization-1-summary.json": {
+    "mtime": 1796289527.6761775,
+    "seen": 1796369121.8448577,
+    "ast_hash": "a73e3ee92882d2b267df827f4ea80fd1",
+    "semantic_hash": ""
+  },
+  "adk-samples/core/python/ambient-quality-agent/tests/fixtures/atif/harbor_terminus_2/hello-world-invalid-json.trajectory.json": {
+    "mtime": 1796289527.6761775,
+    "seen": 1796369121.8448596,
+    "ast_hash": "cc91787d1b5ca63179dc28a0b0172104",
+    "semantic_hash": ""
+  },
+  "adk-samples/core/python/ambient-quality-agent/tests/fixtures/atif/harbor_terminus_2/hello-world-timeout.trajectory.json": {
+    "mtime": 1796289527.677186,
+    "seen": 1796369121.8448622,
+    "ast_hash": "798f829910eb9d3bfa7132b1c1b9d7ca",
+    "semantic_hash": ""
+  },
+  "adk-samples/core/python/ambient-quality-agent/tests/fixtures/atif/sample_run.atif.json": {
+    "mtime": 1796289527.6811886,
+    "seen": 1796369121.844864,
+    "ast_hash": "fc8c79471a903c72ea85373dd45054d4",
+    "semantic_hash": ""
+  },
+  "adk-samples/core/python/ambient-quality-agent/tests/sampling_reference.py": {
+    "mtime": 1796289527.682173,
+    "seen": 1796369121.8455575,
+    "ast_hash": "8b447a1770d918d53835dd819ac1e785",
+    "semantic_hash": ""
+  },
+  "adk-samples/core/python/ambient-quality-agent/tests/test_agentic_reviewer_agentdata_trajectory.py": {
+    "mtime": 1796289527.6889355,
+    "seen": 1796369121.8469164,
+    "ast_hash": "61cc14bf61a6b18eea461828a1440d76",
+    "semantic_hash": ""
+  },
+  "adk-samples/core/python/ambient-quality-agent/tests/test_agentic_reviewer_attachment.py": {
+    "mtime": 1796289527.69003,
+    "seen": 1796369121.8469205,
+    "ast_hash": "06d29e80045960e2bc1636223c4e2054",
+    "semantic_hash": ""
+  },
+  "adk-samples/core/python/ambient-quality-agent/tests/test_agentic_reviewer_attachment_wiring.py": {
+    "mtime": 1796289527.6909618,
+    "seen": 1796369121.846923,
+    "ast_hash": "2050d4e36c97df54b8c32e2220bef91b",
+    "semantic_hash": ""
+  },
+  "adk-samples/core/python/ambient-quality-agent/tests/test_agentic_reviewer_file_types.py": {
+    "mtime": 1796289527.6930397,
+    "seen": 1796369121.8469281,
+    "ast_hash": "b658d61ec6e4c2d2434b4766fc9e1e2a",
+    "semantic_hash": ""
+  },
+  "adk-samples/core/python/ambient-quality-agent/tests/test_aqua_atif_markers.py": {
+    "mtime": 1796289527.6990366,
+    "seen": 1796369121.8492978,
+    "ast_hash": "82244984c74ab28fc687563ebeb32eb5",
+    "semantic_hash": ""
+  },
+  "adk-samples/core/python/ambient-quality-agent/tests/test_aqua_atif_models.py": {
+    "mtime": 1796289527.700055,
+    "seen": 1796369121.8493016,
+    "ast_hash": "3c65ed8b166af8a2147a8bf31e7d7f38",
+    "semantic_hash": ""
+  },
+  "adk-samples/core/python/ambient-quality-agent/tests/test_aqua_atif_producer.py": {
+    "mtime": 1796289527.7010274,
+    "seen": 1796369121.8493044,
+    "ast_hash": "6f89908bfc6daa89623654cb90debcee",
+    "semantic_hash": ""
+  },
+  "adk-samples/core/python/ambient-quality-agent/tests/test_aqua_atif_reviewer.py": {
+    "mtime": 1796289527.7020218,
+    "seen": 1796369121.8493075,
+    "ast_hash": "b0921eed31c307014b043db28c140170",
+    "semantic_hash": ""
+  },
+  "adk-samples/core/python/ambient-quality-agent/tests/test_aqua_atif_scaling.py": {
+    "mtime": 1796289527.702932,
+    "seen": 1796369121.84931,
+    "ast_hash": "7b9115f25c1981ac27308f9086908d66",
+    "semantic_hash": ""
+  },
+  "adk-samples/core/python/ambient-quality-agent/tests/test_aqua_atif_validation.py": {
+    "mtime": 1796289527.704935,
+    "seen": 1796369121.8493116,
+    "ast_hash": "05422ff3286352fba67f58892f147827",
+    "semantic_hash": ""
+  },
+  "adk-samples/core/python/ambient-quality-agent/tests/test_atif_attach.py": {
+    "mtime": 1796289527.7110868,
+    "seen": 1796369121.8501503,
+    "ast_hash": "dd71fe71519bb2d3d3529eeb6bbd2214",
+    "semantic_hash": ""
+  },
+  "adk-samples/core/python/ambient-quality-agent/tests/test_atif_bundles.py": {
+    "mtime": 1796289527.7121093,
+    "seen": 1796369121.8501546,
+    "ast_hash": "3b529d948a77891ec72dc95021a5f71f",
+    "semantic_hash": ""
+  },
+  "adk-samples/core/python/ambient-quality-agent/tests/test_atif_file_source.py": {
+    "mtime": 1796289527.7140222,
+    "seen": 1796369121.8501575,
+    "ast_hash": "2a80ea37d9fb3e7f5b21d4964b9da41a",
+    "semantic_hash": ""
+  },
+  "adk-samples/core/python/ambient-quality-agent/tests/test_atif_ingestion.py": {
+    "mtime": 1796289527.716118,
+    "seen": 1796369121.8501596,
+    "ast_hash": "0a70b2c102f388646522146b75bf443f",
+    "semantic_hash": ""
+  },
+  "adk-samples/core/python/ambient-quality-agent/tests/test_atif_session_review.py": {
+    "mtime": 1796289527.717137,
+    "seen": 1796369121.8501627,
+    "ast_hash": "4cbf6f6ed5faf726984e17dd2b6b4ab7",
+    "semantic_hash": ""
+  },
+  "adk-samples/core/python/ambient-quality-agent/tests/test_atif_storage.py": {
+    "mtime": 1796289527.7180238,
+    "seen": 1796369121.8501644,
+    "ast_hash": "a77fd635235beaa9426f7b868d52f7c7",
+    "semantic_hash": ""
+  },
+  "adk-samples/core/python/ambient-quality-agent/tests/test_atif_uri.py": {
+    "mtime": 1796289527.7200255,
+    "seen": 1796369121.8501666,
+    "ast_hash": "9cf7427fbbd4bc702058a3fefbb20b97",
+    "semantic_hash": ""
+  },
+  "adk-samples/core/python/ambient-quality-agent/tests/test_data_sampling.py": {
+    "mtime": 1796289527.7346675,
+    "seen": 1796369121.8537428,
+    "ast_hash": "21696738792e88f8041c72316b281370",
+    "semantic_hash": ""
+  },
+  "adk-samples/core/python/ambient-quality-agent/tests/test_ingestion_sampling.py": {
+    "mtime": 1796289527.7396698,
+    "seen": 1796369121.856778,
+    "ast_hash": "cdcdb790a646342ab92ba1572b4f9b4a",
+    "semantic_hash": ""
+  },
+  "adk-samples/core/python/ambient-quality-agent/tests/test_insight_share.py": {
+    "mtime": 1796289527.7475562,
+    "seen": 1796369121.8579204,
+    "ast_hash": "3a5c0d536d3d6d1dde9525194ad4135f",
+    "semantic_hash": ""
+  },
+  "adk-samples/core/python/ambient-quality-agent/ui/web/components/nav/__tests__/command-palette.test.tsx": {
+    "mtime": 1796289527.8587744,
+    "seen": 1796369121.9196253,
+    "ast_hash": "5e20a9a5f9f2bd330428b9239397c689",
+    "semantic_hash": ""
+  },
+  "adk-samples/core/python/ambient-quality-agent/ui/web/components/nav/command-palette.tsx": {
+    "mtime": 1796289527.86067,
+    "seen": 1796369121.921134,
+    "ast_hash": "f26fb6ed09e892fd55570ee3d8adceae",
+    "semantic_hash": ""
+  },
+  "adk-samples/core/python/ambient-quality-agent/ui/web/components/trajectory/__tests__/picked-for.test.tsx": {
+    "mtime": 1796289527.8649268,
+    "seen": 1796369121.9259906,
+    "ast_hash": "2d8004c96c0d95364de28e81b5eeb8a6",
+    "semantic_hash": ""
+  },
+  "adk-samples/core/python/ambient-quality-agent/ui/web/components/trajectory/picked-for.tsx": {
+    "mtime": 1796289527.865616,
+    "seen": 1796369121.927204,
+    "ast_hash": "d9c011a41bd512962e77ebcccf9e79c0",
+    "semantic_hash": ""
+  },
+  "adk-samples/core/python/ambient-quality-agent/ui/web/lib/__tests__/estimates.test.ts": {
+    "mtime": 1796289527.8696325,
+    "seen": 1796369121.9532905,
+    "ast_hash": "b9d0a680a08b63ec29a4e4604cf54eb1",
+    "semantic_hash": ""
+  },
+  "adk-samples/core/python/ambient-quality-agent/ui/web/lib/__tests__/palette-search.test.ts": {
+    "mtime": 1796289527.8738594,
+    "seen": 1796369121.9594374,
+    "ast_hash": "8aee7c26bc0d0e7c06193de938095708",
+    "semantic_hash": ""
+  },
+  "adk-samples/core/python/ambient-quality-agent/ui/web/lib/command-palette.ts": {
+    "mtime": 1796289527.8781826,
+    "seen": 1796369121.9662423,
+    "ast_hash": "67550802f0ac288d75951e621e1646e6",
+    "semantic_hash": ""
+  },
+  "adk-samples/core/python/ambient-quality-agent/ui/web/lib/estimates.ts": {
+    "mtime": 1796289527.8813608,
+    "seen": 1796369121.968697,
+    "ast_hash": "963cd23671a11ac29e5584196e3bb03a",
+    "semantic_hash": ""
+  },
+  "adk-samples/core/python/ambient-quality-agent/ui/web/lib/palette-search.ts": {
+    "mtime": 1796289527.887079,
+    "seen": 1796369121.975534,
+    "ast_hash": "b309145b7059b999f49755c5147babe5",
+    "semantic_hash": ""
+  },
+  "adk-samples/core/python/ambient-quality-agent/src/ambient_quality_agent/skills/custom-investigation/references/atif_files.md": {
+    "mtime": 1796289527.4836895,
+    "seen": 1796369122.4343429,
+    "ast_hash": "22255584e846f098e907c20fd459479b",
+    "semantic_hash": ""
+  },
+  "adk-samples/core/python/ambient-quality-agent/tests/fixtures/atif/README.md": {
+    "mtime": 1796289527.666148,
+    "seen": 1796369122.4363213,
+    "ast_hash": "f0d71a48dad99499804aa310d98ef8ea",
+    "semantic_hash": ""
+  },
+  "adk-samples/core/python/ambient-quality-agent/tests/fixtures/atif/review_prompt/rich_run.txt": {
+    "mtime": 1796289527.6801705,
+    "seen": 1796369122.4363241,
+    "ast_hash": "0c704110a941425bff099e5ffaf0fcfc",
+    "semantic_hash": ""
+  },
+  "adk-samples/core/python/ambient-quality-agent/tests/fixtures/atif/review_prompt/sample_run.txt": {
+    "mtime": 1796289527.6811886,
+    "seen": 1796369122.4363277,
+    "ast_hash": "4df2b1a4fd0b553a95ac9728511232ba",
+    "semantic_hash": ""
+  },
+  "templates/dashboard/sih_modern_prototype.html": {
+    "mtime": 1796368920.8154335,
+    "seen": 1796369122.4740527,
+    "ast_hash": "07346b04a627584a8fc94baf8b60c181",
     "semantic_hash": ""
   },
   "adk-samples/contrib/typescript/financial-advisor/package-lock.json": {

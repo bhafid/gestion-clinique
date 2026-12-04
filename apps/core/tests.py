@@ -831,19 +831,19 @@ class CoreModuleTestCase(TestCase):
         client = Client()
         client.force_login(self.doctor_chir)
 
-        # 1. Sans exclusion : les deux patients apparaissent
-        res_all = client.get(reverse("core:patient_list"))
+        # 1. Par défaut (sans paramètre) : le patient SORTIE est exclu
+        res_default = client.get(reverse("core:patient_list"))
+        self.assertEqual(res_default.status_code, 200)
+        self.assertContains(res_default, self.patient.last_name.upper())
+        self.assertNotContains(res_default, patient_sorti.last_name.upper())
+
+        # 2. Avec exclude_sortie=0 : les deux patients apparaissent
+        res_all = client.get(reverse("core:patient_list") + "?exclude_sortie=0")
         self.assertEqual(res_all.status_code, 200)
         self.assertContains(res_all, self.patient.last_name.upper())
         self.assertContains(res_all, patient_sorti.last_name.upper())
 
-        # 2. Avec exclude_sortie=1 : le patient SORTIE est exclu
-        res_excl = client.get(reverse("core:patient_list") + "?exclude_sortie=1")
-        self.assertEqual(res_excl.status_code, 200)
-        self.assertContains(res_excl, self.patient.last_name.upper())
-        self.assertNotContains(res_excl, patient_sorti.last_name.upper())
-
-        # 3. Dans l'Admin avec ?exclude_sortie=exclude
+        # 3. Dans l'Admin par défaut (exclut SORTIE) vs ?exclude_sortie=all (inclut SORTIE)
         admin_user = CustomUser.objects.create_user(
             username="admin_filter_test",
             password="Password123!",
@@ -852,10 +852,15 @@ class CoreModuleTestCase(TestCase):
             is_superuser=True,
         )
         client.force_login(admin_user)
-        res_admin_excl = client.get("/admin/core/patient/?exclude_sortie=exclude")
-        self.assertEqual(res_admin_excl.status_code, 200)
-        self.assertContains(res_admin_excl, self.patient.ipp)
-        self.assertNotContains(res_admin_excl, patient_sorti.ipp)
+        res_admin_default = client.get("/admin/core/patient/")
+        self.assertEqual(res_admin_default.status_code, 200)
+        self.assertContains(res_admin_default, self.patient.ipp)
+        self.assertNotContains(res_admin_default, patient_sorti.ipp)
+
+        res_admin_all = client.get("/admin/core/patient/?exclude_sortie=all")
+        self.assertEqual(res_admin_all.status_code, 200)
+        self.assertContains(res_admin_all, self.patient.ipp)
+        self.assertContains(res_admin_all, patient_sorti.ipp)
 
     def test_print_consent_prompt_on_patient_create_and_readmit(self) -> None:
         """

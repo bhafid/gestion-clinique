@@ -11,6 +11,7 @@ from django.contrib import admin
 from django.contrib.staticfiles import finders
 from django.http import Http404
 from django.urls import include, path, re_path
+from django.views.generic import TemplateView
 from django.views.static import serve
 
 from apps.core.views import (
@@ -60,6 +61,7 @@ urlpatterns = [
 
     # Tableau de bord hebdomadaire (Accueil protégé) & Paramètres de la Clinique
     path("", WeeklyDashboardView.as_view(), name="home_dashboard"),
+    path("prototype/", TemplateView.as_view(template_name="dashboard/sih_modern_prototype.html"), name="sih_modern_prototype"),
     path("clinic-settings/", ClinicSettingsView.as_view(), name="clinic_settings_root"),
     path("database/", DatabaseBackupRestoreView.as_view(), name="database_root"),
     
