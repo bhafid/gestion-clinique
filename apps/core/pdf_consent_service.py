@@ -700,14 +700,65 @@ def _generate_with_native_pdf(data: Dict[str, str]) -> bytes:
         pages_ops.append([])
         y = PAGE_H - MARGIN
 
-    def draw_text(x: float, y_pos: float, text: str, bold: bool = False, size: float = 9.5, rgb: Tuple[float, float, float] = (0.12, 0.16, 0.23)) -> None:
+    # Largeurs AFM standard Helvetica (en millièmes d'em) pour justification précise en PDF 1.4
+    HELVETICA_WIDTHS = {
+        " ": 278, "!": 278, '"': 355, "#": 556, "$": 556, "%": 889, "&": 667, "'": 191,
+        "(": 333, ")": 333, "*": 389, "+": 584, ",": 278, "-": 333, ".": 278, "/": 278,
+        "0": 556, "1": 556, "2": 556, "3": 556, "4": 556, "5": 556, "6": 556, "7": 556,
+        "8": 556, "9": 556, ":": 278, ";": 278, "<": 584, "=": 584, ">": 584, "?": 556,
+        "@": 1015, "A": 667, "B": 667, "C": 722, "D": 722, "E": 667, "F": 611, "G": 778,
+        "H": 722, "I": 278, "J": 500, "K": 667, "L": 556, "M": 833, "N": 722, "O": 778,
+        "P": 667, "Q": 778, "R": 722, "S": 667, "T": 611, "U": 722, "V": 667, "W": 944,
+        "X": 667, "Y": 667, "Z": 611, "[": 278, "\\": 278, "]": 278, "^": 469, "_": 556,
+        "`": 333, "a": 556, "b": 556, "c": 500, "d": 556, "e": 556, "f": 278, "g": 556,
+        "h": 556, "i": 222, "j": 222, "k": 500, "l": 222, "m": 833, "n": 556, "o": 556,
+        "p": 556, "q": 556, "r": 333, "s": 500, "t": 278, "u": 556, "v": 500, "w": 722,
+        "x": 500, "y": 500, "z": 500, "é": 556, "è": 556, "ê": 556, "ë": 556, "à": 556,
+        "â": 556, "ä": 556, "î": 278, "ï": 278, "ô": 556, "ö": 556, "ù": 556, "û": 556,
+        "ü": 556, "ç": 500, "É": 667, "È": 667, "Ê": 667, "À": 667, "Â": 667, "Ç": 722,
+        "Ô": 778, "Î": 278, "Ù": 722, "Û": 722, "œ": 944, "Œ": 1000, "«": 556, "»": 556,
+        "’": 222, "–": 556, "—": 1000,
+    }
+
+    def measure_text(text: str, size: float) -> float:
+        return sum(HELVETICA_WIDTHS.get(ch, 556) for ch in text) * (size / 1000.0)
+
+    def wrap_paragraph_by_width(paragraph: str, max_width: float, size: float) -> List[str]:
+        words = paragraph.split()
+        if not words:
+            return []
+        lines: List[str] = []
+        current = words[0]
+        for w in words[1:]:
+            candidate = f"{current} {w}"
+            if measure_text(candidate, size) <= max_width:
+                current = candidate
+            else:
+                lines.append(current)
+                current = w
+        lines.append(current)
+        return lines
+
+    def draw_text(
+        x: float,
+        y_pos: float,
+        text: str,
+        bold: bool = False,
+        size: float = 9.5,
+        rgb: Tuple[float, float, float] = (0.12, 0.16, 0.23),
+        word_spacing: float = 0.0,
+    ) -> None:
         font = b"/F2" if bold else b"/F1"
         r, g, b = rgb
+        tw_prefix = f"{word_spacing:.3f} Tw " if word_spacing > 0.0 else ""
+        tw_suffix = b" 0 Tw" if word_spacing > 0.0 else b""
         cmd = (
             f"BT {r:.3f} {g:.3f} {b:.3f} rg {font.decode()} {size:.1f} Tf "
-            f"1 0 0 1 {x:.2f} {y_pos:.2f} Tm (".encode("ascii")
+            f"{tw_prefix}1 0 0 1 {x:.2f} {y_pos:.2f} Tm (".encode("ascii")
             + _pdf_escape(text)
-            + b") Tj ET"
+            + b") Tj"
+            + tw_suffix
+            + b" ET"
         )
         current_ops().append(cmd)
 
@@ -741,12 +792,31 @@ def _generate_with_native_pdf(data: Dict[str, str]) -> bytes:
         draw_rect(MARGIN + 6.0, y - 22.0, 24.0, 8.0, fill_rgb=(1.0, 1.0, 1.0))
         text_x_offset = MARGIN + 44.0
 
-    draw_text(text_x_offset, y - 14.0, data["hospital_name"], bold=True, size=13.0, rgb=(0.047, 0.290, 0.431))
-    draw_text(text_x_offset, y - 27.0, data["hospital_subtitle"][:58], bold=False, size=8.0, rgb=(0.28, 0.33, 0.41))
-    draw_text(PAGE_W - MARGIN - 145.0, y - 14.0, f"N° Admission : {data['admission_id']}", bold=True, size=8.5)
-    draw_text(PAGE_W - MARGIN - 145.0, y - 27.0, f"Date : {data['admission_date']}", bold=False, size=8.0, rgb=(0.28, 0.33, 0.41))
+    right_col_x = PAGE_W - MARGIN - 130.0
+    title_max_w = max(140.0, right_col_x - text_x_offset - 10.0)
 
-    y -= 46.0
+    # Ajustement automatique de la taille pour garder tout le titre (dont SIDI YAHIA 2) sur UNE seule ligne sans chevaucher N° Admission
+    title_text = data["hospital_name"]
+    title_font_size = 10.5
+    raw_title_w = measure_text(title_text, title_font_size) * 1.08
+    if raw_title_w > title_max_w and raw_title_w > 0:
+        title_font_size = max(7.2, title_font_size * (title_max_w / raw_title_w))
+
+    cur_left_y = y - 14.0
+    draw_text(text_x_offset, cur_left_y, title_text, bold=True, size=title_font_size, rgb=(0.047, 0.290, 0.431))
+    cur_left_y -= 13.0
+
+    sub_font_size = 7.5
+    sub_lines = wrap_paragraph_by_width(data["hospital_subtitle"], title_max_w, sub_font_size)[:2]
+    for s_ln in sub_lines:
+        draw_text(text_x_offset, cur_left_y, s_ln, bold=False, size=sub_font_size, rgb=(0.28, 0.33, 0.41))
+        cur_left_y -= 10.0
+
+    draw_text(right_col_x, y - 14.0, f"N° Admission : {data['admission_id']}", bold=True, size=8.0)
+    draw_text(right_col_x, y - 26.0, f"Date : {data['admission_date']}", bold=False, size=7.8, rgb=(0.28, 0.33, 0.41))
+
+    header_bottom_y = min(y - 46.0, cur_left_y - 4.0)
+    y = header_bottom_y
 
     # Bandeau Titre Centré : FORMULAIRE DE CONSENTEMENT AUX SOINS ET DÉCHARGE
     banner_h = 26.0
@@ -787,18 +857,27 @@ def _generate_with_native_pdf(data: Dict[str, str]) -> bytes:
 
     y -= id_box_h + 18.0
 
-    # Helper pour écrire une section encadrée avec retour à la ligne automatique
-    def write_section_box(title: str, paragraphs: List[str], fill: Optional[Tuple[float, float, float]] = None) -> None:
+    # Helper pour écrire une section encadrée avec alignement justifié automatique
+    def write_section_box(
+        title: str,
+        paragraphs: List[str],
+        fill: Optional[Tuple[float, float, float]] = None,
+        justify: bool = True,
+    ) -> None:
         nonlocal y
-        wrapped_lines: List[str] = []
+        font_size = 9.3
+        inner_w = USABLE_W - 24.0
+        # Chaque élément : (texte_ligne, est_derniere_ligne_du_paragraphe)
+        wrapped_entries: List[Tuple[str, bool]] = []
         for p in paragraphs:
-            lines = textwrap.wrap(p, width=85)
-            wrapped_lines.extend(lines)
-            wrapped_lines.append("")
-        if wrapped_lines and wrapped_lines[-1] == "":
-            wrapped_lines.pop()
+            p_lines = wrap_paragraph_by_width(p, inner_w, font_size)
+            for idx_ln, ln in enumerate(p_lines):
+                wrapped_entries.append((ln, idx_ln == len(p_lines) - 1))
+            wrapped_entries.append(("", True))
+        if wrapped_entries and wrapped_entries[-1][0] == "":
+            wrapped_entries.pop()
 
-        box_h = len(wrapped_lines) * 14.0 + 18.0
+        box_h = len(wrapped_entries) * 14.5 + 18.0
         if y - (box_h + 24.0) < BOTTOM_LIMIT:
             new_page()
 
@@ -806,10 +885,17 @@ def _generate_with_native_pdf(data: Dict[str, str]) -> bytes:
         y -= 8.0
         draw_rect(MARGIN, y - box_h, USABLE_W, box_h, fill_rgb=fill, stroke_rgb=(0.796, 0.835, 0.882))
         line_y = y - 16.0
-        for ln in wrapped_lines:
+        for ln, is_last_line in wrapped_entries:
             if ln:
-                draw_text(MARGIN + 12.0, line_y, ln, bold=False, size=9.3)
-            line_y -= 14.0
+                tw = 0.0
+                if justify and not is_last_line:
+                    num_spaces = ln.count(" ")
+                    if num_spaces > 0:
+                        extra = inner_w - measure_text(ln, font_size)
+                        if extra > 0.0:
+                            tw = extra / num_spaces
+                draw_text(MARGIN + 12.0, line_y, ln, bold=False, size=font_size, word_spacing=tw)
+            line_y -= 14.5
         y -= box_h + 18.0
 
     # 3. SECTION 2 : CONSENTEMENT AUX SOINS
